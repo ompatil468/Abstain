@@ -1,0 +1,50 @@
+[
+  {
+    "certificate": "passage-10.calib.json",
+    "question": "In what year was the telescope launched?",
+    "status": "answered",
+    "text": "1990",
+    "score": 0.23700420750498793,
+    "threshold": 0.9215756571300565
+  },
+  {
+    "certificate": "passage-10.calib.json",
+    "question": "Who first proposed the telescope?",
+    "status": "answered",
+    "text": "Edwin Hubble",
+    "score": 0.6931745303935227,
+    "threshold": 0.9215756571300565
+  },
+  {
+    "certificate": "passage-20.calib.json",
+    "question": "In what year was the telescope launched?",
+    "status": "answered",
+    "text": "1990",
+    "score": 0.23700420750498793,
+    "threshold": 0.9976420434735599
+  },
+  {
+    "certificate": "passage-20.calib.json",
+    "question": "Who first proposed the telescope?",
+    "status": "answered",
+    "text": "Edwin Hubble",
+    "score": 0.6931745303935227,
+    "threshold": 0.9976420434735599
+  },
+  {
+    "certificate": "passage-5.calib.json",
+    "question": "In what year was the telescope launched?",
+    "status": "answered",
+    "text": "1990",
+    "score": 0.23700420750498793,
+    "threshold": 0.5984873474361753
+  },
+  {
+    "certificate": "passage-5.calib.json",
+    "question": "Who first proposed the telescope?",
+    "status": "refused",
+    "text": null,
+    "score": 0.6931745303935227,
+    "threshold": 0.5984873474361753
+  }
+]

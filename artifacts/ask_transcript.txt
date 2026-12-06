@@ -1,0 +1,20 @@
+
+guarantee: at most 5.0% of answered questions are wrong, with 95% confidence, provided traffic resembles the 3000 calibration questions
+passage: The Hubble Space Telescope was launched into low Earth orbit in 1990 aboard the Space Shuttle Discov...
+
+Q  In what year was the telescope launched?
+A  1990  [score 0.115 <= 0.679]
+   10 samples said: '1990'
+
+Q  Who is the telescope named after?
+A  Edwin Hubble  [score 0.135 <= 0.679]
+   10 samples said: 'Edwin Hubble', 'the astronomer Edwin Hubble'
+
+Q  Who commanded the 1993 servicing mission?
+-  (refused: score 0.792 > 0.679)
+   10 samples said: 'astronauts', 'Edwin Hubble', 'Astronaut James Geraint Crombleholme', 'Astronauts', 'space shuttle disctcovery'
+
+Q  What fixed the blurry images?
+-  (refused: score 0.753 > 0.679)
+   10 samples said: 'corrective optics during a servicing mission', 'corrective optics', 'astronauts installed corrective optics', 'during a servicing mission', 'Corrective optics', 'Astronauts installed corrective optics during a servicing mission in'
+

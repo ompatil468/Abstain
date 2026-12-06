@@ -1,0 +1,65 @@
+{
+  "scorer": "fused",
+  "alpha": 0.05,
+  "splits": 50,
+  "marginal_certified_rate": 1.0,
+  "overall": {
+    "marginal_coverage": 0.6808945210585166,
+    "marginal_risk": 0.04356703378511528,
+    "grouped_coverage": 0.5396757361162877,
+    "grouped_risk": 0.036748506509202666
+  },
+  "groups": [
+    {
+      "group": "general_passage",
+      "n": 5029,
+      "calibrated_as": "general_passage",
+      "marginal_coverage": 0.7278788541221594,
+      "marginal_risk": 0.025350497590542368,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.8263396893848309,
+      "grouped_risk": 0.03929679420889348
+    },
+    {
+      "group": "science_lookup",
+      "n": 3002,
+      "calibrated_as": "science_lookup",
+      "marginal_coverage": 0.7687398198317987,
+      "marginal_risk": 0.058008302343682434,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.6118239537280191,
+      "grouped_risk": 0.03219146450789166
+    },
+    {
+      "group": "quiz_lookup",
+      "n": 2500,
+      "calibrated_as": "quiz_lookup",
+      "marginal_coverage": 0.4767636842735657,
+      "marginal_risk": 0.05166855085207051,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.3420369704954685,
+      "grouped_risk": 0.032741916656939415
+    },
+    {
+      "group": "general_lookup",
+      "n": 2000,
+      "calibrated_as": "general_lookup",
+      "marginal_coverage": 0.5941088367448827,
+      "marginal_risk": 0.07004201680672269,
+      "grouped_certified_rate": 0.1,
+      "grouped_coverage": 0.03404892661008487,
+      "grouped_risk": 0.05278592375366569
+    },
+    {
+      "group": "science_passage",
+      "n": 883,
+      "calibrated_as": "science_passage",
+      "marginal_coverage": 0.8936047517444208,
+      "marginal_risk": 0.0334279814145586,
+      "grouped_certified_rate": 0.44,
+      "grouped_coverage": 0.36468485093131886,
+      "grouped_risk": 0.03716002530044276
+    }
+  ],
+  "policy_groups": []
+}

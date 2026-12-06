@@ -1,0 +1,267 @@
+{
+  "kind": "science",
+  "rule": "ask both ways; keep the from-memory answer only if its fused score (a predicted chance of being wrong) is strictly lower than the looked-up answer's; the lower of the two is the system's score",
+  "questions": 3002,
+  "stores": {
+    "from_memory": "sciq_fresh",
+    "from_memory_score_fitted_on": "sciq_train",
+    "looked_up": "sciq_lookup_fresh",
+    "looked_up_score_fitted_on": "sciq_lookup_train"
+  },
+  "the_text_is_marked_by": "has_answer",
+  "the_text_is_marked": 0.7751499000666222,
+  "wrong_unguarded": {
+    "looked_up": 0.20919387075283144,
+    "from_memory": 0.4950033311125916,
+    "the_surer_of_the_two": 0.18854097268487674
+  },
+  "wrong_unguarded_when_the_text_is_not_marked": {
+    "looked_up": 0.7407407407407407,
+    "from_memory": 0.6192592592592593,
+    "the_surer_of_the_two": 0.5718518518518518
+  },
+  "wrong_unguarded_when_the_text_is_marked": {
+    "looked_up": 0.05500644606789858,
+    "from_memory": 0.45896003437902877,
+    "the_surer_of_the_two": 0.07735281478298238
+  },
+  "the_most_two_routes_could_get_right": 0.8597601598934044,
+  "taken_from_memory": {
+    "answers": 1100,
+    "share": 0.36642238507661556,
+    "share_when_the_text_is_not_marked": 0.6844444444444444,
+    "share_when_the_text_is_marked": 0.274172754619682,
+    "a_wrong_looked_up_answer_replaced_by_a_right_one": 177,
+    "a_right_looked_up_answer_replaced_by_a_wrong_one": 115,
+    "both_right": 527,
+    "both_wrong": 281
+  },
+  "a_right_from_memory_answer_not_taken_where_the_looked_up_one_is_wrong": 30,
+  "ranking": {
+    "looked_up": 0.9284210851099223,
+    "from_memory": 0.831690323405434,
+    "the_surer_of_the_two": 0.8569550093706302
+  },
+  "splits": 50,
+  "method": "fallback",
+  "delta": 0.05,
+  "calibration_share": 0.6,
+  "promises": {
+    "looked_up": [
+      {
+        "alpha": 0.03,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.4948542880932557,
+        "test_risk": 0.016634462881113005,
+        "worst_test_risk": 0.033967391304347824,
+        "oracle_coverage": 0.643880099916736,
+        "answered_of_the_subset": 0.07242401779095627,
+        "wrong_in_the_subset": 0.3142272262026612
+      },
+      {
+        "alpha": 0.05,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.6696253122398003,
+        "test_risk": 0.03404125001713651,
+        "worst_test_risk": 0.04988399071925754,
+        "oracle_coverage": 0.741548709408826,
+        "answered_of_the_subset": 0.17894736842105263,
+        "wrong_in_the_subset": 0.3744821872410936
+      },
+      {
+        "alpha": 0.075,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.7563863447127394,
+        "test_risk": 0.055747846861647236,
+        "worst_test_risk": 0.07955801104972375,
+        "oracle_coverage": 0.8032805995004165,
+        "answered_of_the_subset": 0.2819125277983692,
+        "wrong_in_the_subset": 0.4364975019721273
+      },
+      {
+        "alpha": 0.1,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.8077435470441299,
+        "test_risk": 0.0766262348728133,
+        "worst_test_risk": 0.11650485436893204,
+        "oracle_coverage": 0.8510741049125728,
+        "answered_of_the_subset": 0.3690882134914752,
+        "wrong_in_the_subset": 0.5139586262301667
+      },
+      {
+        "alpha": 0.15,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.884113238967527,
+        "test_risk": 0.12052279920296759,
+        "worst_test_risk": 0.1539855072463768,
+        "oracle_coverage": 0.9258451290591175,
+        "answered_of_the_subset": 0.572646404744255,
+        "wrong_in_the_subset": 0.5967637540453075
+      },
+      {
+        "alpha": 0.2,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.9455953372189841,
+        "test_risk": 0.16530078888884941,
+        "worst_test_risk": 0.20539599651871193,
+        "oracle_coverage": 0.9886761032472939,
+        "answered_of_the_subset": 0.7783543365455893,
+        "wrong_in_the_subset": 0.6776190476190476
+      },
+      {
+        "alpha": 0.3,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.9993838467943381,
+        "test_risk": 0.20633879329296353,
+        "worst_test_risk": 0.23813488759367193,
+        "oracle_coverage": 1.0,
+        "answered_of_the_subset": 0.9972572275759822,
+        "wrong_in_the_subset": 0.7372333308555713
+      }
+    ],
+    "from_memory": [
+      {
+        "alpha": 0.03,
+        "certified_rate": 0.0,
+        "certified_coverage": 0.0,
+        "test_risk": NaN,
+        "worst_test_risk": NaN,
+        "oracle_coverage": 0.06536219816819316,
+        "answered_of_the_subset": 0.0,
+        "wrong_in_the_subset": NaN
+      },
+      {
+        "alpha": 0.05,
+        "certified_rate": 0.0,
+        "certified_coverage": 0.0,
+        "test_risk": NaN,
+        "worst_test_risk": NaN,
+        "oracle_coverage": 0.10049958368026644,
+        "answered_of_the_subset": 0.0,
+        "wrong_in_the_subset": NaN
+      },
+      {
+        "alpha": 0.075,
+        "certified_rate": 0.18,
+        "certified_coverage": 0.006261448792672772,
+        "test_risk": 0.032629848362265075,
+        "worst_test_risk": 0.04918032786885246,
+        "oracle_coverage": 0.1535886761032473,
+        "answered_of_the_subset": 0.002446256486286138,
+        "wrong_in_the_subset": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "certified_rate": 0.82,
+        "certified_coverage": 0.05562031640299749,
+        "test_risk": 0.042790412146151244,
+        "worst_test_risk": 0.12777777777777777,
+        "oracle_coverage": 0.20164862614487927,
+        "answered_of_the_subset": 0.028836174944403263,
+        "wrong_in_the_subset": 0.08740359897172237
+      },
+      {
+        "alpha": 0.15,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.20591174021648626,
+        "test_risk": 0.10581195634831948,
+        "worst_test_risk": 0.16370106761565836,
+        "oracle_coverage": 0.31092422980849294,
+        "answered_of_the_subset": 0.1267605633802817,
+        "wrong_in_the_subset": 0.20935672514619882
+      },
+      {
+        "alpha": 0.2,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.34764363030807666,
+        "test_risk": 0.16502018005209468,
+        "worst_test_risk": 0.23030303030303031,
+        "oracle_coverage": 0.42907577019150706,
+        "answered_of_the_subset": 0.24922164566345442,
+        "wrong_in_the_subset": 0.27989292088042833
+      },
+      {
+        "alpha": 0.3,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.5548542880932555,
+        "test_risk": 0.2621921675048187,
+        "worst_test_risk": 0.3065395095367847,
+        "oracle_coverage": 0.617751873438801,
+        "answered_of_the_subset": 0.4552260934025204,
+        "wrong_in_the_subset": 0.3636215600065136
+      }
+    ],
+    "the_surer_of_the_two": [
+      {
+        "alpha": 0.03,
+        "certified_rate": 0.16,
+        "certified_coverage": 0.0178684429641965,
+        "test_risk": 0.016634193460871638,
+        "worst_test_risk": 0.023121387283236993,
+        "oracle_coverage": 0.41418817651956696,
+        "answered_of_the_subset": 0.0037064492216456633,
+        "wrong_in_the_subset": 0.16
+      },
+      {
+        "alpha": 0.05,
+        "certified_rate": 0.9,
+        "certified_coverage": 0.3744879267277269,
+        "test_risk": 0.03239056519274204,
+        "worst_test_risk": 0.060092449922958396,
+        "oracle_coverage": 0.5855120732722731,
+        "answered_of_the_subset": 0.11208302446256486,
+        "wrong_in_the_subset": 0.17261904761904762
+      },
+      {
+        "alpha": 0.075,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.6456619483763529,
+        "test_risk": 0.057781254479340315,
+        "worst_test_risk": 0.08736717827626919,
+        "oracle_coverage": 0.7438301415487095,
+        "answered_of_the_subset": 0.2659006671608599,
+        "wrong_in_the_subset": 0.27125731809311404
+      },
+      {
+        "alpha": 0.1,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.7701748542880932,
+        "test_risk": 0.08161841416262298,
+        "worst_test_risk": 0.10892116182572614,
+        "oracle_coverage": 0.8361199000832639,
+        "answered_of_the_subset": 0.4257968865826538,
+        "wrong_in_the_subset": 0.3245125348189415
+      },
+      {
+        "alpha": 0.15,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.8953039134054954,
+        "test_risk": 0.12413583617324604,
+        "worst_test_risk": 0.17311072056239016,
+        "oracle_coverage": 0.9425145711906744,
+        "answered_of_the_subset": 0.6578947368421053,
+        "wrong_in_the_subset": 0.4256901408450704
+      },
+      {
+        "alpha": 0.2,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.9749375520399667,
+        "test_risk": 0.16985721399019613,
+        "worst_test_risk": 0.21416666666666667,
+        "oracle_coverage": 0.999067443796836,
+        "answered_of_the_subset": 0.9060785767234989,
+        "wrong_in_the_subset": 0.5372658103575227
+      },
+      {
+        "alpha": 0.3,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.9993505412156536,
+        "test_risk": 0.1865672601059761,
+        "worst_test_risk": 0.21416666666666667,
+        "oracle_coverage": 1.0,
+        "answered_of_the_subset": 0.9971089696071164,
+        "wrong_in_the_subset": 0.5702921715857557
+      }
+    ]
+  }
+}

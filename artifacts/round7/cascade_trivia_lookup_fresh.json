@@ -1,0 +1,282 @@
+{
+  "evaluation": "trivia_lookup_fresh",
+  "training": [
+    "trivia_lookup_train"
+  ],
+  "questions": 2500,
+  "training_questions": 1000,
+  "error_rate": 0.3232,
+  "band": {
+    "low_quantile": 0.2,
+    "high_quantile": 0.5,
+    "low": 0.09193937283930484,
+    "high": 0.30871699482624076,
+    "refined": 0.3,
+    "worst_loss": 0.009999999999999953
+  },
+  "training_reference_coverage": {
+    "0.02": 0.254,
+    "0.03": 0.317,
+    "0.05": 0.47,
+    "0.1": 0.64
+  },
+  "refined_on_evaluation": 0.268,
+  "full_weights": {
+    "neg_mean_logprob": 0.0038556348256966006,
+    "predictive_entropy": -0.09270139149159988,
+    "lexical_diversity": 0.07940841215993202,
+    "semantic_entropy": 0.17894509285117915,
+    "semantic_cluster_count": 0.1313725558751537,
+    "neg_sum_logprob": 0.008299369485932555,
+    "min_token_logprob": 0.10779589960847703,
+    "first_token_logprob": 0.03742444405040116,
+    "answer_support": 0.07862906878491686,
+    "answer_length": 0.0008670444424784214,
+    "not_in_passage": -0.14621963057615667,
+    "self_check": 0.12611601442934922,
+    "self_check_plain": 0.2713266752559484,
+    "lookup_ambiguity": 0.17686473608989217,
+    "lookup_weakness": 0.09183466194718089,
+    "grounding": 0.10161399374749415,
+    "grounding_contradicted": 0.08304085420367707,
+    "activation_probe": 0.9527080294915672,
+    "check_probe": 0.3180999658875976
+  },
+  "cheap_weights": {
+    "neg_mean_logprob": 0.016344511927061482,
+    "neg_sum_logprob": 0.03350072946692988,
+    "min_token_logprob": 0.3201227598968307,
+    "first_token_logprob": 0.07497927139379162,
+    "answer_length": -0.009525141092108946,
+    "not_in_passage": -0.1806337891311948,
+    "self_check_plain": 0.4786617146531416,
+    "lookup_ambiguity": 0.21155518374006446,
+    "lookup_weakness": 0.08118580997312556,
+    "grounding": 0.1273555182860943,
+    "grounding_contradicted": 0.0682525376410805,
+    "activation_probe": 1.4032680251818865
+  },
+  "promises": {
+    "0.02": {
+      "fused": {
+        "name": "fused",
+        "n_splits": 50,
+        "certified_rate": 0.16,
+        "mean_coverage": 0.1905,
+        "mean_test_risk": 0.01517391190970509,
+        "held_rate": 0.75,
+        "worst_test_risk": 0.02702702702702703,
+        "mean_auroc": 0.9049208214156405,
+        "expected_coverage": 0.030479999999999997,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.9985041029558084,
+        "right_kept": 0.044884261480859916
+      },
+      "fused_cheap": {
+        "name": "fused_cheap",
+        "n_splits": 50,
+        "certified_rate": 0.08,
+        "mean_coverage": 0.1935,
+        "mean_test_risk": 0.025722622248575855,
+        "held_rate": 0.0,
+        "worst_test_risk": 0.033783783783783786,
+        "mean_auroc": 0.9011016184752307,
+        "expected_coverage": 0.01548,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.9987413613990321,
+        "right_kept": 0.02255681737974456
+      },
+      "cascade": {
+        "name": "cascade",
+        "n_splits": 50,
+        "certified_rate": 0.06,
+        "mean_coverage": 0.19899999999999998,
+        "mean_test_risk": 0.025653892925771676,
+        "held_rate": 0.0,
+        "worst_test_risk": 0.030201342281879196,
+        "mean_auroc": 0.902008945736795,
+        "expected_coverage": 0.01194,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.9990391913950168,
+        "right_kept": 0.017392886325402545
+      }
+    },
+    "0.03": {
+      "fused": {
+        "name": "fused",
+        "n_splits": 50,
+        "certified_rate": 0.44,
+        "mean_coverage": 0.2159545454545455,
+        "mean_test_risk": 0.013884520124233175,
+        "held_rate": 0.9090909090909091,
+        "worst_test_risk": 0.047619047619047616,
+        "mean_auroc": 0.9049208214156405,
+        "expected_coverage": 0.09502000000000001,
+        "refuted_rate": 0.02,
+        "wrong_blocked": 0.9952529186378988,
+        "right_kept": 0.13918791295107966
+      },
+      "fused_cheap": {
+        "name": "fused_cheap",
+        "n_splits": 50,
+        "certified_rate": 0.44,
+        "mean_coverage": 0.17736363636363636,
+        "mean_test_risk": 0.01422363870115777,
+        "held_rate": 0.9090909090909091,
+        "worst_test_risk": 0.043701799485861184,
+        "mean_auroc": 0.9011016184752307,
+        "expected_coverage": 0.07804,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.9955707520959245,
+        "right_kept": 0.11397359310596887
+      },
+      "cascade": {
+        "name": "cascade",
+        "n_splits": 50,
+        "certified_rate": 0.44,
+        "mean_coverage": 0.1642727272727273,
+        "mean_test_risk": 0.013581775282277924,
+        "held_rate": 0.9090909090909091,
+        "worst_test_risk": 0.047505938242280284,
+        "mean_auroc": 0.902008945736795,
+        "expected_coverage": 0.07228000000000001,
+        "refuted_rate": 0.02,
+        "wrong_blocked": 0.9959552591691577,
+        "right_kept": 0.10565607465897163
+      }
+    },
+    "0.05": {
+      "cascade": {
+        "name": "cascade",
+        "n_splits": 50,
+        "certified_rate": 1.0,
+        "mean_coverage": 0.4282,
+        "mean_test_risk": 0.03228080289559147,
+        "held_rate": 0.92,
+        "worst_test_risk": 0.059574468085106386,
+        "mean_auroc": 0.902008945736795,
+        "expected_coverage": 0.4282,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.956385294337845,
+        "right_kept": 0.6123110393292338
+      },
+      "fused": {
+        "name": "fused",
+        "n_splits": 50,
+        "certified_rate": 1.0,
+        "mean_coverage": 0.42504,
+        "mean_test_risk": 0.0311231874810173,
+        "held_rate": 0.92,
+        "worst_test_risk": 0.06118143459915612,
+        "mean_auroc": 0.9049208214156405,
+        "expected_coverage": 0.42504,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.9581167228933478,
+        "right_kept": 0.6084644849087454
+      },
+      "fused_cheap": {
+        "name": "fused_cheap",
+        "n_splits": 50,
+        "certified_rate": 1.0,
+        "mean_coverage": 0.39720000000000005,
+        "mean_test_risk": 0.031048380221848467,
+        "held_rate": 0.9,
+        "worst_test_risk": 0.06471816283924843,
+        "mean_auroc": 0.9011016184752307,
+        "expected_coverage": 0.39720000000000005,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.9609092621164081,
+        "right_kept": 0.5686146868614217
+      }
+    },
+    "0.10": {
+      "fused": {
+        "name": "fused",
+        "n_splits": 50,
+        "certified_rate": 1.0,
+        "mean_coverage": 0.58092,
+        "mean_test_risk": 0.07637303954891242,
+        "held_rate": 0.94,
+        "worst_test_risk": 0.11793214862681745,
+        "mean_auroc": 0.9049208214156405,
+        "expected_coverage": 0.58092,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.8624065176342905,
+        "right_kept": 0.7928801641724199
+      },
+      "fused_cheap": {
+        "name": "fused_cheap",
+        "n_splits": 50,
+        "certified_rate": 1.0,
+        "mean_coverage": 0.5723599999999999,
+        "mean_test_risk": 0.07697250518591485,
+        "held_rate": 0.94,
+        "worst_test_risk": 0.11940298507462686,
+        "mean_auroc": 0.9011016184752307,
+        "expected_coverage": 0.5723599999999999,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.8634036103509015,
+        "right_kept": 0.7807101996749012
+      },
+      "cascade": {
+        "name": "cascade",
+        "n_splits": 50,
+        "certified_rate": 1.0,
+        "mean_coverage": 0.57134,
+        "mean_test_risk": 0.0765488488982058,
+        "held_rate": 0.92,
+        "worst_test_risk": 0.1206611570247934,
+        "mean_auroc": 0.902008945736795,
+        "expected_coverage": 0.57134,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.8644227051845155,
+        "right_kept": 0.7796890092231068
+      }
+    },
+    "0.20": {
+      "fused": {
+        "name": "fused",
+        "n_splits": 50,
+        "certified_rate": 1.0,
+        "mean_coverage": 0.76434,
+        "mean_test_risk": 0.1736140544036662,
+        "held_rate": 0.96,
+        "worst_test_risk": 0.20659062103929024,
+        "mean_auroc": 0.9049208214156405,
+        "expected_coverage": 0.76434,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.5898616262935432,
+        "right_kept": 0.9334754543973084
+      },
+      "fused_cheap": {
+        "name": "fused_cheap",
+        "n_splits": 50,
+        "certified_rate": 1.0,
+        "mean_coverage": 0.7641800000000001,
+        "mean_test_risk": 0.17404161084915062,
+        "held_rate": 0.98,
+        "worst_test_risk": 0.20253164556962025,
+        "mean_auroc": 0.9011016184752307,
+        "expected_coverage": 0.7641800000000001,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.5888108034780537,
+        "right_kept": 0.9328165690703624
+      },
+      "cascade": {
+        "name": "cascade",
+        "n_splits": 50,
+        "certified_rate": 1.0,
+        "mean_coverage": 0.7641800000000001,
+        "mean_test_risk": 0.17404161084915062,
+        "held_rate": 0.98,
+        "worst_test_risk": 0.20253164556962025,
+        "mean_auroc": 0.902008945736795,
+        "expected_coverage": 0.7641800000000001,
+        "refuted_rate": 0.0,
+        "wrong_blocked": 0.5888108034780537,
+        "right_kept": 0.9328165690703624
+      }
+    }
+  },
+  "minutes": 0.6706908702850342
+}

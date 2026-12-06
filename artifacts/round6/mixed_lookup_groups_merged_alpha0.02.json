@@ -1,0 +1,71 @@
+{
+  "scorer": "fused",
+  "alpha": 0.02,
+  "splits": 50,
+  "marginal_certified_rate": 0.9,
+  "overall": {
+    "marginal_coverage": 0.40958772331653687,
+    "marginal_risk": 0.015109659669175624,
+    "grouped_coverage": 0.4027943197434723,
+    "grouped_risk": 0.013533492550892756
+  },
+  "groups": [
+    {
+      "group": "general_passage",
+      "n": 7029,
+      "calibrated_as": "given",
+      "marginal_coverage": 0.35810710050347605,
+      "marginal_risk": 0.008625989014257669,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.5286782511131153,
+      "grouped_risk": 0.012827573238055582
+    },
+    {
+      "group": "science_lookup",
+      "n": 3002,
+      "calibrated_as": "looked_up",
+      "marginal_coverage": 0.4778294728767489,
+      "marginal_risk": 0.026732742374537585,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "science_passage",
+      "n": 883,
+      "calibrated_as": "given",
+      "marginal_coverage": 0.5898812243033349,
+      "marginal_risk": 0.01452081316553727,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.7698149840109639,
+      "grouped_risk": 0.01743194125064906
+    }
+  ],
+  "policy_groups": [
+    {
+      "group": "given",
+      "n": 7912,
+      "members": [
+        "general_passage",
+        "science_passage"
+      ],
+      "marginal_coverage": 0.38374186050918,
+      "marginal_risk": 0.009628203229151236,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.5553485375758686,
+      "grouped_risk": 0.013533492550892756
+    },
+    {
+      "group": "looked_up",
+      "n": 3002,
+      "members": [
+        "science_lookup"
+      ],
+      "marginal_coverage": 0.4778294728767489,
+      "marginal_risk": 0.026732742374537585,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    }
+  ]
+}

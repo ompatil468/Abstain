@@ -1,0 +1,82 @@
+[
+  {
+    "certificate": "memory-10.calib.json",
+    "question": "What is the capital of France?",
+    "status": "answered",
+    "text": "Paris",
+    "score": 0.04368839786586489,
+    "threshold": 0.09089092524400241
+  },
+  {
+    "certificate": "memory-10.calib.json",
+    "question": "Who won the 1987 Tour de Suisse?",
+    "status": "refused",
+    "text": null,
+    "score": 0.735575309980925,
+    "threshold": 0.09089092524400241
+  },
+  {
+    "certificate": "memory-20.calib.json",
+    "question": "What is the capital of France?",
+    "status": "answered",
+    "text": "Paris",
+    "score": 0.041597141079245295,
+    "threshold": 0.2798779190893027
+  },
+  {
+    "certificate": "memory-20.calib.json",
+    "question": "Who won the 1987 Tour de Suisse?",
+    "status": "refused",
+    "text": null,
+    "score": 0.7039024477171614,
+    "threshold": 0.2798779190893027
+  },
+  {
+    "certificate": "passage-10.calib.json",
+    "question": "In what year was the telescope launched?",
+    "status": "answered",
+    "text": "1990",
+    "score": 0.3207035013766626,
+    "threshold": 0.8023975935604334
+  },
+  {
+    "certificate": "passage-10.calib.json",
+    "question": "Who first proposed the telescope?",
+    "status": "answered",
+    "text": "Edwin Hubble",
+    "score": 0.615692668153073,
+    "threshold": 0.8023975935604334
+  },
+  {
+    "certificate": "passage-20.calib.json",
+    "question": "In what year was the telescope launched?",
+    "status": "answered",
+    "text": "1990",
+    "score": 0.31850707104822146,
+    "threshold": 0.9755032148905884
+  },
+  {
+    "certificate": "passage-20.calib.json",
+    "question": "Who first proposed the telescope?",
+    "status": "answered",
+    "text": "Edwin Hubble",
+    "score": 0.617729119270635,
+    "threshold": 0.9755032148905884
+  },
+  {
+    "certificate": "passage-5.calib.json",
+    "question": "In what year was the telescope launched?",
+    "status": "answered",
+    "text": "1990",
+    "score": 0.31966785344839543,
+    "threshold": 0.5232663205595717
+  },
+  {
+    "certificate": "passage-5.calib.json",
+    "question": "Who first proposed the telescope?",
+    "status": "refused",
+    "text": null,
+    "score": 0.615692668153073,
+    "threshold": 0.5232663205595717
+  }
+]

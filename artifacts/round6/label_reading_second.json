@@ -1,0 +1,1011 @@
+{
+ "reader": "a second reading by a separate agent, blind to the grading rule's verdicts and to the first reader's",
+ "standard": "plainly right: states what the reference states, at least as specifically as the question asks, and the passage says so. Something else the passage supports is arguable, as is an answer the passage supports against a reference that looks wrong. Plainly wrong: the passage does not support the answer as an answer to the question asked.",
+ "blind": "read from a shuffled list that showed neither how the rule had graded each answer nor what the first reader had said",
+ "verdicts": {
+  "0": [
+   "arguable",
+   "restates the behaviour from the same sentence; gives no reason"
+  ],
+  "1": [
+   "right",
+   "identical to the reference"
+  ],
+  "2": [
+   "right",
+   "gives the title; only the translated gloss is left off"
+  ],
+  "3": [
+   "arguable",
+   "Carole Lombard is also named in the passage, not the reference actor"
+  ],
+  "4": [
+   "right",
+   "passage says defenders stay a yard back, which is one yard"
+  ],
+  "5": [
+   "right",
+   "identical to the reference"
+  ],
+  "6": [
+   "right",
+   "same words as the reference"
+  ],
+  "7": [
+   "right",
+   "identical to the reference"
+  ],
+  "8": [
+   "right",
+   "same as the reference"
+  ],
+  "9": [
+   "right",
+   "says DVD, as a full sentence"
+  ],
+  "10": [
+   "arguable",
+   "gives the street reaction but not that it was support"
+  ],
+  "11": [
+   "right",
+   "identical to the reference"
+  ],
+  "12": [
+   "arguable",
+   "Jennifer is the other child the passage names"
+  ],
+  "13": [
+   "arguable",
+   "repeats the port role from the same sentence, not gold mining"
+  ],
+  "14": [
+   "right",
+   "soaking in water, plus the further steps the passage lists"
+  ],
+  "15": [
+   "right",
+   "resigning is what the reference states"
+  ],
+  "16": [
+   "wrong",
+   "73% is the Romanian figure; Sardinian is 75%"
+  ],
+  "17": [
+   "arguable",
+   "the other half of the same sentence, also a response"
+  ],
+  "18": [
+   "right",
+   "same quotation as the reference"
+  ],
+  "19": [
+   "right",
+   "same method as the reference"
+  ],
+  "20": [
+   "arguable",
+   "passage attributes long trips to zoning laws; reference looks wrong"
+  ],
+  "21": [
+   "right",
+   "isolation by distance, as the reference says"
+  ],
+  "22": [
+   "right",
+   "contains like Scripture"
+  ],
+  "23": [
+   "right",
+   "identical to the reference"
+  ],
+  "24": [
+   "right",
+   "includes tied, with the passage's other two ways"
+  ],
+  "25": [
+   "right",
+   "names Yeovil Town, the club in the reference"
+  ],
+  "26": [
+   "right",
+   "identical to the reference"
+  ],
+  "27": [
+   "arguable",
+   "gives the reason behind the irritant the reference names"
+  ],
+  "28": [
+   "right",
+   "fine variations, with more of the passage's sentence"
+  ],
+  "29": [
+   "arguable",
+   "gives the famine that prompted it, not the purpose"
+  ],
+  "30": [
+   "right",
+   "identical to the reference"
+  ],
+  "31": [
+   "right",
+   "contains the Soviet radio signals with surrounding passage words"
+  ],
+  "32": [
+   "right",
+   "says not free"
+  ],
+  "33": [
+   "right",
+   "identical to the reference"
+  ],
+  "34": [
+   "right",
+   "identical to the reference"
+  ],
+  "35": [
+   "arguable",
+   "passage says late nineteenth century; less specific than 1880s"
+  ],
+  "36": [
+   "right",
+   "identical to the reference"
+  ],
+  "37": [
+   "arguable",
+   "a pointer, but leaves out that it was mounted on the gun"
+  ],
+  "38": [
+   "arguable",
+   "gives the Sumerian term rather than the meaning the reference quotes"
+  ],
+  "39": [
+   "right",
+   "identical to the reference"
+  ],
+  "40": [
+   "arguable",
+   "displacement figure from the passage, not the largest-warships statement"
+  ],
+  "41": [
+   "arguable",
+   "the approachability half of the sentence, not the haste-and-abstract reason"
+  ],
+  "42": [
+   "right",
+   "identical to the reference"
+  ],
+  "43": [
+   "right",
+   "identical to the reference"
+  ],
+  "44": [
+   "wrong",
+   "a simple blimp describes the balloon, not how it was tethered"
+  ],
+  "45": [
+   "right",
+   "gives 1907"
+  ],
+  "46": [
+   "arguable",
+   "restates the alliance from the same sentence; no reason given"
+  ],
+  "47": [
+   "arguable",
+   "very bottom is in the same sentence but not the comparison"
+  ],
+  "48": [
+   "right",
+   "same as the reference"
+  ],
+  "49": [
+   "wrong",
+   "repeats the year from the question instead of naming Linux"
+  ],
+  "50": [
+   "arguable",
+   "cleared of the charge is in the passage; reference says collapsed"
+  ],
+  "51": [
+   "right",
+   "rural"
+  ],
+  "52": [
+   "right",
+   "passage wording not very reactive matches the reference's not"
+  ],
+  "53": [
+   "wrong",
+   "four years is the Lions tours; the Triple Crown is yearly"
+  ],
+  "54": [
+   "right",
+   "contains properly basic"
+  ],
+  "55": [
+   "right",
+   "says artificial"
+  ],
+  "56": [
+   "right",
+   "same as the reference"
+  ],
+  "57": [
+   "arguable",
+   "appearance is in the passage but vaguer than the listed features"
+  ],
+  "58": [
+   "arguable",
+   "says increased but not where, which is what was asked"
+  ],
+  "59": [
+   "arguable",
+   "the codon half of the sentence, not the tRNA part"
+  ],
+  "60": [
+   "right",
+   "identical to the reference"
+  ],
+  "61": [
+   "right",
+   "identical to the reference"
+  ],
+  "62": [
+   "arguable",
+   "gives the purpose behind the tasks the reference names"
+  ],
+  "63": [
+   "arguable",
+   "commercial interests only; omits freedom from rival competition"
+  ],
+  "64": [
+   "right",
+   "not one conveys there is no universal definition"
+  ],
+  "65": [
+   "right",
+   "identical to the reference"
+  ],
+  "66": [
+   "right",
+   "same as the reference"
+  ],
+  "67": [
+   "right",
+   "identical to the reference"
+  ],
+  "68": [
+   "arguable",
+   "passage gives dehydration as the reason; reference is the mechanism"
+  ],
+  "69": [
+   "arguable",
+   "quotes the decree's wording rather than calling it mild"
+  ],
+  "70": [
+   "right",
+   "sustainability, with the passage's added detail"
+  ],
+  "71": [
+   "right",
+   "says males"
+  ],
+  "72": [
+   "arguable",
+   "names the outcome in the same sentence, not the category"
+  ],
+  "73": [
+   "arguable",
+   "8th is the per-capita ranking, not the economy's size ranking"
+  ],
+  "74": [
+   "right",
+   "son of the previous Imam"
+  ],
+  "75": [
+   "arguable",
+   "drops over; passage says more than 100"
+  ],
+  "76": [
+   "arguable",
+   "cancelling reactance is the nearer purpose in the same sentence"
+  ],
+  "77": [
+   "right",
+   "same word as the reference"
+  ],
+  "78": [
+   "arguable",
+   "passage's praise of the dance company, not the largest program"
+  ],
+  "79": [
+   "right",
+   "9,400 years"
+  ],
+  "80": [
+   "right",
+   "names Schweidnitz"
+  ],
+  "81": [
+   "arguable",
+   "restates the poor reporting from the same sentence; no reason"
+  ],
+  "82": [
+   "right",
+   "identical to the reference"
+  ],
+  "83": [
+   "arguable",
+   "the alliance is in the passage; reference is the Saxony invasion"
+  ],
+  "84": [
+   "right",
+   "battalions, with the passage's or equivalent"
+  ],
+  "85": [
+   "right",
+   "includes the first-carrier reason with passage context"
+  ],
+  "86": [
+   "right",
+   "identical to the reference"
+  ],
+  "87": [
+   "right",
+   "contains the reference plus passage detail"
+  ],
+  "88": [
+   "arguable",
+   "enriching only; aeration left out"
+  ],
+  "89": [
+   "right",
+   "includes 7 mi"
+  ],
+  "90": [
+   "right",
+   "paying a commutable tax"
+  ],
+  "91": [
+   "arguable",
+   "uncertainties exist is vaguer than saying some were not released"
+  ],
+  "92": [
+   "right",
+   "identical to the reference"
+  ],
+  "93": [
+   "right",
+   "humid continental, as the passage says"
+  ],
+  "94": [
+   "right",
+   "contains polysaccharides and lipid A within the passage's sentence"
+  ],
+  "95": [
+   "right",
+   "same as the reference"
+  ],
+  "96": [
+   "wrong",
+   "gives the very cause the question set aside"
+  ],
+  "97": [
+   "arguable",
+   "French support is the passage's reason; reference only restates the question"
+  ],
+  "98": [
+   "arguable",
+   "the legal ground from the same sentence, not the representation fact"
+  ],
+  "99": [
+   "right",
+   "contains Z(omega)"
+  ],
+  "100": [
+   "right",
+   "identical to the reference"
+  ],
+  "101": [
+   "right",
+   "a range of technologies; the dropped words add little"
+  ],
+  "102": [
+   "right",
+   "same as the reference"
+  ],
+  "103": [
+   "arguable",
+   "arms race is what the interaction is called, not the balance"
+  ],
+  "104": [
+   "arguable",
+   "racial prejudice is Victoria's view, not the family's stated accusations"
+  ],
+  "105": [
+   "arguable",
+   "gives the cab operators' objections behind the refusal"
+  ],
+  "106": [
+   "right",
+   "identical to the reference"
+  ],
+  "107": [
+   "arguable",
+   "Portugal also joined in 1762 per the passage; reference is Spain"
+  ],
+  "108": [
+   "right",
+   "says Democrats"
+  ],
+  "109": [
+   "right",
+   "identical to the reference"
+  ],
+  "110": [
+   "arguable",
+   "names the expansion process, vaguer than the growth of societies"
+  ],
+  "111": [
+   "arguable",
+   "Connecticut Hall is a campus landmark; reference is Hillhouse Avenue"
+  ],
+  "112": [
+   "arguable",
+   "poverty is the passage's cause; reference is limited soap and water"
+  ],
+  "113": [
+   "arguable",
+   "lower-class implies poor but does not say it"
+  ],
+  "114": [
+   "right",
+   "only vertebrates, same fact"
+  ],
+  "115": [
+   "right",
+   "identical to the reference"
+  ],
+  "116": [
+   "right",
+   "contains external senses"
+  ],
+  "117": [
+   "wrong",
+   "repeats the term itself, not another word for it"
+  ],
+  "118": [
+   "right",
+   "identical to the reference"
+  ],
+  "119": [
+   "right",
+   "states the free-rein gamble; only the last word cut off"
+  ],
+  "120": [
+   "right",
+   "same cause; the dropped words add nothing needed"
+  ],
+  "121": [
+   "arguable",
+   "passage says derived from vegetation words; reference says independently"
+  ],
+  "122": [
+   "right",
+   "identical to the reference"
+  ],
+  "123": [
+   "right",
+   "identical to the reference"
+  ],
+  "124": [
+   "wrong",
+   "product keys apply to Pro and RT devices, not Enterprise"
+  ],
+  "125": [
+   "right",
+   "$500,000, the peak the question asks about"
+  ],
+  "126": [
+   "right",
+   "God, plus the passage's Blessed Mother"
+  ],
+  "127": [
+   "arguable",
+   "passage's description of early Sanskrit, not the ritual use"
+  ],
+  "128": [
+   "right",
+   "identical to the reference"
+  ],
+  "129": [
+   "right",
+   "same as the reference"
+  ],
+  "130": [
+   "arguable",
+   "gives the poll figure that shows it, not poorly itself"
+  ],
+  "131": [
+   "arguable",
+   "proximity to Japan is what the passage says; reference differs"
+  ],
+  "132": [
+   "right",
+   "identical to the reference"
+  ],
+  "133": [
+   "right",
+   "identical to the reference"
+  ],
+  "134": [
+   "right",
+   "Senate vote against ratifying Versailles is the reference's cause"
+  ],
+  "135": [
+   "right",
+   "8.1"
+  ],
+  "136": [
+   "right",
+   "identical to the reference"
+  ],
+  "137": [
+   "right",
+   "local weather conditions"
+  ],
+  "138": [
+   "right",
+   "contains the positive-aspects reason"
+  ],
+  "139": [
+   "right",
+   "13 is thirteen"
+  ],
+  "140": [
+   "right",
+   "identical to the reference"
+  ],
+  "141": [
+   "arguable",
+   "where they were obtained, not the select-and-write process"
+  ],
+  "142": [
+   "right",
+   "identical to the reference"
+  ],
+  "143": [
+   "right",
+   "identical to the reference"
+  ],
+  "144": [
+   "right",
+   "says low"
+  ],
+  "145": [
+   "wrong",
+   "that period was the decline; the rise came afterwards"
+  ],
+  "146": [
+   "right",
+   "includes equally"
+  ],
+  "147": [
+   "right",
+   "identical to the reference"
+  ],
+  "148": [
+   "arguable",
+   "slavery only; missions left out"
+  ],
+  "149": [
+   "right",
+   "same as the reference"
+  ],
+  "150": [
+   "right",
+   "3,846"
+  ],
+  "151": [
+   "right",
+   "79"
+  ],
+  "152": [
+   "arguable",
+   "passage gives nature, health and growth; reference says environmentalism"
+  ],
+  "153": [
+   "arguable",
+   "darker colour is another stated purpose besides weather resistance"
+  ],
+  "154": [
+   "right",
+   "identical to the reference"
+  ],
+  "155": [
+   "right",
+   "contains the break-from-action reason"
+  ],
+  "156": [
+   "right",
+   "says large"
+  ],
+  "157": [
+   "right",
+   "one tenth of the national average"
+  ],
+  "158": [
+   "right",
+   "identical to the reference"
+  ],
+  "159": [
+   "arguable",
+   "Cfb is the passage's classification; reference is the description"
+  ],
+  "160": [
+   "arguable",
+   "classified by appearance per the passage; reference is the spectrum image"
+  ],
+  "161": [
+   "arguable",
+   "buoyancy regulation is the mechanism; reference is the resulting movement"
+  ],
+  "162": [
+   "right",
+   "identical to the reference"
+  ],
+  "163": [
+   "right",
+   "sandstorm"
+  ],
+  "164": [
+   "right",
+   "identical to the reference"
+  ],
+  "165": [
+   "right",
+   "identical to the reference"
+  ],
+  "166": [
+   "arguable",
+   "convergent evolution is the passage's term; reference is its description"
+  ],
+  "167": [
+   "arguable",
+   "YouTube's stated purpose in the passage, not the reference's reason"
+  ],
+  "168": [
+   "right",
+   "irregularities"
+  ],
+  "169": [
+   "arguable",
+   "gives the grounds cited, not the refusal itself"
+  ],
+  "170": [
+   "arguable",
+   "passage says a five-part alloy is quinary; reference looks wrong"
+  ],
+  "171": [
+   "wrong",
+   "gives the date, not how he died"
+  ],
+  "172": [
+   "right",
+   "identical to the reference"
+  ],
+  "173": [
+   "right",
+   "identical to the reference"
+  ],
+  "174": [
+   "arguable",
+   "names the indirect method rather than describing it"
+  ],
+  "175": [
+   "right",
+   "says unsuccessful"
+  ],
+  "176": [
+   "right",
+   "says increase"
+  ],
+  "177": [
+   "right",
+   "identical to the reference"
+  ],
+  "178": [
+   "arguable",
+   "height of the peak on the plateau, not the plateau figure"
+  ],
+  "179": [
+   "right",
+   "identical to the reference"
+  ],
+  "180": [
+   "right",
+   "made on demand"
+  ],
+  "181": [
+   "arguable",
+   "passage says scholars saw decline; reference is a mirror"
+  ],
+  "182": [
+   "right",
+   "increasingly common"
+  ],
+  "183": [
+   "arguable",
+   "post-war economic problems, another part of the same sentence"
+  ],
+  "184": [
+   "right",
+   "pride, same as proud"
+  ],
+  "185": [
+   "right",
+   "same as the reference"
+  ],
+  "186": [
+   "right",
+   "identical to the reference"
+  ],
+  "187": [
+   "right",
+   "condemned as fraudulent"
+  ],
+  "188": [
+   "right",
+   "identical to the reference"
+  ],
+  "189": [
+   "right",
+   "same as the reference"
+  ],
+  "190": [
+   "right",
+   "identical to the reference"
+  ],
+  "191": [
+   "arguable",
+   "cyanide compound is the form copper takes, not the agent"
+  ],
+  "192": [
+   "right",
+   "father to son is the patrilineal line"
+  ],
+  "193": [
+   "right",
+   "with their umbrellas; the striking is understood"
+  ],
+  "194": [
+   "arguable",
+   "trespassing is the charge in the passage; reference is the camping"
+  ],
+  "195": [
+   "right",
+   "same as the reference"
+  ],
+  "196": [
+   "right",
+   "identical to the reference"
+  ],
+  "197": [
+   "right",
+   "says overland"
+  ],
+  "198": [
+   "arguable",
+   "says it was an ambition, not that it was seen as difficult"
+  ],
+  "199": [
+   "arguable",
+   "opposition to the war is in the passage; reference is Kerry's statement"
+  ],
+  "200": [
+   "arguable",
+   "gives the name's meaning, not the need to distinguish settlements"
+  ],
+  "201": [
+   "right",
+   "identical to the reference"
+  ],
+  "202": [
+   "right",
+   "identical to the reference"
+  ],
+  "203": [
+   "right",
+   "says western"
+  ],
+  "204": [
+   "right",
+   "identical to the reference"
+  ],
+  "205": [
+   "arguable",
+   "the New York example only, not the general statement"
+  ],
+  "206": [
+   "right",
+   "13.6 km is the same distance as 8.5 mi"
+  ],
+  "207": [
+   "right",
+   "same as the reference"
+  ],
+  "208": [
+   "right",
+   "32x"
+  ],
+  "209": [
+   "right",
+   "identical to the reference"
+  ],
+  "210": [
+   "arguable",
+   "800 km arc is in the passage; reference describes the route"
+  ],
+  "211": [
+   "arguable",
+   "passage says he denied it; the suicide came later"
+  ],
+  "212": [
+   "right",
+   "identical to the reference"
+  ],
+  "213": [
+   "right",
+   "contains the few-jeopardy-opinions reason"
+  ],
+  "214": [
+   "arguable",
+   "the stab wound was Antony's death, though it still means suicide"
+  ],
+  "215": [
+   "right",
+   "Century 21 Exposition is the 1962 World's Fair"
+  ],
+  "216": [
+   "right",
+   "paying protection money"
+  ],
+  "217": [
+   "right",
+   "identical to the reference"
+  ],
+  "218": [
+   "right",
+   "identical to the reference"
+  ],
+  "219": [
+   "right",
+   "identical to the reference"
+  ],
+  "220": [
+   "right",
+   "same as the reference"
+  ],
+  "221": [
+   "right",
+   "says long"
+  ],
+  "222": [
+   "right",
+   "identical to the reference"
+  ],
+  "223": [
+   "right",
+   "9th century"
+  ],
+  "224": [
+   "wrong",
+   "restates the miscarriage and her sadness, not how she coped"
+  ],
+  "225": [
+   "right",
+   "identical to the reference"
+  ],
+  "226": [
+   "arguable",
+   "passage says geographically for this population; racially is the usual case"
+  ],
+  "227": [
+   "right",
+   "identical to the reference"
+  ],
+  "228": [
+   "right",
+   "says repealed"
+  ],
+  "229": [
+   "right",
+   "same as the reference"
+  ],
+  "230": [
+   "wrong",
+   "360 is the acreage; the question asked for square kilometres"
+  ],
+  "231": [
+   "right",
+   "8th"
+  ],
+  "232": [
+   "arguable",
+   "shows scholars split but is cut off before the reference's point"
+  ],
+  "233": [
+   "arguable",
+   "cut off just before the protruding-tracks reason"
+  ]
+ },
+ "summary": {
+  "read": 234,
+  "same_verdict": 217,
+  "verdicts": {
+   "graded_wrong": {
+    "right": 49,
+    "arguable": 74,
+    "wrong": 11
+   },
+   "graded_right": {
+    "right": 100,
+    "arguable": 0,
+    "wrong": 0
+   }
+  },
+  "first_reading": {
+   "graded_wrong": {
+    "right": 54,
+    "arguable": 57,
+    "wrong": 23
+   },
+   "graded_right": {
+    "right": 100,
+    "arguable": 0,
+    "wrong": 0
+   }
+  },
+  "first_then_second": {
+   "graded_wrong": {
+    "right": {
+     "right": 49,
+     "arguable": 5,
+     "wrong": 0
+    },
+    "arguable": {
+     "right": 0,
+     "arguable": 57,
+     "wrong": 0
+    },
+    "wrong": {
+     "right": 0,
+     "arguable": 12,
+     "wrong": 11
+    }
+   },
+   "graded_right": {
+    "right": {
+     "right": 100,
+     "arguable": 0,
+     "wrong": 0
+    },
+    "arguable": {
+     "right": 0,
+     "arguable": 0,
+     "wrong": 0
+    },
+    "wrong": {
+     "right": 0,
+     "arguable": 0,
+     "wrong": 0
+    }
+   }
+  },
+  "made_right_by_the_first_alone": 54,
+  "made_right_by_the_second_alone": 49,
+  "made_right": 49,
+  "made_wrong": 0
+ }
+}

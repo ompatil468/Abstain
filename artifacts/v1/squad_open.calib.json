@@ -1,0 +1,17 @@
+{
+  "threshold": 0.6734830720179248,
+  "alpha": 0.075,
+  "delta": 0.05,
+  "risk_ucb": 0.07392465569202215,
+  "empirical_risk": 0.05813953488372093,
+  "coverage": 0.7755511022044088,
+  "answered": 774,
+  "errors": 45,
+  "n_calibration": 998,
+  "method": "fixed_sequence",
+  "feasible": true,
+  "scorer": "semantic+lexical",
+  "backend": "models\\Qwen2.5-1.5B-Instruct",
+  "k": 10,
+  "temperature": 1.0
+}

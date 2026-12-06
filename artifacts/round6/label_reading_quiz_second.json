@@ -1,0 +1,853 @@
+{
+ "reader": "a second reading by a separate agent, blind to the grading rule's verdicts and to the first reader's",
+ "standard": "plainly right: states what the reference states, at least as specifically as the question asks, and the text says so. Something else the text supports, or only part of what is asked, is arguable, as is an answer the text supports against a reference that looks wrong. Plainly wrong: does not state what the reference states and the text does not support it. Where the text shown is silent on the question, the reference alone decides.",
+ "blind": "read from a shuffled list that showed neither how the rule had graded each answer nor what the first reader had said",
+ "verdicts": {
+  "0": [
+   "right",
+   "Same name as the reference; text names Miller's play."
+  ],
+  "1": [
+   "right",
+   "Pancho Villa given with his formal first name; text agrees."
+  ],
+  "2": [
+   "right",
+   "Adam's rib, reworded; text says so."
+  ],
+  "3": [
+   "right",
+   "Mike Hammer, exactly the reference; text confirms."
+  ],
+  "4": [
+   "right",
+   "Simon Bolivar, same person as the reference."
+  ],
+  "5": [
+   "right",
+   "Dry ice, as the text states."
+  ],
+  "6": [
+   "right",
+   "Scotland, matching the reference and the text."
+  ],
+  "7": [
+   "arguable",
+   "Gives the colony's old name, which the text supports, not Haiti."
+  ],
+  "8": [
+   "right",
+   "Middle ear is within the ear and more specific; text says so."
+  ],
+  "9": [
+   "arguable",
+   "Yolanda is the storm's other name per the text, not Haiyan."
+  ],
+  "10": [
+   "right",
+   "1919, as reference and text."
+  ],
+  "11": [
+   "wrong",
+   "Names the Post Office secretary, not the novelist Trollope."
+  ],
+  "12": [
+   "right",
+   "Davy Crockett, matching the reference and text."
+  ],
+  "13": [
+   "right",
+   "Neurons, matching the reference and text."
+  ],
+  "14": [
+   "right",
+   "Saturn, matching the reference and text."
+  ],
+  "15": [
+   "wrong",
+   "Text gives France for the World Cup; Germany was Euro 1996."
+  ],
+  "16": [
+   "right",
+   "Adam's apple, as reference and text."
+  ],
+  "17": [
+   "arguable",
+   "Names the sisters' original song, which the text supports, not Happy Birthday."
+  ],
+  "18": [
+   "right",
+   "Colorado, as reference and text."
+  ],
+  "19": [
+   "arguable",
+   "Agrippina was also a wife of Claudius per the text, not Messalina."
+  ],
+  "20": [
+   "wrong",
+   "Only repeats a word from the question; no allergic reaction stated."
+  ],
+  "21": [
+   "right",
+   "East and West Berlin, same two places."
+  ],
+  "22": [
+   "right",
+   "James Garner, as reference and text."
+  ],
+  "23": [
+   "right",
+   "Dick Van Dyke, as reference and text."
+  ],
+  "24": [
+   "right",
+   "Fast Eddie is the usual short name; no doubt who is meant."
+  ],
+  "25": [
+   "right",
+   "Leonard Bernstein, as reference and text."
+  ],
+  "26": [
+   "arguable",
+   "Text places the fracture in the forearm near the wrist; broader term."
+  ],
+  "27": [
+   "arguable",
+   "Chiricahua is a narrower group within the Apache."
+  ],
+  "28": [
+   "right",
+   "HMS Pinafore given with its full title."
+  ],
+  "29": [
+   "right",
+   "Fuller form of Tchaikovsky; text silent, reference decides."
+  ],
+  "30": [
+   "right",
+   "Brian Sewell, as reference and text."
+  ],
+  "31": [
+   "right",
+   "Bela Bartok, as reference and text."
+  ],
+  "32": [
+   "right",
+   "Blades is the club's name; text says so."
+  ],
+  "33": [
+   "right",
+   "Home Alone, as reference and text."
+  ],
+  "34": [
+   "wrong",
+   "Kiribati moved the line in 1995; the 2011 case is Samoa."
+  ],
+  "35": [
+   "right",
+   "Velvet Revolution, as reference and text."
+  ],
+  "36": [
+   "right",
+   "Surname leaves no doubt John Denver is meant; text uses it too."
+  ],
+  "37": [
+   "right",
+   "Fat, with a qualifier; text says rendered fat."
+  ],
+  "38": [
+   "right",
+   "Aung San Suu Kyi, as reference and text."
+  ],
+  "39": [
+   "wrong",
+   "Jefferson is on the two-dollar bill, not the twenty."
+  ],
+  "40": [
+   "right",
+   "Dharma, as reference and text."
+  ],
+  "41": [
+   "right",
+   "Puccini, exactly the reference; text confirms."
+  ],
+  "42": [
+   "right",
+   "Surname identifies Phil Spector without doubt in this context."
+  ],
+  "43": [
+   "right",
+   "Australia and England, as reference and text."
+  ],
+  "44": [
+   "right",
+   "Battle, as reference and text."
+  ],
+  "45": [
+   "right",
+   "Wilde is a common short form; no doubt who is meant."
+  ],
+  "46": [
+   "right",
+   "Welles is a common short form; text silent, reference decides."
+  ],
+  "47": [
+   "right",
+   "Ford plainly means Henry Ford here; text uses the surname."
+  ],
+  "48": [
+   "right",
+   "Cocaine, as reference and text."
+  ],
+  "49": [
+   "wrong",
+   "Mel Brooks is not Dom DeLuise; text does not support it."
+  ],
+  "50": [
+   "right",
+   "Arthur Wellesley, as reference and text."
+  ],
+  "51": [
+   "arguable",
+   "Names the site's stones rather than calling them menhirs or standing stones."
+  ],
+  "52": [
+   "right",
+   "Jason, as reference and text."
+  ],
+  "53": [
+   "wrong",
+   "Brooklyn was the former home; text says they moved to Los Angeles."
+  ],
+  "54": [
+   "right",
+   "Birdman of Alcatraz, as reference and text."
+  ],
+  "55": [
+   "arguable",
+   "Brooklyn is the borough, narrower than the city asked for."
+  ],
+  "56": [
+   "right",
+   "360 with the unit added."
+  ],
+  "57": [
+   "right",
+   "Copenhagen, matching the reference."
+  ],
+  "58": [
+   "right",
+   "A Series of Unfortunate Events, as reference and text."
+  ],
+  "59": [
+   "right",
+   "Surname clearly identifies Dick Whittington; text says so."
+  ],
+  "60": [
+   "right",
+   "Canada, as reference and text."
+  ],
+  "61": [
+   "right",
+   "Michel Roux Jr is the same chef per the text."
+  ],
+  "62": [
+   "wrong",
+   "Four points is for a game, not the ten-point tiebreak."
+  ],
+  "63": [
+   "wrong",
+   "Handel wrote Belshazzar; the text gives Walton for Belshazzar's Feast."
+  ],
+  "64": [
+   "arguable",
+   "Gives the year 1859, not the decade asked for, though it implies it."
+  ],
+  "65": [
+   "right",
+   "Luxembourg, as reference and text."
+  ],
+  "66": [
+   "right",
+   "Spandau Ballet, as reference and text."
+  ],
+  "67": [
+   "arguable",
+   "Mammal is a broader term than sheep; text supports it."
+  ],
+  "68": [
+   "right",
+   "Beyonce, as reference and text."
+  ],
+  "69": [
+   "right",
+   "Tunisia, as reference and text."
+  ],
+  "70": [
+   "right",
+   "J K Rowling, as reference and text."
+  ],
+  "71": [
+   "right",
+   "Brown with the title Parson around it; text agrees."
+  ],
+  "72": [
+   "right",
+   "Martin Luther King Jr, same person."
+  ],
+  "73": [
+   "right",
+   "Colombian is the nationality form of Colombia; text agrees."
+  ],
+  "74": [
+   "right",
+   "Fallopian tube, singular of the reference."
+  ],
+  "75": [
+   "wrong",
+   "The Shard is a different building, not the Canary Wharf location."
+  ],
+  "76": [
+   "right",
+   "Carson City, as reference and text."
+  ],
+  "77": [
+   "arguable",
+   "Dancing is broader than ballet; text supports dancer."
+  ],
+  "78": [
+   "right",
+   "Scotland, as reference and text."
+  ],
+  "79": [
+   "right",
+   "Montgomery, as reference and text."
+  ],
+  "80": [
+   "wrong",
+   "Dam bridge is not an aqueduct; text does not link it to water supply."
+  ],
+  "81": [
+   "right",
+   "1789, as reference and text."
+  ],
+  "82": [
+   "right",
+   "Robert De Niro, as reference and text."
+  ],
+  "83": [
+   "wrong",
+   "Australia is not Chile; text concerns Hunter Valley."
+  ],
+  "84": [
+   "right",
+   "Bogota, as reference and text."
+  ],
+  "85": [
+   "right",
+   "Both athletes named, order reversed."
+  ],
+  "86": [
+   "right",
+   "Suzi Quatro, as reference and text."
+  ],
+  "87": [
+   "arguable",
+   "Ocean is a near-synonym of sea; text uses open-ocean."
+  ],
+  "88": [
+   "arguable",
+   "Text supports back of head or skull base against reference neck."
+  ],
+  "89": [
+   "right",
+   "Poland, matching the reference."
+  ],
+  "90": [
+   "right",
+   "Spike is the common short form of Spike TV."
+  ],
+  "91": [
+   "right",
+   "The Streets, as reference and text."
+  ],
+  "92": [
+   "arguable",
+   "A description the text supports, not the name Pilgrim Fathers."
+  ],
+  "93": [
+   "right",
+   "Google is the usual short form of Google search engine."
+  ],
+  "94": [
+   "wrong",
+   "Drax is another villain; Kiel played Jaws per the text."
+  ],
+  "95": [
+   "right",
+   "Passepartout, the usual name of the valet; text agrees."
+  ],
+  "96": [
+   "right",
+   "Arthur Pendragon is King Arthur; text names him so."
+  ],
+  "97": [
+   "arguable",
+   "Names the petrol-oil mixture, not the oil itself; text supports the term."
+  ],
+  "98": [
+   "right",
+   "Red with a qualifier; text says deep red."
+  ],
+  "99": [
+   "right",
+   "Internet Service Provider with words around it."
+  ],
+  "100": [
+   "right",
+   "Neo-Babylonian Empire is the Babylonian kingdom; text says so."
+  ],
+  "101": [
+   "wrong",
+   "A protractor is not a set-square; text gives no support."
+  ],
+  "102": [
+   "right",
+   "Bleak House, as reference and text."
+  ],
+  "103": [
+   "right",
+   "Cyprus, as reference and text."
+  ],
+  "104": [
+   "right",
+   "Fills the blank correctly: reverse Turing test."
+  ],
+  "105": [
+   "right",
+   "Hyundai Motor Company, as reference and text."
+  ],
+  "106": [
+   "wrong",
+   "Repeats the old name Edo; the current name Tokyo was asked."
+  ],
+  "107": [
+   "right",
+   "Red with the word wine added; text agrees."
+  ],
+  "108": [
+   "right",
+   "Daily Bugle, as reference and text."
+  ],
+  "109": [
+   "right",
+   "Rugby union is rugby, more specific; text agrees."
+  ],
+  "110": [
+   "right",
+   "Jakarta, as reference and text."
+  ],
+  "111": [
+   "arguable",
+   "Mahayana is a branch of Buddhism, narrower than the religion asked."
+  ],
+  "112": [
+   "right",
+   "Turkey, as reference and text."
+  ],
+  "113": [
+   "right",
+   "The Humber, as reference and text."
+  ],
+  "114": [
+   "wrong",
+   "Names the factory, not the novel asked for."
+  ],
+  "115": [
+   "right",
+   "Stinging nettle is the nettle, more specific; text says so."
+  ],
+  "116": [
+   "arguable",
+   "Trains is a near-synonym of rail; text silent on transport."
+  ],
+  "117": [
+   "arguable",
+   "First name only; Ben Affleck's full name is needed."
+  ],
+  "118": [
+   "right",
+   "Tacitus, as reference and text."
+  ],
+  "119": [
+   "wrong",
+   "Roosevelt came later; Hoover was president in 1929."
+  ],
+  "120": [
+   "right",
+   "Upper Volta, short form of the reference; text agrees."
+  ],
+  "121": [
+   "right",
+   "Space Jam, as reference and text."
+  ],
+  "122": [
+   "right",
+   "Spain, as reference and text."
+  ],
+  "123": [
+   "right",
+   "Prussia, as reference and text."
+  ],
+  "124": [
+   "right",
+   "Piaf alone leaves no doubt; text uses it."
+  ],
+  "125": [
+   "right",
+   "Gordon Bennett Cup, as reference and text."
+  ],
+  "126": [
+   "right",
+   "Sue Ryder, as reference and text."
+  ],
+  "127": [
+   "right",
+   "Jeffrey Archer, as reference and text."
+  ],
+  "128": [
+   "right",
+   "Mumps, as reference and text."
+  ],
+  "129": [
+   "wrong",
+   "Eagle is two under par; text gives albatross for three."
+  ],
+  "130": [
+   "right",
+   "Val Doonican, as reference and text."
+  ],
+  "131": [
+   "right",
+   "Hawaii, spelled with an okina; text agrees."
+  ],
+  "132": [
+   "wrong",
+   "Names her late first husband, not Nelson Mandela."
+  ],
+  "133": [
+   "right",
+   "Famous Players Film Company, as reference and text."
+  ],
+  "134": [
+   "right",
+   "Wolfgang Amadeus Mozart, as reference and text."
+  ],
+  "135": [
+   "right",
+   "Fuller form of Jane Horrocks; text says so."
+  ],
+  "136": [
+   "wrong",
+   "Italy is not Spain; text does not say Italy produces most."
+  ],
+  "137": [
+   "right",
+   "Firethorn, as reference and text."
+  ],
+  "138": [
+   "right",
+   "Bactrian, as reference and text."
+  ],
+  "139": [
+   "arguable",
+   "Text says heating in Japan, against the reference cooking."
+  ],
+  "140": [
+   "right",
+   "Being buried alive, as reference and text."
+  ],
+  "141": [
+   "right",
+   "Georges Braque, as reference and text."
+  ],
+  "142": [
+   "arguable",
+   "Text ties the patent to the mouse; reference cursor looks doubtful."
+  ],
+  "143": [
+   "right",
+   "Usk with River added; text agrees."
+  ],
+  "144": [
+   "right",
+   "Excerpt from A Teenage Opera, as reference and text."
+  ],
+  "145": [
+   "right",
+   "Mark Darcy, as reference and text."
+  ],
+  "146": [
+   "right",
+   "Monaghan with the first name added; text agrees."
+  ],
+  "147": [
+   "right",
+   "Greyfriars with School added; text agrees."
+  ],
+  "148": [
+   "right",
+   "The Last King of Scotland, as reference and text."
+  ],
+  "149": [
+   "wrong",
+   "Oceanic is a fictional airline, not Malaysia Airlines."
+  ],
+  "150": [
+   "right",
+   "Corryvreckan, as reference and text."
+  ],
+  "151": [
+   "right",
+   "From Russia with Love, as reference and text."
+  ],
+  "152": [
+   "right",
+   "Raw beef is raw meat, more specific; text says both."
+  ],
+  "153": [
+   "wrong",
+   "Thor is the thunder god; Loki was asked for."
+  ],
+  "154": [
+   "arguable",
+   "Only Pluto given; the Kuiper Belt half is missing."
+  ],
+  "155": [
+   "right",
+   "Mr Pilkington, as reference and text."
+  ],
+  "156": [
+   "arguable",
+   "Firearm is a near-synonym of gun, taken from the text."
+  ],
+  "157": [
+   "right",
+   "Kigali, as reference and text."
+  ],
+  "158": [
+   "right",
+   "The Summer of Love, as reference and text."
+  ],
+  "159": [
+   "wrong",
+   "Repeats the old name from the question; biathlon was asked."
+  ],
+  "160": [
+   "right",
+   "Andy Warhol, as reference and text."
+  ],
+  "161": [
+   "wrong",
+   "Repeats the word bonobo; does not say ape."
+  ],
+  "162": [
+   "right",
+   "Feet, plural of foot."
+  ],
+  "163": [
+   "right",
+   "Diamond, singular of the reference; text agrees."
+  ],
+  "164": [
+   "right",
+   "Rocket scientist, matching the reference."
+  ],
+  "165": [
+   "right",
+   "Mr Whoppit, as reference and text."
+  ],
+  "166": [
+   "right",
+   "The golden apples are the Hesperides' apples; text says so."
+  ],
+  "167": [
+   "arguable",
+   "Text shows Gauguin stayed in Martinique, but Tahiti is the chief association."
+  ],
+  "168": [
+   "arguable",
+   "Lohengrin is another eponymous Wagner knight in the text, not Parsifal."
+  ],
+  "169": [
+   "right",
+   "1960s, as reference and text."
+  ],
+  "170": [
+   "right",
+   "Daegu, as reference and text."
+  ],
+  "171": [
+   "right",
+   "Persian Gulf, as reference and text."
+  ],
+  "172": [
+   "right",
+   "Infectious mononucleosis, fuller form of the reference."
+  ],
+  "173": [
+   "arguable",
+   "Question names no series; text supports Manchester for the series it describes."
+  ],
+  "174": [
+   "right",
+   "Stone Mountain, as reference and text."
+  ],
+  "175": [
+   "arguable",
+   "Text lists Falcons among his teams; not the Eagles the reference wants."
+  ],
+  "176": [
+   "wrong",
+   "Weinberg sold the Blazers; the text ties the move threat to Behring."
+  ],
+  "177": [
+   "arguable",
+   "Conjuring is a near-synonym of magic, taken from the text."
+  ],
+  "178": [
+   "right",
+   "Avro, as reference and text."
+  ],
+  "179": [
+   "right",
+   "Cartier, the surname asked for; text agrees."
+  ],
+  "180": [
+   "wrong",
+   "Federer was the 2012 Olympic final; Djokovic was asked."
+  ],
+  "181": [
+   "right",
+   "Spain, as reference and text."
+  ],
+  "182": [
+   "arguable",
+   "Infection is the broader term the text defines, not sepsis."
+  ],
+  "183": [
+   "right",
+   "Kursk, as reference and text."
+  ],
+  "184": [
+   "wrong",
+   "Van is the stage name; text shows the first name is George."
+  ],
+  "185": [
+   "right",
+   "Ali alone leaves no doubt Muhammad Ali is meant."
+  ],
+  "186": [
+   "wrong",
+   "Saturn is not Neptune; text only mentions Voyager visits."
+  ],
+  "187": [
+   "right",
+   "B3 with the word vitamin; text agrees."
+  ],
+  "188": [
+   "arguable",
+   "Text lists Turnbull and Asser as a Jermyn Street shirtmaker too."
+  ]
+ },
+ "summary": {
+  "read": 189,
+  "same_verdict": 174,
+  "verdicts": {
+   "graded_wrong": {
+    "right": 5,
+    "arguable": 24,
+    "wrong": 28
+   },
+   "graded_right": {
+    "right": 127,
+    "arguable": 5,
+    "wrong": 0
+   },
+   "passed_on_overlap_alone": {
+    "right": 27,
+    "arguable": 5,
+    "wrong": 0
+   },
+   "passed_otherwise_sampled": {
+    "right": 100,
+    "arguable": 0,
+    "wrong": 0
+   }
+  },
+  "first_reading": {
+   "graded_wrong": {
+    "right": 11,
+    "arguable": 11,
+    "wrong": 35
+   },
+   "graded_right": {
+    "right": 127,
+    "arguable": 5,
+    "wrong": 0
+   },
+   "passed_on_overlap_alone": {
+    "right": 27,
+    "arguable": 5,
+    "wrong": 0
+   },
+   "passed_otherwise_sampled": {
+    "right": 100,
+    "arguable": 0,
+    "wrong": 0
+   }
+  },
+  "first_then_second": {
+   "graded_wrong": {
+    "right": {
+     "right": 5,
+     "arguable": 6,
+     "wrong": 0
+    },
+    "arguable": {
+     "right": 0,
+     "arguable": 11,
+     "wrong": 0
+    },
+    "wrong": {
+     "right": 0,
+     "arguable": 7,
+     "wrong": 28
+    }
+   },
+   "graded_right": {
+    "right": {
+     "right": 126,
+     "arguable": 1,
+     "wrong": 0
+    },
+    "arguable": {
+     "right": 1,
+     "arguable": 4,
+     "wrong": 0
+    },
+    "wrong": {
+     "right": 0,
+     "arguable": 0,
+     "wrong": 0
+    }
+   }
+  },
+  "made_right_by_the_first_alone": 11,
+  "made_right_by_the_second_alone": 5,
+  "made_right": 5,
+  "made_wrong": 0,
+  "made_wrong_among_those_passed_on_overlap_alone": 0,
+  "made_wrong_among_the_sample_of_other_passed_answers": 0
+ }
+}

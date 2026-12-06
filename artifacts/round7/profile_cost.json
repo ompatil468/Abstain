@@ -1,0 +1,35 @@
+{
+  "passage given": {
+    "questions": 120,
+    "nli_questions": 48,
+    "seconds_per_question": {
+      "answer": 0.33435757583333536,
+      "samples": 0.5298621350000019,
+      "plain": 0.07449493499999942,
+      "informed": 0.08045523833333543,
+      "nli_cpu": 0.8416076374999998
+    },
+    "tokens_per_question": {
+      "prompt": 406.275,
+      "check_plain": 224.90833333333333,
+      "check_informed": 246.425
+    }
+  },
+  "three passages looked up": {
+    "questions": 120,
+    "nli_questions": 48,
+    "seconds_per_question": {
+      "answer": 0.39325116833333407,
+      "samples": 0.8997043075000003,
+      "plain": 0.135685564166666,
+      "informed": 0.14066508499999866,
+      "nli_cpu": 1.9521985312499954
+    },
+    "tokens_per_question": {
+      "prompt": 626.65,
+      "check_plain": 444.3666666666667,
+      "check_informed": 466.05833333333334
+    }
+  },
+  "thermal": "thermal: peak 62C, 0 cooldown pause(s) totalling 0.0 min"
+}

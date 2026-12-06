@@ -1,0 +1,12 @@
+{
+  "passage given": {
+    "questions": 48,
+    "clustering_seconds_per_question": 0.3698094937500021,
+    "passage_check_seconds_per_question": 0.30842367500000023
+  },
+  "three passages looked up": {
+    "questions": 48,
+    "clustering_seconds_per_question": 1.0834723124999972,
+    "passage_check_seconds_per_question": 0.6278596229166643
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "squad_open": {
+    "questions": 3000,
+    "training": 2000,
+    "wrong_if_all": 0.094,
+    "by_draws": {
+      "0": {
+        "auroc": 0.8077539283682725,
+        "calls_per_question": 11,
+        "weights": {
+          "lexical_diversity": 0.15956809876036845,
+          "semantic_entropy": 0.3408569562017783,
+          "semantic_cluster_count": 0.21815549708839566,
+          "answer_support": 0.23372211630390757,
+          "answer_length": -0.21579040684191517,
+          "not_in_passage": 0.07942714302164838,
+          "grounding": 0.23977030814470132,
+          "grounding_contradicted": 0.14026270554329687
+        },
+        "0.05": {
+          "answered": 0.5805416666666666,
+          "wrong": 0.03605103996685618,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.9686250000000001,
+          "wrong": 0.07991815377119535,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.9993333333333334,
+          "wrong": 0.09272920370945367,
+          "refuted": 0.0
+        }
+      },
+      "1": {
+        "auroc": 0.8086280588041895,
+        "calls_per_question": 13,
+        "weights": {
+          "lexical_diversity": 0.15999817564344346,
+          "semantic_entropy": 0.334692802121389,
+          "semantic_cluster_count": 0.21671739054987116,
+          "answer_support": 0.23330945529542743,
+          "answer_length": -0.21262648790468108,
+          "not_in_passage": 0.07785026393747863,
+          "self_check": 0.06776638302479877,
+          "self_check_plain": -0.01384486127750605,
+          "grounding": 0.23571232302676698,
+          "grounding_contradicted": 0.13888479218862942
+        },
+        "0.05": {
+          "answered": 0.5894999999999999,
+          "wrong": 0.03661887589397431,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.9687916666666668,
+          "wrong": 0.07985439405797451,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.9993333333333334,
+          "wrong": 0.09272920370945367,
+          "refuted": 0.0
+        }
+      },
+      "3": {
+        "auroc": 0.8123763823002939,
+        "calls_per_question": 17,
+        "weights": {
+          "lexical_diversity": 0.16735921555307984,
+          "semantic_entropy": 0.2386699549380221,
+          "semantic_cluster_count": 0.19393303681981763,
+          "answer_support": 0.17188293022357035,
+          "answer_length": -0.1094768755550005,
+          "not_in_passage": 0.06399698117334135,
+          "self_check": 0.11231841212728057,
+          "self_check_plain": 0.02054067114016499,
+          "grounding": 0.17336150279297974,
+          "grounding_contradicted": 0.12506546805587312
+        },
+        "0.05": {
+          "answered": 0.6965,
+          "wrong": 0.03518823930354399,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.9691666666666666,
+          "wrong": 0.07995482745309845,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.9992916666666668,
+          "wrong": 0.09269102465081237,
+          "refuted": 0.0
+        }
+      },
+      "5": {
+        "auroc": 0.8122341730204208,
+        "calls_per_question": 21,
+        "weights": {
+          "lexical_diversity": 0.1674157927975856,
+          "semantic_entropy": 0.23502583408805752,
+          "semantic_cluster_count": 0.19068592025674572,
+          "answer_support": 0.17170945131590737,
+          "answer_length": -0.10775116619890161,
+          "not_in_passage": 0.06488636070683988,
+          "self_check": 0.14259780988921783,
+          "self_check_plain": 0.0113142920390444,
+          "grounding": 0.16956090064819768,
+          "grounding_contradicted": 0.12376023827850526
+        },
+        "0.05": {
+          "answered": 0.7015,
+          "wrong": 0.03558062222405105,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.9680416666666668,
+          "wrong": 0.07999887998763393,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.9992916666666668,
+          "wrong": 0.09269102465081237,
+          "refuted": 0.0
+        }
+      }
+    }
+  },
+  "trivia_enwiki_train": {
+    "questions": 1000,
+    "training": 1000,
+    "wrong_if_all": 0.346,
+    "by_draws": {
+      "0": {
+        "auroc": 0.7680481165261354,
+        "calls_per_question": 11,
+        "weights": {
+          "lexical_diversity": -0.13090983191890262,
+          "semantic_entropy": 0.24613457630727886,
+          "semantic_cluster_count": 0.36721176147441287,
+          "answer_support": 0.4616819230590484,
+          "answer_length": -0.19409278068710575,
+          "not_in_passage": -0.16974747102096432,
+          "lookup_ambiguity": 0.19926477790530736,
+          "lookup_weakness": 0.23776799937778959,
+          "grounding": 0.10074984307662788,
+          "grounding_contradicted": 0.40473736999005466
+        },
+        "0.05": {
+          "answered": 0.0,
+          "wrong": NaN,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.01075,
+          "wrong": 0.1145320197044335,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.3405,
+          "wrong": 0.13375834195659692,
+          "refuted": 0.0
+        }
+      },
+      "1": {
+        "auroc": 0.8033709851337257,
+        "calls_per_question": 13,
+        "weights": {
+          "lexical_diversity": -0.25511459184669627,
+          "semantic_entropy": 0.09334124299958235,
+          "semantic_cluster_count": 0.413391237477196,
+          "answer_support": 0.6449743614435913,
+          "answer_length": -0.21598736580125485,
+          "not_in_passage": -0.2360267372673877,
+          "self_check": 0.21019702752163574,
+          "self_check_plain": 0.3425218567429782,
+          "lookup_ambiguity": 0.20374279977815138,
+          "lookup_weakness": 0.19992631730247892,
+          "grounding": -0.02008276782392361,
+          "grounding_contradicted": 0.455050714264836
+        },
+        "0.05": {
+          "answered": 0.0,
+          "wrong": NaN,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.018,
+          "wrong": 0.07546439628482972,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.4725,
+          "wrong": 0.14263001335204842,
+          "refuted": 0.0
+        }
+      },
+      "3": {
+        "auroc": 0.8172031606300048,
+        "calls_per_question": 17,
+        "weights": {
+          "lexical_diversity": -0.2052302048058739,
+          "semantic_entropy": 0.03518374252327213,
+          "semantic_cluster_count": 0.39160082902444554,
+          "answer_support": 0.6350731097274702,
+          "answer_length": -0.211512489297284,
+          "not_in_passage": -0.2717657244892757,
+          "self_check": 0.2731688544488201,
+          "self_check_plain": 0.5011104156919428,
+          "lookup_ambiguity": 0.1982339743568835,
+          "lookup_weakness": 0.1721040891940324,
+          "grounding": -0.08703150356772714,
+          "grounding_contradicted": 0.4832967557564677
+        },
+        "0.05": {
+          "answered": 0.0,
+          "wrong": NaN,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.01125,
+          "wrong": 0.06666666666666667,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.5663750000000001,
+          "wrong": 0.15457280014389685,
+          "refuted": 0.0
+        }
+      },
+      "5": {
+        "auroc": 0.8198635343197044,
+        "calls_per_question": 21,
+        "weights": {
+          "lexical_diversity": -0.0361172453850293,
+          "semantic_entropy": 0.11910475592683453,
+          "semantic_cluster_count": 0.27695652751774624,
+          "answer_support": 0.4316423086814339,
+          "answer_length": -0.1558251283297713,
+          "not_in_passage": -0.2582081959074088,
+          "self_check": 0.273016093473942,
+          "self_check_plain": 0.48668290090015853,
+          "lookup_ambiguity": 0.18798665202762044,
+          "lookup_weakness": 0.16488611761713012,
+          "grounding": -0.06710841419144319,
+          "grounding_contradicted": 0.4372485558397973
+        },
+        "0.05": {
+          "answered": 0.0,
+          "wrong": NaN,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.013374999999999998,
+          "wrong": 0.06524822695035461,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.577625,
+          "wrong": 0.1549105842877569,
+          "refuted": 0.0
+        }
+      }
+    }
+  }
+}

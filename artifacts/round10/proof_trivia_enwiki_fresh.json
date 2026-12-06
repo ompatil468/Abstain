@@ -1,0 +1,121 @@
+{
+  "evaluation": "trivia_enwiki_fresh",
+  "training": [
+    "nq_enwiki_train",
+    "trivia_enwiki_train"
+  ],
+  "questions": 2500,
+  "training_questions": 2000,
+  "wrong_if_all": 0.336,
+  "auroc": 0.8996787148594378,
+  "auroc_cheap": 0.896943488238669,
+  "full_weights": {
+    "neg_mean_logprob": -0.0561786421015159,
+    "predictive_entropy": -0.16265875217223605,
+    "lexical_diversity": -0.0524293986527747,
+    "semantic_entropy": 0.220285016226711,
+    "semantic_cluster_count": -0.015412745165268667,
+    "neg_sum_logprob": 0.23011945897420524,
+    "min_token_logprob": -0.08770211968857108,
+    "first_token_logprob": 0.1450582067980778,
+    "answer_support": 0.217424333295404,
+    "answer_length": -0.12922796638005324,
+    "not_in_passage": -0.21404947216054257,
+    "self_check": -0.26479025246847315,
+    "self_check_plain": 0.5620715858697765,
+    "lookup_ambiguity": 0.15335596907969504,
+    "lookup_weakness": 0.06973140264413817,
+    "grounding": -0.18093354739955633,
+    "grounding_contradicted": 0.3202508089628054,
+    "activation_probe": 1.0295880868182745,
+    "check_probe": 0.5861133071262719
+  },
+  "cheap_weights": {
+    "neg_mean_logprob": -0.12182442300016795,
+    "neg_sum_logprob": 0.2791301060573455,
+    "min_token_logprob": 0.12042973018312143,
+    "first_token_logprob": 0.14366000521530267,
+    "answer_length": -0.08444667264695283,
+    "not_in_passage": -0.20353783922168173,
+    "self_check_plain": 0.5469627700101203,
+    "lookup_ambiguity": 0.1763249500422842,
+    "lookup_weakness": 0.024877086226222797,
+    "grounding": -0.2070562549966389,
+    "grounding_contradicted": 0.3378638623542623,
+    "activation_probe": 1.3775160097227899
+  },
+  "text_holds_an_answer": 0.7764,
+  "promises": {
+    "0.02": {
+      "fused_cheap": {
+        "answered": 0.0388,
+        "wrong_when_answered": 0.015023534782913994,
+        "certified": 0.2,
+        "refuted": 0.0
+      },
+      "fused": {
+        "answered": 0.029859999999999998,
+        "wrong_when_answered": 0.016531541645453982,
+        "certified": 0.14,
+        "refuted": 0.0
+      }
+    },
+    "0.03": {
+      "fused_cheap": {
+        "answered": 0.09237999999999999,
+        "wrong_when_answered": 0.014131671085595144,
+        "certified": 0.44,
+        "refuted": 0.0
+      },
+      "fused": {
+        "answered": 0.05024,
+        "wrong_when_answered": 0.017192274529808718,
+        "certified": 0.2,
+        "refuted": 0.0
+      }
+    },
+    "0.05": {
+      "fused": {
+        "answered": 0.33548,
+        "wrong_when_answered": 0.026903232711294366,
+        "certified": 1.0,
+        "refuted": 0.0
+      },
+      "fused_cheap": {
+        "answered": 0.33324,
+        "wrong_when_answered": 0.02576131613996922,
+        "certified": 1.0,
+        "refuted": 0.0
+      }
+    },
+    "0.10": {
+      "fused": {
+        "answered": 0.5563,
+        "wrong_when_answered": 0.07852612247813165,
+        "certified": 1.0,
+        "refuted": 0.0
+      },
+      "fused_cheap": {
+        "answered": 0.55354,
+        "wrong_when_answered": 0.07748698308287458,
+        "certified": 1.0,
+        "refuted": 0.0
+      }
+    },
+    "0.20": {
+      "fused": {
+        "answered": 0.74086,
+        "wrong_when_answered": 0.17111260169195547,
+        "certified": 1.0,
+        "refuted": 0.0
+      },
+      "fused_cheap": {
+        "answered": 0.73956,
+        "wrong_when_answered": 0.1698304128280397,
+        "certified": 1.0,
+        "refuted": 0.0
+      }
+    }
+  },
+  "minutes": 0.36561968326568606
+}

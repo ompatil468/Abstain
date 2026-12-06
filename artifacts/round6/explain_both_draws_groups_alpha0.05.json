@@ -1,0 +1,35 @@
+{
+  "scorer": "fused",
+  "alpha": 0.05,
+  "splits": 50,
+  "marginal_certified_rate": 0.78,
+  "overall": {
+    "marginal_coverage": 0.1339885496183206,
+    "marginal_risk": 0.037815126050420166,
+    "grouped_coverage": 0.01075381679389313,
+    "grouped_risk": 0.05678793256433008
+  },
+  "groups": [
+    {
+      "group": "first_draw",
+      "n": 3000,
+      "calibrated_as": "first_draw",
+      "marginal_coverage": 0.13562061553330113,
+      "marginal_risk": 0.04103698243027399,
+      "grouped_certified_rate": 0.1,
+      "grouped_coverage": 0.01466348957725826,
+      "grouped_risk": 0.05113636363636364
+    },
+    {
+      "group": "second_draw",
+      "n": 2240,
+      "calibrated_as": "second_draw",
+      "marginal_coverage": 0.13180163886842164,
+      "marginal_risk": 0.03337286125698797,
+      "grouped_certified_rate": 0.02,
+      "grouped_coverage": 0.005514993189988166,
+      "grouped_risk": 0.07692307692307693
+    }
+  ],
+  "policy_groups": []
+}

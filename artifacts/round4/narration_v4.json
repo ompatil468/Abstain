@@ -1,0 +1,50 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-3%",
+  "beats": [
+    {
+      "id": "s1",
+      "text": "Ask a language model a question it can't answer, and it won't tell you. It will guess, in exactly the same confident voice."
+    },
+    {
+      "id": "s2",
+      "text": "I asked a model to rate every one of its own answers. It gave itself 100 out of 100 on 67% of the answers it got wrong."
+    },
+    {
+      "id": "s3",
+      "text": "So abstain stops asking the model how sure it is, and measures it instead. Ask the same question ten times. If the answers agree, that is a good sign. If they scatter, it is a warning."
+    },
+    {
+      "id": "s4",
+      "text": "Here, the passage never says who commanded the mission. Ten samples, four different answers, one of them an astronaut who does not exist. Refused."
+    },
+    {
+      "id": "s5",
+      "text": "The refusal line isn't a guess. It is calibrated on seven thousand questions with known answers, so the error rate among answered questions is provably under a target."
+    },
+    {
+      "id": "s6",
+      "text": "On seven thousand reading questions it had never seen, the model alone was wrong almost 10% of the time. With abstain: about 4%, while still answering 85% of questions. The first version of this project managed 21%. Across 50 random splits of the data, not one certificate was contradicted."
+    },
+    {
+      "id": "s7",
+      "text": "What does the score read? Agreement has a blind spot: a model that makes the same mistake ten times. So a second model also reads the passage, the model is asked to check itself, and its hidden state is read. No single signal does as well as all of them together."
+    },
+    {
+      "id": "s7b",
+      "text": "Then, the test that could have embarrassed it. The previous version's certificate, unchanged, on seven thousand questions it had never seen. It promised at most 5% wrong. It delivered under 4%. Stricter promises looked far better too. Under a 3% promise, the previous version reported 39% of questions answered. This one: 73%. But most of that jump is an easier draw of questions: the old system, on the new questions, already answers 66%. My changes are worth seven points."
+    },
+    {
+      "id": "s7c",
+      "text": "Round four went back for the numbers that were still small. Science questions with a passage: a 3% promise could be made in 8 runs out of 50. With four thousand more questions, in all 50, answering 84%. Part of that is a kinder draw of questions; the rest is the data. And it is not a science tool. One promise for every kind of question, mixed together, answers 66%. On quiz questions from memory, where the model alone is wrong two times in three, it answers 26%, and is right five times in six. One number did not move. How and why questions still cannot be given a 5% promise."
+    },
+    {
+      "id": "s8",
+      "text": "And it still breaks. Change the questions underneath it, and a 5% promise becomes 32% wrong. So this version adds a tripwire. It watches the scores, and when they stop looking like the questions it was calibrated on, it stops answering. Wrong answers let through after the change: 813, down to 16. The price is a false alarm in one quiet run out of ten."
+    },
+    {
+      "id": "s9",
+      "text": "abstain. A model that knows when to stay quiet. Built and measured on a 4 gigabyte laptop."
+    }
+  ]
+}

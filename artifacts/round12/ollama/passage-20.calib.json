@@ -1,0 +1,34 @@
+{
+  "threshold": 0.9755032148905884,
+  "alpha": 0.2,
+  "delta": 0.05,
+  "risk_ucb": 0.1129586146354083,
+  "empirical_risk": 0.09933333333333333,
+  "coverage": 1.0,
+  "answered": 1500,
+  "errors": 149,
+  "n_calibration": 1500,
+  "method": "fallback",
+  "feasible": true,
+  "scorer": "fused",
+  "scorer_sha256": "d5737c9ce003e761d9c5230df3454afd34d174bce7f269d8a0055f6808ab6759",
+  "scorer_file": "passage-20.scorer.npz",
+  "backend": "qwen2.5:3b",
+  "k": 10,
+  "temperature": 1.0,
+  "answer_key": {
+    "questions": 1500,
+    "accepted_per_question": 1.686,
+    "more_than_one": 0.534
+  },
+  "connector": {
+    "provider": "openai",
+    "model": "qwen2.5:3b",
+    "check_replies": 3,
+    "logprobs": true,
+    "served_model": "qwen2.5:3b",
+    "base_url": "http://localhost:11434/v1",
+    "api_key_env": "OPENAI_API_KEY"
+  },
+  "signals": "probabilities, no activations"
+}

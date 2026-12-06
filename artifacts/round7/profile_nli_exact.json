@@ -1,0 +1,125 @@
+{
+  "default_threads": 8,
+  "passage given": {
+    "questions": 48,
+    "clustering_pairs": 268,
+    "passage_checks": 48,
+    "variants": {
+      "as today": {
+        "threads": 8,
+        "clustering_s": 0.2219906812500009,
+        "passage_check_s": 0.22271959791666518,
+        "identical": true
+      },
+      "sorted, batch 32, 4 threads": {
+        "threads": 4,
+        "clustering_s": 0.24569304999999986,
+        "passage_check_s": 0.23090306875000502,
+        "label_flips": 0,
+        "max_probability_change": 5.960464477539062e-07,
+        "identical": true
+      },
+      "sorted, batch 64, 4 threads": {
+        "threads": 4,
+        "clustering_s": 0.2665031895833276,
+        "passage_check_s": 0.2387550395833292,
+        "label_flips": 0,
+        "max_probability_change": 5.960464477539062e-07,
+        "identical": true
+      },
+      "sorted, batch 32, 8 threads": {
+        "threads": 8,
+        "clustering_s": 0.19606656041666307,
+        "passage_check_s": 0.18128349791666665,
+        "label_flips": 0,
+        "max_probability_change": 5.960464477539062e-07,
+        "identical": true
+      },
+      "sorted, batch 64, 8 threads": {
+        "threads": 8,
+        "clustering_s": 0.2102315520833334,
+        "passage_check_s": 0.19224022083333617,
+        "label_flips": 0,
+        "max_probability_change": 5.960464477539062e-07,
+        "identical": true
+      },
+      "sorted, batch 32, 16 threads": {
+        "threads": 16,
+        "clustering_s": 0.1828742979166691,
+        "passage_check_s": 0.18484178749999577,
+        "label_flips": 0,
+        "max_probability_change": 5.960464477539062e-07,
+        "identical": true
+      },
+      "sorted, batch 64, 16 threads": {
+        "threads": 16,
+        "clustering_s": 0.21067067499999817,
+        "passage_check_s": 0.1875943333333415,
+        "label_flips": 0,
+        "max_probability_change": 5.960464477539062e-07,
+        "identical": true
+      }
+    }
+  },
+  "three passages looked up": {
+    "questions": 48,
+    "clustering_pairs": 586,
+    "passage_checks": 48,
+    "variants": {
+      "as today": {
+        "threads": 8,
+        "clustering_s": 0.7317243562499982,
+        "passage_check_s": 0.49667622916666687,
+        "identical": true
+      },
+      "sorted, batch 32, 4 threads": {
+        "threads": 4,
+        "clustering_s": 0.6855389687500045,
+        "passage_check_s": 0.5240860166666721,
+        "label_flips": 0,
+        "max_probability_change": 9.5367431640625e-07,
+        "identical": true
+      },
+      "sorted, batch 64, 4 threads": {
+        "threads": 4,
+        "clustering_s": 0.7163978770833334,
+        "passage_check_s": 0.5186176333333398,
+        "label_flips": 0,
+        "max_probability_change": 9.5367431640625e-07,
+        "identical": true
+      },
+      "sorted, batch 32, 8 threads": {
+        "threads": 8,
+        "clustering_s": 0.5379237791666753,
+        "passage_check_s": 0.4519677645833345,
+        "label_flips": 0,
+        "max_probability_change": 9.5367431640625e-07,
+        "identical": true
+      },
+      "sorted, batch 64, 8 threads": {
+        "threads": 8,
+        "clustering_s": 0.5720440499999976,
+        "passage_check_s": 0.4379577166666688,
+        "label_flips": 0,
+        "max_probability_change": 9.5367431640625e-07,
+        "identical": true
+      },
+      "sorted, batch 32, 16 threads": {
+        "threads": 16,
+        "clustering_s": 0.4726100666666658,
+        "passage_check_s": 0.4359280250000002,
+        "label_flips": 0,
+        "max_probability_change": 9.5367431640625e-07,
+        "identical": true
+      },
+      "sorted, batch 64, 16 threads": {
+        "threads": 16,
+        "clustering_s": 0.5128345604166687,
+        "passage_check_s": 0.4428023062500017,
+        "label_flips": 0,
+        "max_probability_change": 9.5367431640625e-07,
+        "identical": true
+      }
+    }
+  }
+}

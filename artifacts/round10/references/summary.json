@@ -1,0 +1,44 @@
+{
+  "store": "squad_open_fresh.jsonl",
+  "questions": 7029,
+  "with_more_than_one_answer": 3717,
+  "checks": {
+    "squad_open_fresh": {
+      "every_listed_answer": {
+        "base_error": 0.09688433632095604,
+        "coverage": 0.8386683738796414,
+        "risk": 0.03969465648854962,
+        "risk_upper_95": 0.04413463431291319,
+        "verdict": "held"
+      },
+      "first_answer_only": {
+        "base_error": 0.14682031583440033,
+        "coverage": 0.8386683738796414,
+        "risk": 0.07854113655640373,
+        "risk_upper_95": 0.08454517155116725,
+        "verdict": "REFUTED"
+      }
+    },
+    "squad_open_fresh_3pct": {
+      "every_listed_answer": {
+        "base_error": 0.09688433632095604,
+        "coverage": 0.741926305306587,
+        "risk": 0.02473633748801534,
+        "risk_upper_95": 0.02857396841611381,
+        "verdict": "held"
+      },
+      "first_answer_only": {
+        "base_error": 0.14682031583440033,
+        "coverage": 0.741926305306587,
+        "risk": 0.059443911792905084,
+        "risk_upper_95": 0.0651109573779815,
+        "verdict": "REFUTED"
+      }
+    }
+  },
+  "roc_area": {
+    "every_listed_answer": 0.8834886888420694,
+    "first_answer_only": 0.8417580883464989,
+    "squad_open_fresh3": 0.8424460097699858
+  }
+}

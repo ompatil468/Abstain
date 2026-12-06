@@ -1,0 +1,19 @@
+{
+  "certificate": "sciq_fresh.calib.json",
+  "scorer": "fused",
+  "threshold": 0.37697254642333256,
+  "alpha": 0.2,
+  "n_calibration": 4000,
+  "store": "trivia_fresh",
+  "n": 2500,
+  "base_error": 0.6312,
+  "answered": 523,
+  "errors": 72,
+  "coverage": 0.2092,
+  "risk": 0.13766730401529637,
+  "risk_upper_95": 0.16493298877351129,
+  "p_value_risk_above_alpha": 0.9999202548300021,
+  "verdict": "held",
+  "wrong_blocked": 0.9543726235741445,
+  "right_kept": 0.4891540130151844
+}

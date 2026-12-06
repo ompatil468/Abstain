@@ -1,0 +1,19 @@
+{
+  "library_titles": 6402306,
+  "squad": {
+    "questions": 1000,
+    "own_article_in_library": 0.539,
+    "own_in_top_1": 0.122,
+    "own_in_top_10": 0.263,
+    "own_in_top_50": 0.345,
+    "median_rank_when_found": 3.0
+  },
+  "trivia": {
+    "questions": 1000,
+    "own_article_in_library": 0.816,
+    "own_in_top_1": 0.219,
+    "own_in_top_10": 0.556,
+    "own_in_top_50": 0.688,
+    "median_rank_when_found": 3.0
+  }
+}

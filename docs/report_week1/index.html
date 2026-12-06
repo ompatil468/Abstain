@@ -1,0 +1,600 @@
+<style>
+  /* One reading column of cards: header, cost, the gate, the speed-up, then week 2 */
+  .wk { max-width: 72rem; margin-inline: auto; display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); }
+  .wk-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); text-wrap: balance; }
+  .wk-head p { margin: 0; max-width: 46rem; color: var(--color-fg); font-size: var(--cds-font-size-body); line-height: 1.55; }
+  .wk-section > h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-sm); text-wrap: balance; }
+  .wk-section > p.wk-lead { margin: 0 0 var(--cds-gap-md); max-width: 46rem; color: var(--color-fg-muted); font-size: var(--cds-font-size-body); line-height: 1.5; }
+  .wk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--cds-gap-md); }
+  .wk-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); position: relative; min-width: 0; }
+  .wk-card h3 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .wk-card .wk-note { margin: 0 0 var(--cds-gap-md); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.45; }
+  .wk-chart { min-height: 8rem; position: relative; }
+  .wk-chart svg { display: block; overflow: visible; }
+  .wk-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-md); margin: 0 0 var(--cds-gap-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .wk-legend span { display: inline-flex; align-items: center; gap: var(--cds-gap-xs); }
+  .wk-legend i { width: 0.625rem; height: 0.625rem; border-radius: 50%; display: inline-block; }
+  .wk-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); line-height: 1.4; white-space: nowrap; z-index: 2; }
+  .wk-tip .wk-tip-head { color: var(--cds-text-secondary); }
+  .wk-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); font-variant-numeric: tabular-nums; }
+  .wk-table th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); padding: 0 var(--cds-pad-sm) var(--cds-pad-xs) 0; border-bottom: 1px solid var(--color-border-line); }
+  .wk-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm) var(--cds-pad-xs) 0; border-bottom: 1px solid var(--color-border-line); }
+  .wk-table tr:last-child td { border-bottom: 0; }
+  .wk-chip { display: inline-block; padding: 0 var(--cds-pad-sm); border-radius: 999px; font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); }
+  .wk-chip.wk-pass { color: var(--color-ok); }
+  .wk-chip.wk-fail { color: var(--color-bad); }
+  .wk-figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); }
+  .wk-figure .wk-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .wk-figure .wk-small { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.4; margin-top: var(--cds-gap-xs); }
+  .wk b { font-weight: var(--cds-font-weight-medium); }
+  .wk-fail-line { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); min-height: 8rem; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .wk-fail-line::before { content: ""; width: 0.375rem; height: 0.375rem; border-radius: 50%; background: var(--color-bad); }
+  [data-dash-source-state=empty] { color: transparent; }
+  [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+</style>
+
+<div class="wk">
+  <header class="wk-head" id="summary">
+    <h1>abstain, weeks 1 to 4</h1>
+    <p>Two ways of deciding a question early, on the cheap signals alone, each passed the quality gate on
+      <b class="dash-skeleton" data-source="gate_summary" data-field="best">—</b> of
+      <b class="dash-skeleton" data-source="gate_summary" data-field="kinds">—</b> kinds of question, so every
+      question keeps its ten samples. The slowest stage got faster without changing a single judgement:
+      <b class="dash-skeleton" data-source="speed_saved" data-field="saved_pct" data-where="kind=Passage given">—</b> less time with a passage given,
+      <b class="dash-skeleton" data-source="speed_saved" data-field="saved_pct" data-where="kind=Three passages looked up">—</b> with three looked-up passages.
+      Week 2 built a lookup that searches all of English Wikipedia on this laptop, and measured what a library
+      nobody prepared costs a promise. Week 3 tried a model twice the size, squeezed into 4 bits to fit the card,
+      and kept the small one: on the same questions it was right no more often. Week 4 was the registered test on
+      9,110 questions nobody had seen: not one promise was broken in 50 partitions of any set, and the shipped certificate
+      was refuted, because the new questions were graded against one accepted answer where its own had several.</p>
+  </header>
+
+  <section class="wk-section" id="cost">
+    <h2>Where a question's time goes</h2>
+    <p class="wk-lead">Seconds per question on this laptop, measured on 120 training questions of each kind.
+      The biggest single cost is not on the graphics card: it is the second model that compares the ten samples by meaning.</p>
+    <div class="wk-card">
+      <h3>Seconds per question, by stage</h3>
+      <p class="wk-note">The ten samples are decoded beside the answer, so their bar is what they add to it.</p>
+      <div class="wk-legend" id="cost-legend" data-source="stage_costs"></div>
+      <div class="wk-chart" id="cost-chart" data-source="stage_costs"></div>
+    </div>
+  </section>
+
+  <section class="wk-section" id="gate">
+    <h2>What deciding early would have cost</h2>
+    <p class="wk-lead">For each kind of question and each promise the full score certifies, how many points of
+      answered questions each rule gives up against the full score. The gate, fixed before the runs, allows one point.
+      Every miss is at the strict end, where the threshold sits among the answers the score is surest of.</p>
+    <div class="wk-grid">
+      <div class="wk-card" style="grid-column: 1 / -1">
+        <h3>Points answered less than the full score</h3>
+        <p class="wk-note">Right of the dashed line fails the gate. Each row is one promise ("at most 2% of answers wrong", and so on).</p>
+        <div class="wk-legend" id="loss-legend" data-source="losses"></div>
+        <div class="wk-chart" id="loss-chart" data-source="losses"></div>
+      </div>
+      <div class="wk-card">
+        <h3>The gate, kind by kind</h3>
+        <p class="wk-note">Passes where it loses at most one point and is refuted in at most one more partition of fifty, at every certified promise.</p>
+        <div style="overflow-x: auto">
+          <table class="wk-table" id="gate-table" data-source="gate" data-row-key="kind">
+            <thead><tr>
+              <th data-field="kind">Kind of question</th>
+              <th data-field="band_passes">One band</th>
+              <th data-field="per_promise_passes">Per promise</th>
+              <th data-field="cheap_alone_passes">No samples</th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wk-section" id="speed">
+    <h2>The same judgements, faster</h2>
+    <p class="wk-lead">The meaning-comparison model now judges its pairs shortest first, so each batch is padded to its own
+      longest pair. Training questions only, the same 48 of each kind before and after.</p>
+    <div class="wk-card">
+      <h3>Seconds per question on the processor</h3>
+      <p class="wk-note">Every one of
+        <b class="dash-skeleton" data-source="speed_saved" data-field="pairs" data-where="kind=Passage given">—</b> and
+        <b class="dash-skeleton" data-source="speed_saved" data-field="pairs" data-where="kind=Three passages looked up">—</b>
+        meaning pairs got the same label both ways.</p>
+      <div class="wk-legend" id="speed-legend" data-source="nli_speed"></div>
+      <div class="wk-chart" id="speed-chart" data-source="nli_speed"></div>
+    </div>
+  </section>
+
+  <section class="wk-section" id="week2">
+    <h2>Week 2: a lookup for a library nobody prepared</h2>
+    <p class="wk-lead">Every looked-up question so far searched a library built for it. A real system has to search a
+      general one. The new index keeps its word lists on disk, shard by shard, and scores exactly as the old in-memory one does.</p>
+    <div class="wk-grid">
+      <div class="wk-card">
+        <h3>The new index against the old</h3>
+        <p class="wk-note">The quiz pages already on this laptop, indexed both ways.</p>
+        <div class="wk-figures">
+          <div class="wk-figure">
+            <div class="wk-big dash-skeleton" data-source="index_check" data-field="passages" data-row="0">—</div>
+            <div class="wk-small">passages, in <span data-source="index_check" data-field="shards" data-row="0">—</span> shards</div>
+          </div>
+          <div class="wk-figure">
+            <div class="wk-big dash-skeleton" data-source="index_check" data-field="different" data-row="0">—</div>
+            <div class="wk-small">different lookups, of <span data-source="index_check" data-field="questions" data-row="0">—</span> training questions</div>
+          </div>
+          <div class="wk-figure">
+            <div class="wk-big dash-skeleton" data-source="index_check" data-field="ms_on_disk" data-row="0">—</div>
+            <div class="wk-small">ms a question on disk (in memory: <span data-source="index_check" data-field="ms_in_memory" data-row="0">—</span> ms)</div>
+          </div>
+        </div>
+      </div>
+      <div class="wk-card">
+        <h3>Keyword, meaning, or both</h3>
+        <p class="wk-note">Share of training questions whose handed-over text contains an accepted answer, each way reranking the keyword lookup's 50 best passages.
+          By the rule fixed before the run, keyword stays: both together help the quiz questions but lose on science texts.</p>
+        <div class="wk-legend" id="ways-legend" data-source="search_ways"></div>
+        <div class="wk-chart" id="ways-chart" data-source="search_ways"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wk-section" id="wikipedia">
+    <h2>All of English Wikipedia</h2>
+    <p class="wk-lead">The same training questions, searched in the whole encyclopedia instead of a library built for them.</p>
+    <div class="wk-grid">
+      <div class="wk-card">
+        <h3>The library</h3>
+        <div class="wk-figures">
+          <div class="wk-figure">
+            <div class="wk-big dash-skeleton" data-source="wikipedia_facts" data-field="passages" data-row="0">—</div>
+            <div class="wk-small">passages of about 100 words</div>
+          </div>
+          <div class="wk-figure">
+            <div class="wk-big dash-skeleton" data-source="wikipedia_facts" data-field="index_gib" data-row="0">—</div>
+            <div class="wk-small">GiB of index on disk</div>
+          </div>
+          <div class="wk-figure">
+            <div class="wk-big dash-skeleton" data-source="wikipedia_facts" data-field="squad_own_in_dump" data-row="0">—</div>
+            <div class="wk-small">of SQuAD questions have their own article in this copy (quiz questions:
+              <span data-source="wikipedia_facts" data-field="quiz_own_in_dump" data-row="0">—</span>)</div>
+          </div>
+        </div>
+        <p class="wk-note">This copy of Wikipedia (the 2023-11-01 dump on the Hugging Face hub) lacks many major articles,
+          "New York City" and "Detroit" among them: a known fault of that dump, found while looking for a bug.</p>
+      </div>
+      <div class="wk-card">
+        <h3>How often the text handed over holds the answer</h3>
+        <p class="wk-note">Keyword and meaning together passed the rule fixed before the run, so they search Wikipedia from now on.
+          Quiz questions lose almost nothing; questions written while reading one paragraph lose most.</p>
+        <div class="wk-legend" id="wiki-legend" data-source="wikipedia_reading"></div>
+        <div class="wk-chart" id="wiki-chart" data-source="wikipedia_reading"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wk-section" id="promise-cost">
+    <h2>What a library nobody prepared costs a promise</h2>
+    <p class="wk-lead">The same questions answered again by the model from Wikipedia's passages, scored, and put under promises.
+      Estimates on training questions (five-fold, fifty partitions), not certificates.</p>
+    <div class="wk-grid">
+      <div class="wk-card">
+        <h3>Wrong if every question were answered</h3>
+        <div class="wk-legend" id="wrong-legend" data-source="enwiki_cost"></div>
+        <div class="wk-chart" id="wrong-chart" data-source="enwiki_cost"></div>
+      </div>
+      <div class="wk-card">
+        <h3>Answered under a promise of at most 20% wrong</h3>
+        <div class="wk-legend" id="answered-legend" data-source="enwiki_cost"></div>
+        <div class="wk-chart" id="answered-chart" data-source="enwiki_cost"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wk-section" id="bigger-model">
+    <h2>A bigger model that still fits, and is no better</h2>
+    <p class="wk-lead">The same 300 training questions answered by the shipped 1.5B model and by a 3B model with its weights in
+      4 bits, one after the other under the same heat guard. The rule, written before the run: the 3B replaces the 1.5B only
+      if it is wrong at least 5 points less often (exact McNemar test, p &lt; 0.05), takes at most 2.5 times as long and
+      stays at or below 78&nbsp;°C.</p>
+    <div class="wk-grid">
+      <div class="wk-card">
+        <h3>Wrong answers on the same questions</h3>
+        <div class="wk-legend" id="pilot-legend" data-source="pilot_wrong"></div>
+        <div class="wk-chart" id="pilot-chart" data-source="pilot_wrong"></div>
+      </div>
+      <div class="wk-card">
+        <h3>What each one costs</h3>
+        <p class="wk-note">Model time a question with the cooling pauses left out; peak card temperature and memory under the guard;
+          how many questions each got right that the other got wrong.</p>
+        <div class="wk-chart" id="pilot-table" data-source="pilot_cost"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wk-section" id="proof">
+    <h2>Week 4: every promise held, and the shipped certificate did not</h2>
+    <p class="wk-lead">Three fresh sets, every step registered before the run: the score is fitted on separate training questions
+      and frozen, then each set is split fifty ways, 60% to set the threshold and 40% to test it (95% confidence).
+      A promise counts as broken if the test refutes it in more than 5 of the 50 splits. None was refuted in even one.</p>
+    <div class="wk-card">
+      <h3>The three fresh sets</h3>
+      <div class="wk-chart" id="proof-sets" data-source="proof_sets"></div>
+    </div>
+    <div class="wk-grid">
+      <div class="wk-card">
+        <h3>Answered under each promise</h3>
+        <p class="wk-note">The share of questions given an answer, averaged over the fifty splits.</p>
+        <div class="wk-legend" id="proof-answered-legend" data-source="proof_promises"></div>
+        <div class="wk-chart" id="proof-answered-chart" data-source="proof_promises"></div>
+      </div>
+      <div class="wk-card">
+        <h3>Wrong among the answers given</h3>
+        <p class="wk-note">On the held-out 40%, averaged over the splits; a promise nothing could be answered under has no bar.</p>
+        <div class="wk-legend" id="proof-wrong-legend" data-source="proof_promises"></div>
+        <div class="wk-chart" id="proof-wrong-chart" data-source="proof_promises"></div>
+      </div>
+    </div>
+    <div class="wk-card">
+      <h3>The shipped certificates, applied unchanged</h3>
+      <p class="wk-note">The certificates the package ships, calibrated before any of these questions existed, read on 3,000 fresh SQuAD questions.</p>
+      <div class="wk-chart" id="proof-cert" data-source="proof_certificate"></div>
+    </div>
+    <div class="wk-card">
+      <h3>Why: the answer key, not the questions</h3>
+      <p class="wk-note">Checked after the result, and labelled exploratory. The certificate's own calibration questions, with the same
+        answers, score and threshold, graded against only their first listed answer, as a training question lists one, fail the same way.</p>
+      <div class="wk-chart" id="proof-refs" data-source="proof_references"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+dash.calc('gate_summary', {
+  inputs: ['gate'],
+  title: 'Kinds each rule passed',
+  description: 'Counts the kinds of question on which each way of deciding early passed the gate.',
+  fn: (gate) => {
+    const band = gate.filter((r) => r.band_passes === 'Passes').length;
+    const perPromise = gate.filter((r) => r.per_promise_passes === 'Passes').length;
+    return [{ band, per_promise: perPromise, best: Math.max(band, perPromise), kinds: gate.length }];
+  },
+});
+
+dash.calc('speed_saved', {
+  inputs: ['nli_speed'],
+  title: 'Time saved by judging shortest first',
+  description: 'For each kind of question, the share of processor time saved, and the number of pairs judged.',
+  fn: (nli_speed) => {
+    const kinds = [...new Set(nli_speed.map((r) => r.kind))];
+    return kinds.map((kind) => {
+      const before = nli_speed.find((r) => r.kind === kind && r.way === 'Before');
+      const after = nli_speed.find((r) => r.kind === kind && r.way === 'Shortest first');
+      const saved = 1 - Number(after.seconds) / Number(before.seconds);
+      return { kind, saved, saved_pct: Math.round(saved * 100) + '%', pairs: Number(before.pairs) };
+    });
+  },
+});
+</script>
+
+<script>
+(() => {
+  const pct = d3.format('.1%');
+  const secs = (v) => d3.format('.2f')(v) + ' s';
+  const METHODS = [
+    { key: 'band', name: 'One band (part B)' },
+    { key: 'per_promise', name: 'Per promise (part C)' },
+    { key: 'cheap_alone', name: 'No samples at all' },
+  ];
+
+  function tipFor(card) {
+    let tip = card.querySelector('.wk-tip');
+    if (!tip) { tip = document.createElement('div'); tip.className = 'wk-tip'; tip.hidden = true; card.appendChild(tip); }
+    return tip;
+  }
+  function showTip(tip, card, event, head, lines) {
+    tip.replaceChildren();
+    const h = document.createElement('div'); h.className = 'wk-tip-head'; h.textContent = head; tip.appendChild(h);
+    for (const line of lines) { const d = document.createElement('div'); d.textContent = line; tip.appendChild(d); }
+    tip.hidden = false;
+    const box = card.getBoundingClientRect();
+    let x = event.clientX - box.left + 12, y = event.clientY - box.top + 12;
+    const w = tip.offsetWidth, hgt = tip.offsetHeight;
+    if (x + w > box.width - 8) x = Math.max(8, event.clientX - box.left - w - 12);
+    if (y + hgt > box.height - 8) y = Math.max(8, event.clientY - box.top - hgt - 12);
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  }
+  function legend(el, items) {
+    el.replaceChildren();
+    for (const item of items) {
+      const span = document.createElement('span');
+      const dot = document.createElement('i'); dot.style.background = item.color;
+      span.append(dot, document.createTextNode(item.name));
+      el.appendChild(span);
+    }
+  }
+  function failed(el) {
+    el.replaceChildren();
+    const line = document.createElement('div'); line.className = 'wk-fail-line'; line.textContent = 'Failed to load';
+    el.appendChild(line);
+  }
+  function waiting(el, status) {
+    el.classList.toggle('dash-skeleton', status === 'loading');
+    if (status === 'error') failed(el); else el.replaceChildren();
+  }
+  function measure(svg, text, size) {
+    const t = svg.append('text').attr('font-size', size).text(text);
+    const w = t.node().getComputedTextLength(); t.remove(); return w;
+  }
+
+  function drawCost() {
+    const el = document.getElementById('cost-chart');
+    const { status, data } = dash.data('stage_costs');
+    if (status !== 'ok') { waiting(el, status); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = data.map((r) => ({ ...r, seconds: Number(r.seconds) }));
+    const stages = [...new Set(rows.map((r) => r.stage))];
+    const kinds = [...new Set(rows.map((r) => r.kind))];
+    const color = (s) => dash.colors[stages.indexOf(s) % dash.colors.length];
+    legend(document.getElementById('cost-legend'), stages.map((s) => ({ name: s, color: color(s) })));
+    const width = el.clientWidth, labelH = 18, barH = 24, gap = 18;
+    const height = kinds.length * (labelH + barH + gap);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${width} ${height}`);
+    const totals = kinds.map((k) => d3.sum(rows.filter((r) => r.kind === k), (r) => r.seconds));
+    const endW = measure(svg, secs(d3.max(totals)), 12) + 10;
+    const x = d3.scaleLinear([0, d3.max(totals)], [0, Math.max(40, width - endW)]);
+    const card = el.closest('.wk-card'), tip = tipFor(card);
+    kinds.forEach((kind, i) => {
+      const y = i * (labelH + barH + gap);
+      svg.append('text').attr('x', 0).attr('y', y + 13).attr('font-size', 13).attr('fill', 'var(--color-fg)').text(kind);
+      let at = 0;
+      rows.filter((r) => r.kind === kind).forEach((r) => {
+        svg.append('rect').attr('x', x(at)).attr('y', y + labelH).attr('width', Math.max(0, x(at + r.seconds) - x(at) - 1))
+          .attr('height', barH).attr('rx', 3).attr('fill', color(r.stage))
+          .on('mousemove', (ev) => showTip(tip, card, ev, kind, [`${r.stage}: ${secs(r.seconds)}`]))
+          .on('mouseleave', () => { tip.hidden = true; });
+        at += r.seconds;
+      });
+      svg.append('text').attr('x', x(at) + 8).attr('y', y + labelH + barH / 2 + 4).attr('font-size', 12)
+        .attr('fill', 'var(--color-fg-muted)').text(secs(at));
+    });
+  }
+
+  function drawLosses() {
+    const el = document.getElementById('loss-chart');
+    const { status, data } = dash.data('losses');
+    if (status !== 'ok') { waiting(el, status); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = data.map((r) => ({ ...r, promise: Number(r.promise), loss: Number(r.loss_points),
+      answers: Number(r.answers), full: Number(r.full_answers) }));
+    const color = (m) => dash.colors[METHODS.findIndex((x) => x.key === m)];
+    legend(document.getElementById('loss-legend'), METHODS.map((m) => ({ name: m.name, color: color(m.key) })));
+    const kinds = [...new Set(rows.map((r) => r.kind))];
+    const lines = [];
+    kinds.forEach((kind) => {
+      lines.push({ head: kind });
+      [...new Set(rows.filter((r) => r.kind === kind).map((r) => r.promise))].sort((a, b) => a - b)
+        .forEach((p) => lines.push({ kind, promise: p }));
+    });
+    const width = el.clientWidth, rowH = 22, headH = 24, top = 22;
+    const height = top + lines.reduce((s, l) => s + (l.head ? headH : rowH), 0) + 6;
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${width} ${height}`);
+    const left = measure(svg, 'at most 20%', 12) + 14;
+    const hi = Math.max(2, Math.ceil(d3.max(rows, (r) => r.loss)));
+    const lo = Math.min(-1, Math.floor(d3.min(rows, (r) => r.loss)));
+    const x = d3.scaleLinear([lo, hi], [left, width - 10]);
+    const ticks = x.ticks(Math.max(3, Math.floor((width - left) / 70)));
+    const g = svg.append('g');
+    ticks.forEach((t) => {
+      g.append('line').attr('x1', x(t)).attr('x2', x(t)).attr('y1', top - 4).attr('y2', height)
+        .attr('stroke', t === 0 ? 'var(--cds-chart-axis)' : 'var(--cds-chart-grid)').attr('stroke-width', 1);
+      g.append('text').attr('x', x(t)).attr('y', 10).attr('text-anchor', 'middle').attr('font-size', 11)
+        .attr('fill', 'var(--color-fg-muted)').text(t > 0 ? `+${t}` : `${t}`);
+    });
+    svg.append('line').attr('x1', x(1)).attr('x2', x(1)).attr('y1', top - 4).attr('y2', height)
+      .attr('stroke', 'var(--cds-chart-reference)').attr('stroke-width', 1.5).attr('stroke-dasharray', '4 3');
+    const card = el.closest('.wk-card'), tip = tipFor(card);
+    let y = top;
+    lines.forEach((line) => {
+      if (line.head) {
+        svg.append('text').attr('x', 0).attr('y', y + 16).attr('font-size', 13).attr('font-weight', 500)
+          .attr('fill', 'var(--color-fg)').text(line.head);
+        y += headH; return;
+      }
+      const mid = y + rowH / 2;
+      svg.append('text').attr('x', 0).attr('y', mid + 4).attr('font-size', 12).attr('fill', 'var(--color-fg-muted)')
+        .text(`at most ${d3.format('.0%')(line.promise)}`);
+      METHODS.forEach((m, j) => {
+        const r = rows.find((d) => d.kind === line.kind && d.promise === line.promise && d.method === m.key);
+        if (!r) return;
+        svg.append('circle').attr('cx', x(r.loss)).attr('cy', mid + (j - 1) * 5).attr('r', 4.5)
+          .attr('fill', color(m.key)).attr('stroke', 'var(--color-panel)').attr('stroke-width', 1)
+          .on('mousemove', (ev) => showTip(tip, card, ev, `${line.kind}, at most ${d3.format('.0%')(line.promise)} wrong`, [
+            `${m.name}: answers ${pct(r.answers)}`, `Full score: answers ${pct(r.full)}`,
+            `${r.loss > 0 ? 'Gives up' : 'Gains'} ${d3.format('.1f')(Math.abs(r.loss))} points`]))
+          .on('mouseleave', () => { tip.hidden = true; });
+      });
+      y += rowH;
+    });
+  }
+
+  function drawGate() {
+    const table = document.getElementById('gate-table');
+    const body = table.querySelector('tbody');
+    const { status, data } = dash.data('gate');
+    body.replaceChildren();
+    if (status !== 'ok') return;
+    for (const r of data) {
+      const tr = document.createElement('tr');
+      const name = document.createElement('td'); name.textContent = r.kind; tr.appendChild(name);
+      for (const key of ['band_passes', 'per_promise_passes', 'cheap_alone_passes']) {
+        const td = document.createElement('td');
+        const chip = document.createElement('span');
+        chip.className = 'wk-chip ' + (r[key] === 'Passes' ? 'wk-pass' : 'wk-fail');
+        chip.textContent = r[key];
+        td.appendChild(chip); tr.appendChild(td);
+      }
+      body.appendChild(tr);
+    }
+  }
+
+  function groupedBars(elId, legendId, source, groupKey, seriesKey, valueKey, format, maxValue) {
+    const el = document.getElementById(elId);
+    const { status, data } = dash.data(source);
+    if (status !== 'ok') { waiting(el, status); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = data.map((r) => ({ ...r, value: Number(r[valueKey]) }));
+    const groups = [...new Set(rows.map((r) => r[groupKey]))];
+    const series = [...new Set(rows.map((r) => r[seriesKey]))];
+    const color = (s) => dash.colors[series.indexOf(s) % dash.colors.length];
+    if (legendId) legend(document.getElementById(legendId), series.map((s) => ({ name: s, color: color(s) })));
+    const width = el.clientWidth, labelH = 18, barH = 14, inner = 4, gap = 16;
+    const groupH = labelH + series.length * (barH + inner) + gap;
+    const height = groups.length * groupH;
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${width} ${height}`);
+    const top = maxValue ?? d3.max(rows, (r) => r.value);
+    const endW = d3.max(rows, (r) => measure(svg, format(r.value), 12)) + 10;
+    const x = d3.scaleLinear([0, top], [0, Math.max(40, width - endW)]);
+    const card = el.closest('.wk-card'), tip = tipFor(card);
+    groups.forEach((group, i) => {
+      const y0 = i * groupH;
+      svg.append('text').attr('x', 0).attr('y', y0 + 13).attr('font-size', 13).attr('fill', 'var(--color-fg)').text(group);
+      series.forEach((s, j) => {
+        const r = rows.find((d) => d[groupKey] === group && d[seriesKey] === s);
+        if (!r || r[valueKey] === null || r[valueKey] === undefined) return;
+        const y = y0 + labelH + j * (barH + inner);
+        svg.append('rect').attr('x', 0).attr('y', y).attr('width', Math.max(1, x(r.value))).attr('height', barH)
+          .attr('rx', 4).attr('fill', color(s))
+          .on('mousemove', (ev) => showTip(tip, card, ev, group, [`${s}: ${format(r.value)}`]))
+          .on('mouseleave', () => { tip.hidden = true; });
+        svg.append('text').attr('x', x(r.value) + 6).attr('y', y + barH - 3).attr('font-size', 12)
+          .attr('fill', 'var(--color-fg-muted)').text(format(r.value));
+      });
+    });
+  }
+
+  function drawIndex() {
+    const { status, data } = dash.data('index_check');
+    const fields = document.querySelectorAll('[data-source="index_check"]');
+    fields.forEach((el) => {
+      if (status !== 'ok') { el.classList.toggle('dash-skeleton', status === 'loading'); el.textContent = '—'; return; }
+      el.classList.remove('dash-skeleton');
+      const v = Number(data[0][el.dataset.field]);
+      el.textContent = el.dataset.field.startsWith('ms') ? d3.format('.1f')(v) : d3.format(',')(v);
+    });
+  }
+
+  function drawFacts() {
+    const { status, data } = dash.data('wikipedia_facts');
+    document.querySelectorAll('[data-source="wikipedia_facts"]').forEach((el) => {
+      if (status !== 'ok') { el.classList.toggle('dash-skeleton', status === 'loading'); el.textContent = '—'; return; }
+      el.classList.remove('dash-skeleton');
+      const field = el.dataset.field, v = Number(data[0][field]);
+      el.textContent = field === 'passages' ? d3.format(',')(v) : field === 'index_gib' ? d3.format('.1f')(v) : pct(v);
+    });
+  }
+
+  function drawPilot() {
+    const el = document.getElementById('pilot-table');
+    const { status, data } = dash.data('pilot_cost');
+    if (status !== 'ok') { waiting(el, status); return; }
+    el.classList.remove('dash-skeleton');
+    const table = document.createElement('table');
+    table.className = 'wk-table';
+    const head = ['Model', 'Seconds a question', 'Peak', 'Memory', 'Only it right', 'Verdict'];
+    table.createTHead().insertRow().append(...head.map((h) => Object.assign(document.createElement('th'), { textContent: h })));
+    const body = table.createTBody();
+    for (const r of data) {
+      const row = body.insertRow();
+      const cells = [r.model, d3.format('.2f')(Number(r.seconds)) + ' s', d3.format('.0f')(Number(r.peak_temp)) + ' °C',
+                     d3.format('.2f')(Number(r.memory_gb)) + ' GB', String(r.only_right)];
+      for (const c of cells) row.insertCell().textContent = c;
+      const chip = Object.assign(document.createElement('span'), { textContent: r.verdict });
+      chip.className = 'wk-chip' + (r.verdict === 'Does not replace it' ? ' wk-fail' : r.verdict.startsWith('Replaces') ? ' wk-pass' : '');
+      row.insertCell().append(chip);
+    }
+    const wrap = document.createElement('div');
+    wrap.style.overflowX = 'auto';
+    wrap.append(table);
+    const note = Object.assign(document.createElement('p'), { className: 'wk-note' });
+    note.style.marginTop = 'var(--cds-gap-sm)';
+    note.textContent = `Exact McNemar test on the questions only one model got right: p = ${d3.format('.2f')(Number(data[0].mcnemar_p))}.`;
+    el.replaceChildren(wrap, note);
+  }
+
+  function proofTable(elId, source, head, cells, chipOf) {
+    const el = document.getElementById(elId);
+    const { status, data } = dash.data(source);
+    if (status !== 'ok') { waiting(el, status); return; }
+    el.classList.remove('dash-skeleton');
+    const table = document.createElement('table');
+    table.className = 'wk-table';
+    table.createTHead().insertRow().append(...head.map((h) => Object.assign(document.createElement('th'), { textContent: h })));
+    const body = table.createTBody();
+    for (const r of data) {
+      const row = body.insertRow();
+      for (const c of cells(r)) row.insertCell().textContent = c;
+      const [text, kind] = chipOf(r);
+      const chip = Object.assign(document.createElement('span'), { textContent: text, className: 'wk-chip' + (kind ? ' wk-' + kind : '') });
+      row.insertCell().append(chip);
+    }
+    const wrap = document.createElement('div');
+    wrap.style.overflowX = 'auto';
+    wrap.append(table);
+    el.replaceChildren(wrap);
+  }
+
+  function drawProof() {
+    proofTable('proof-sets', 'proof_sets',
+      ['Fresh set', 'Questions', 'Wrong if all answered', 'ROC area', 'Most splits refuted', 'Promises kept'],
+      (r) => [r.kind, d3.format(',')(Number(r.questions)), pct(Number(r.wrong_if_all)), d3.format('.3f')(Number(r.auroc)),
+              `${r.most_refuted} of ${r.splits}`],
+      (r) => [`${r.promises_kept} of ${r.promises}`, Number(r.promises_kept) === Number(r.promises) ? 'pass' : 'fail']);
+    proofTable('proof-cert', 'proof_certificate',
+      ['Certificate', 'Answered', 'Wrong', '95% upper bound', 'Wrong blocked', 'Right kept', 'Verdict'],
+      (r) => [r.certificate, pct(Number(r.answered)), pct(Number(r.wrong)), pct(Number(r.upper_95)),
+              pct(Number(r.wrong_blocked)), pct(Number(r.right_kept))],
+      (r) => r.verdict === 'held' ? ['Held', 'pass'] : r.verdict === 'REFUTED' ? ['Refuted', 'fail']
+        : [r.verdict.charAt(0).toUpperCase() + r.verdict.slice(1), '']);
+    proofTable('proof-refs', 'proof_references',
+      ['Graded against', 'Wrong if all answered', 'Answered at 5%', 'Wrong among them', 'ROC area', 'The 5% promise'],
+      (r) => [r.grading, pct(Number(r.wrong_if_all)), pct(Number(r.answered)), pct(Number(r.wrong)), d3.format('.3f')(Number(r.auroc))],
+      (r) => r.verdict === 'held' ? ['Held', 'pass'] : r.verdict === 'REFUTED' ? ['Refuted', 'fail'] : [r.verdict, '']);
+  }
+
+  function fillText() {
+    for (const [source, format] of [['gate_summary', String], ['speed_saved', String]]) {
+      const { status, data } = dash.data(source);
+      document.querySelectorAll(`.wk [data-source="${source}"]`).forEach((el) => {
+        if (status !== 'ok') { el.classList.toggle('dash-skeleton', status === 'loading'); el.textContent = '—'; return; }
+        el.classList.remove('dash-skeleton');
+        const where = el.dataset.where;
+        const row = where ? data.find((r) => String(r[where.split('=')[0]]) === where.slice(where.indexOf('=') + 1)) : data[0];
+        el.textContent = row ? format(row[el.dataset.field]) : '—';
+      });
+    }
+  }
+
+  dash.onData(() => {
+    fillText();
+    drawCost();
+    drawLosses();
+    drawGate();
+    groupedBars('speed-chart', 'speed-legend', 'nli_speed', 'kind', 'way', 'seconds', secs);
+    drawIndex();
+    groupedBars('ways-chart', 'ways-legend', 'search_ways', 'library', 'way', 'has_answer', pct, 1);
+    drawFacts();
+    groupedBars('wiki-chart', 'wiki-legend', 'wikipedia_reading', 'kind', 'way', 'has_answer', pct, 1);
+    groupedBars('wrong-chart', 'wrong-legend', 'enwiki_cost', 'kind', 'library', 'wrong_if_all', pct, 1);
+    groupedBars('answered-chart', 'answered-legend', 'enwiki_cost', 'kind', 'library', 'answered_20', pct, 1);
+    groupedBars('pilot-chart', 'pilot-legend', 'pilot_wrong', 'kind', 'model', 'wrong', pct, 0.5);
+    drawPilot();
+    groupedBars('proof-answered-chart', 'proof-answered-legend', 'proof_promises', 'promise', 'kind', 'answered', pct, 1);
+    groupedBars('proof-wrong-chart', 'proof-wrong-legend', 'proof_promises', 'promise', 'kind', 'wrong_when_answered', pct);
+    drawProof();
+  });
+})();
+</script>

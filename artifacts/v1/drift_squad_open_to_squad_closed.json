@@ -1,0 +1,38 @@
+{
+  "scorer": "semantic+lexical",
+  "alpha": 0.075,
+  "threshold": 0.32546203867675944,
+  "certified_coverage": 0.6072144288577155,
+  "risk_ucb": 0.0673486374456034,
+  "ks_statistic": 0.7016432865731463,
+  "ks_p_value": 1.925252861297921e-105,
+  "shift_at": 300,
+  "n_after": 400,
+  "window": 100,
+  "phases": {
+    "fixed": {
+      "before": {
+        "answered": 199,
+        "errors": 14
+      },
+      "after": {
+        "answered": 28,
+        "errors": 16
+      }
+    },
+    "adaptive": {
+      "before": {
+        "answered": 205,
+        "errors": 15
+      },
+      "after": {
+        "answered": 23,
+        "errors": 12
+      }
+    }
+  },
+  "final_window_risk": {
+    "fixed": 0.24,
+    "adaptive": 0.21
+  }
+}

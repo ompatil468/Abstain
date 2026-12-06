@@ -1,0 +1,38 @@
+{
+  "scorer": "fused",
+  "alpha": 0.05,
+  "threshold": 0.6384683019449106,
+  "certified_coverage": 0.7738888888888888,
+  "risk_ucb": 0.04838763831208916,
+  "ks_statistic": 0.2853333333333333,
+  "ks_p_value": 1.299070266894017e-46,
+  "shift_at": 1200,
+  "n_after": 1000,
+  "window": 100,
+  "phases": {
+    "fixed": {
+      "before": {
+        "answered": 921,
+        "errors": 29
+      },
+      "after": {
+        "answered": 492,
+        "errors": 142
+      }
+    },
+    "adaptive": {
+      "before": {
+        "answered": 1075,
+        "errors": 50
+      },
+      "after": {
+        "answered": 211,
+        "errors": 37
+      }
+    }
+  },
+  "final_window_risk": {
+    "fixed": 0.32,
+    "adaptive": 0.13
+  }
+}

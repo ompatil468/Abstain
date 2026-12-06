@@ -1,0 +1,155 @@
+{
+  "view": "1.5b_text",
+  "kind": "passage",
+  "wrong_if_all": 0.09666666666666666,
+  "auroc": 0.8145616490647665,
+  "weights": {
+    "lexical_diversity": 0.05665346236766032,
+    "semantic_entropy": 0.066289024702072,
+    "semantic_cluster_count": 0.05525547121733694,
+    "answer_support": 0.05425568750499856,
+    "answer_length": 0.011263780028049748,
+    "not_in_passage": -0.0025676156686948778,
+    "self_check": 0.05567081562451042,
+    "self_check_plain": 0.039613810391666344,
+    "grounding": 0.04288879599016619,
+    "grounding_contradicted": 0.04131565030248477
+  },
+  "checks": {
+    "0.05": {
+      "issued": true,
+      "certificate": "passage-5.calib.json",
+      "grader": "short_answer",
+      "scorer": "fused",
+      "threshold": 0.5361711129561872,
+      "alpha": 0.05,
+      "n_calibration": 1500,
+      "store": "passage.test",
+      "n": 1500,
+      "base_error": 0.09666666666666666,
+      "answered": 1203,
+      "errors": 56,
+      "coverage": 0.802,
+      "risk": 0.046550290939318374,
+      "risk_upper_95": 0.057815002816057295,
+      "p_value_risk_above_alpha": 0.7266528538363292,
+      "verdict": "held",
+      "wrong_blocked": 0.6137931034482759,
+      "right_kept": 0.8464944649446494,
+      "answer_key": {
+        "certificate": {
+          "questions": 1500,
+          "accepted_per_question": 1.686,
+          "more_than_one": 0.534
+        },
+        "store": {
+          "questions": 1500,
+          "accepted_per_question": 1.698,
+          "more_than_one": 0.535
+        },
+        "differs": false
+      }
+    },
+    "0.10": {
+      "issued": true,
+      "certificate": "passage-10.calib.json",
+      "grader": "short_answer",
+      "scorer": "fused",
+      "threshold": 0.6620725154642744,
+      "alpha": 0.1,
+      "n_calibration": 1500,
+      "store": "passage.test",
+      "n": 1500,
+      "base_error": 0.09666666666666666,
+      "answered": 1464,
+      "errors": 127,
+      "coverage": 0.976,
+      "risk": 0.08674863387978142,
+      "risk_upper_95": 0.09981536645730636,
+      "p_value_risk_above_alpha": 0.9606945502240106,
+      "verdict": "held",
+      "wrong_blocked": 0.12413793103448276,
+      "right_kept": 0.9867158671586715,
+      "answer_key": {
+        "certificate": {
+          "questions": 1500,
+          "accepted_per_question": 1.686,
+          "more_than_one": 0.534
+        },
+        "store": {
+          "questions": 1500,
+          "accepted_per_question": 1.698,
+          "more_than_one": 0.535
+        },
+        "differs": false
+      }
+    },
+    "0.20": {
+      "issued": true,
+      "certificate": "passage-20.calib.json",
+      "grader": "short_answer",
+      "scorer": "fused",
+      "threshold": 0.7800015889954253,
+      "alpha": 0.2,
+      "n_calibration": 1500,
+      "store": "passage.test",
+      "n": 1500,
+      "base_error": 0.09666666666666666,
+      "answered": 1498,
+      "errors": 143,
+      "coverage": 0.9986666666666667,
+      "risk": 0.09546061415220294,
+      "risk_upper_95": 0.10887859632592903,
+      "p_value_risk_above_alpha": 1.0,
+      "verdict": "held",
+      "wrong_blocked": 0.013793103448275862,
+      "right_kept": 1.0,
+      "answer_key": {
+        "certificate": {
+          "questions": 1500,
+          "accepted_per_question": 1.686,
+          "more_than_one": 0.534
+        },
+        "store": {
+          "questions": 1500,
+          "accepted_per_question": 1.698,
+          "more_than_one": 0.535
+        },
+        "differs": false
+      }
+    }
+  },
+  "partitions": {
+    "0.02": {
+      "answered": 0.0,
+      "wrong_when_answered": NaN,
+      "certified": 0.0,
+      "refuted": 0.0
+    },
+    "0.03": {
+      "answered": 0.12596666666666667,
+      "wrong_when_answered": 0.028216344277790052,
+      "certified": 0.26,
+      "refuted": 0.0
+    },
+    "0.05": {
+      "answered": 0.7513000000000001,
+      "wrong_when_answered": 0.037076466654413935,
+      "certified": 1.0,
+      "refuted": 0.0
+    },
+    "0.10": {
+      "answered": 0.9692333333333333,
+      "wrong_when_answered": 0.08112666836793717,
+      "certified": 1.0,
+      "refuted": 0.0
+    },
+    "0.20": {
+      "answered": 0.9994166666666666,
+      "wrong_when_answered": 0.09318736171343055,
+      "certified": 1.0,
+      "refuted": 0.0
+    }
+  },
+  "broken": []
+}

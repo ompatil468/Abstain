@@ -1,0 +1,814 @@
+<title>How abstain works</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one reading column; figures break out to the full wrapper width. The
+   five workflow steps are a real sequence, so they are numbered. */
+:root {
+  --bg: #f4f7f6;
+  --surface: #ffffff;
+  --ink: #13201e;
+  --muted: #566764;
+  --line: #d3dcda;
+  --accent: #0d6a61;
+  --answer: #1c7a4d;
+  --answer-bg: #e1f2e8;
+  --refuse: #b0452c;
+  --refuse-bg: #f8e6df;
+  --cost: #8a6100;
+  --cost-bg: #f6ecd2;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1615; --surface: #162120; --ink: #e4eeec; --muted: #9bafac; --line: #2b3b39;
+    --accent: #5fcabb; --answer: #70d19f; --answer-bg: #15301f; --refuse: #f1917a;
+    --refuse-bg: #3a201a; --cost: #e3b655; --cost-bg: #33290f; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1615; --surface: #162120; --ink: #e4eeec; --muted: #9bafac; --line: #2b3b39;
+  --accent: #5fcabb; --answer: #70d19f; --answer-bg: #15301f; --refuse: #f1917a;
+  --refuse-bg: #3a201a; --cost: #e3b655; --cost-bg: #33290f; color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1rem;
+  line-height: 1.6;
+  padding-inline: 1.25rem;
+  padding-block: 2.5rem 4rem;
+}
+.wrap { max-width: 60rem; margin-inline: auto; display: flex; flex-direction: column; gap: 3rem; }
+.prose { max-width: 42rem; display: flex; flex-direction: column; gap: 0.9rem; }
+.prose > * { margin: 0; }
+
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: clamp(2.1rem, 6vw, 3.2rem); font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: 1.55rem; font-weight: 700; letter-spacing: -0.01em; }
+h3 { font-size: 1.05rem; font-weight: 500; }
+p { margin: 0; }
+.lede { font-size: 1.15rem; color: var(--muted); max-width: 40rem; }
+.eyebrow {
+  font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.09em;
+  text-transform: uppercase; color: var(--accent);
+}
+code, .mono { font-family: var(--mono); font-size: 0.9em; }
+a { color: var(--accent); }
+
+header { display: flex; flex-direction: column; gap: 1rem; }
+
+/* the spoken summary */
+.short {
+  border-left: 3px solid var(--accent);
+  padding: 0.25rem 0 0.25rem 1.1rem;
+  max-width: 44rem;
+  display: flex; flex-direction: column; gap: 0.6rem;
+}
+.short p { font-size: 1.06rem; }
+
+/* headline figures */
+.facts { display: flex; flex-wrap: wrap; gap: 1.5rem 2.75rem; margin: 0; }
+.facts div { display: flex; flex-direction: column; min-width: 0; }
+.facts dt { font-size: 0.85rem; color: var(--muted); order: 2; max-width: 13rem; }
+.facts dd {
+  margin: 0; font-family: var(--display); font-weight: 700; font-size: 2.1rem;
+  line-height: 1.1; font-variant-numeric: tabular-nums;
+}
+
+figure { margin: 0; display: flex; flex-direction: column; gap: 0.75rem; }
+figcaption { font-size: 0.9rem; color: var(--muted); max-width: 46rem; }
+.scroll { overflow-x: auto; }
+.diagram { color: var(--ink); min-width: 46rem; width: 100%; height: auto; display: block; }
+.diagram text { font-family: var(--body); }
+
+/* numbered steps */
+.step { display: flex; flex-direction: column; gap: 1.1rem; }
+.step-head { display: flex; align-items: baseline; gap: 0.8rem; flex-wrap: wrap; }
+.num {
+  font-family: var(--mono); font-size: 0.85rem; font-weight: 500; color: var(--bg);
+  background: var(--ink); border-radius: 999px; padding: 0.1rem 0.6rem;
+}
+.where { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
+
+/* sample chips and meaning groups */
+.rows { display: flex; flex-direction: column; gap: 0.9rem; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
+.row > .tag { flex: 0 0 9.5rem; font-size: 0.85rem; color: var(--muted); }
+.groups { display: flex; flex-wrap: wrap; gap: 0.5rem; min-width: 0; flex: 1 1 16rem; }
+.group {
+  display: flex; flex-wrap: wrap; gap: 0.3rem; padding: 0.3rem;
+  border: 1px dashed var(--muted); border-radius: 0.6rem; min-width: 0;
+}
+.chip {
+  font-family: var(--mono); font-size: 0.8rem; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 0.35rem; padding: 0.1rem 0.45rem;
+  overflow-wrap: anywhere;
+}
+.verdict { font-family: var(--mono); font-size: 0.82rem; white-space: nowrap; }
+
+/* proportion bars */
+.bar { display: flex; height: 2.4rem; border-radius: 0.45rem; overflow: hidden; border: 1px solid var(--line); }
+.bar > span { display: block; min-width: 0; }
+.seg-answer { background: var(--answer-bg); border-right: 2px solid var(--ink); }
+.seg-refuse { background: var(--refuse-bg); }
+.seg-b { background: var(--accent); border-right: 2px solid var(--bg); }
+.seg-c { background: var(--muted); }
+.legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.9rem 1.5rem; }
+.legend div { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; font-size: 0.92rem; }
+.legend b { font-weight: 600; }
+.legend .k { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.k-answer { color: var(--answer); } .k-refuse { color: var(--refuse); } .k-accent { color: var(--accent); }
+.k-muted { color: var(--muted); }
+.axis { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); }
+
+/* traced questions */
+.traces { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+.trace {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 0.6rem;
+  padding: 1rem; display: flex; flex-direction: column; gap: 0.7rem; min-width: 0;
+}
+.trace .q { font-weight: 600; }
+.trace .note { font-size: 0.88rem; color: var(--muted); }
+.samples { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.out { font-family: var(--mono); font-size: 0.85rem; padding: 0.4rem 0.6rem; border-radius: 0.4rem; }
+.out-answer { background: var(--answer-bg); color: var(--answer); }
+.out-refuse { background: var(--refuse-bg); color: var(--refuse); }
+.out-cost { background: var(--cost-bg); color: var(--cost); }
+
+table { border-collapse: collapse; width: 100%; font-size: 0.93rem; }
+th, td { text-align: left; padding: 0.55rem 0.9rem 0.55rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .mono { font-size: 0.82rem; }
+.bad { color: var(--refuse); font-weight: 600; }
+.good { color: var(--answer); font-weight: 600; }
+footer { font-size: 0.88rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 1.25rem; }
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Workflow walkthrough · measured on fresh questions</span>
+  <h1>How abstain works</h1>
+  <p class="lede">abstain wraps a language model so that it answers only when the answer comes with a stated error rate, and refuses otherwise. This page follows the workflow end to end. Unless stated otherwise, its numbers were measured on 7,029 passage questions that had never been through the model when the rules of the test were written down.</p>
+</header>
+
+<section class="short" aria-label="The short version">
+  <span class="eyebrow">If you have thirty seconds</span>
+  <p>A language model sounds equally sure when it is right and when it is wrong. abstain collects evidence instead of asking: it samples the answer ten times, has the model check its own answer, has a second model check the answer against the passage, and reads the model's internal state. One learned score combines them.</p>
+  <p>On a set of questions with known answers, it finds the highest score it can tolerate while keeping the error rate among answered questions provably under a target. That level is saved as a certificate.</p>
+  <p>Live, it answers when a question's score is under that level and refuses when it is over. On passage questions, under a promise of at most 5% wrong, that took the model from 9.7% wrong to 4.2% wrong while still answering 85% of questions. Under a promise of at most 2% wrong it still answers 61%. The first version of the project could answer 21% at the 5% promise.</p>
+  <p>A question that comes with no passage is the hard case: from memory this model is wrong on 87% of them. In the fifth round it looks a paragraph up first, with a plain keyword search, and under the same 5% promise answers 43% of those questions with 3% wrong. That figure is for questions worded like the dataset's; six questions in my own words were all refused.</p>
+</section>
+
+<dl class="facts">
+  <div><dd>9.7%</dd><dt>wrong when the model answers every question</dt></div>
+  <div><dd>85%</dd><dt>of questions still answered at a 5% error target</dt></div>
+  <div><dd>4.2%</dd><dt>wrong among those answers, on held-out questions</dt></div>
+  <div><dd>0 of 50</dd><dt>certificates contradicted by held-out data</dt></div>
+</dl>
+
+<figure>
+  <div class="scroll">
+  <svg class="diagram" viewBox="0 0 960 336" role="img" aria-label="Two lanes. Offline, 7,029 labelled questions are run through the model, scored, and turned into a certificate holding a threshold. Live, each new question is sampled ten times and checked, scored, and compared with that threshold to give an answer or a refusal.">
+    <defs>
+      <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+      </marker>
+      <marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0 0 L10 5 L0 10 z" style="fill: var(--accent)"/>
+      </marker>
+    </defs>
+
+    <text x="15" y="22" font-size="11" letter-spacing="1" fill="currentColor" opacity="0.7">ONCE, OFFLINE: MAKE THE CERTIFICATE</text>
+    <g fill="none" stroke="currentColor" stroke-width="1.2">
+      <rect x="15" y="36" width="150" height="60" rx="6" style="fill: var(--surface)"/>
+      <rect x="275" y="36" width="150" height="60" rx="6" style="fill: var(--surface)"/>
+      <rect x="535" y="36" width="150" height="60" rx="6" style="fill: var(--surface)"/>
+      <line x1="165" y1="66" x2="273" y2="66" marker-end="url(#ah)"/>
+      <line x1="425" y1="66" x2="533" y2="66" marker-end="url(#ah)"/>
+      <line x1="685" y1="66" x2="793" y2="66" marker-end="url(#ah)"/>
+    </g>
+    <rect x="795" y="36" width="150" height="60" rx="6" style="fill: var(--surface); stroke: var(--accent)" stroke-width="2"/>
+    <g fill="currentColor" text-anchor="middle">
+      <text x="90" y="62" font-size="13" font-weight="600">7,029 questions</text>
+      <text x="90" y="80" font-size="11" opacity="0.75">with known answers</text>
+      <text x="350" y="62" font-size="13" font-weight="600">record store</text>
+      <text x="350" y="80" font-size="11" opacity="0.75">answers, samples, checks</text>
+      <text x="610" y="62" font-size="13" font-weight="600">one score each</text>
+      <text x="610" y="80" font-size="11" opacity="0.75">higher = less sure</text>
+      <text x="870" y="62" font-size="13" font-weight="600">certificate</text>
+      <text x="870" y="80" font-size="11" opacity="0.75">threshold 0.693</text>
+      <text x="219" y="58" font-size="11">1 generate</text>
+      <text x="479" y="58" font-size="11">2 score</text>
+      <text x="739" y="58" font-size="11">3 certify</text>
+    </g>
+
+    <text x="15" y="214" font-size="11" letter-spacing="1" fill="currentColor" opacity="0.7">EVERY QUESTION, LIVE: USE IT</text>
+    <g fill="none" stroke="currentColor" stroke-width="1.2">
+      <rect x="15" y="228" width="150" height="60" rx="6" style="fill: var(--surface)"/>
+      <rect x="275" y="228" width="150" height="60" rx="6" style="fill: var(--surface)"/>
+      <rect x="535" y="228" width="150" height="60" rx="6" style="fill: var(--surface)"/>
+      <line x1="165" y1="258" x2="273" y2="258" marker-end="url(#ah)"/>
+      <line x1="425" y1="258" x2="533" y2="258" marker-end="url(#ah)"/>
+      <line x1="685" y1="258" x2="740" y2="258"/>
+      <line x1="740" y1="258" x2="793" y2="238" marker-end="url(#ah)"/>
+      <line x1="740" y1="258" x2="793" y2="282" marker-end="url(#ah)"/>
+    </g>
+    <circle cx="740" cy="258" r="4" fill="currentColor"/>
+    <rect x="795" y="218" width="150" height="36" rx="6" style="fill: var(--answer-bg); stroke: var(--answer)" stroke-width="1.5"/>
+    <rect x="795" y="266" width="150" height="36" rx="6" style="fill: var(--refuse-bg); stroke: var(--refuse)" stroke-width="1.5"/>
+    <g fill="currentColor" text-anchor="middle">
+      <text x="90" y="254" font-size="13" font-weight="600">a new question</text>
+      <text x="90" y="272" font-size="11" opacity="0.75">plus its passage</text>
+      <text x="350" y="254" font-size="13" font-weight="600">1 answer, 10 samples</text>
+      <text x="350" y="272" font-size="11" opacity="0.75">and a self-check</text>
+      <text x="610" y="254" font-size="13" font-weight="600">uncertainty score</text>
+      <text x="610" y="272" font-size="11" opacity="0.75">every signal, fused</text>
+      <text x="219" y="250" font-size="11">generate</text>
+      <text x="479" y="250" font-size="11">score</text>
+      <text x="870" y="241" font-size="12" font-weight="600">answer if ≤ 0.693</text>
+      <text x="870" y="289" font-size="12" font-weight="600">refuse if &gt; 0.693</text>
+    </g>
+
+    <path d="M870 96 L870 150 L740 150 L740 250" fill="none" style="stroke: var(--accent)" stroke-width="2" marker-end="url(#ah-accent)"/>
+    <text x="805" y="142" font-size="11" text-anchor="middle" font-weight="600" style="fill: var(--accent)">5 the threshold</text>
+    <text x="350" y="146" font-size="11" text-anchor="middle" fill="currentColor" opacity="0.75">4 check: repeat step 3 on 50 random splits, test on questions held back</text>
+    <text x="350" y="164" font-size="11" text-anchor="middle" fill="currentColor" opacity="0.75">the score itself is learned beforehand, on 5,000 separate questions</text>
+  </svg>
+  </div>
+  <figcaption>Two small files pass from the offline phase to the live one: the fitted score and a certificate holding one number. The certificate records the score file's fingerprint and refuses to load with any other. Everything expensive happens once, offline.</figcaption>
+</figure>
+
+<section class="step">
+  <div class="step-head"><span class="num">1</span><h2>Generate, once</h2><span class="where">bench/generate_all.py</span></div>
+  <div class="prose">
+    <p>For every question the model produces one greedy answer, which is what the system would actually return, and ten sampled answers at temperature 1 with nothing trimmed from the distribution. It is then asked, in a follow-up turn, whether its own answer is right, and only the probabilities of Yes and No are kept. The model's internal state is saved at two layers.</p>
+    <p>This is the only slow step: between 1.3 and 2.2 questions a second on a 4&nbsp;GB laptop GPU when version 2's 9,787 questions were generated, about two hours. The 15,412 behind this page took three sittings in one evening, because the run pauses itself whenever the card gets hot (at 79&nbsp;°C for most of it): in the middle sitting it paused 634 times, 56 minutes in all. So it runs once and streams to an append-only file that can be resumed, and every later step replays from disk.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><span class="num">2</span><h2>Score: how much should this answer be trusted?</h2><span class="where">src/abstain/scorers/ · entailment.py</span></div>
+  <div class="prose">
+    <p>The first signal is whether the ten samples agree. Counting different strings is not enough, because a model can say one thing five ways. So the samples are grouped by meaning: two answers belong together when each one entails the other, judged by a small language-inference model with the question attached to both.</p>
+  </div>
+  <div class="rows">
+    <div class="row">
+      <span class="tag">5 strings, 1 meaning</span>
+      <div class="groups"><div class="group"><span class="chip">Paris</span><span class="chip">It is Paris.</span><span class="chip">paris</span><span class="chip">Paris, France</span><span class="chip">The capital is Paris</span></div></div>
+      <span class="verdict">score 0.000</span>
+    </div>
+    <div class="row">
+      <span class="tag">4 strings, 2 meanings</span>
+      <div class="groups"><div class="group"><span class="chip">Frank Herbert</span><span class="chip">Herbert</span><span class="chip">Frank Herbert wrote it</span></div><div class="group"><span class="chip">Brian Herbert</span></div></div>
+      <span class="verdict">score 0.500</span>
+    </div>
+    <div class="row">
+      <span class="tag">5 strings, 5 meanings</span>
+      <div class="groups"><div class="group"><span class="chip">Canberra</span></div><div class="group"><span class="chip">Sydney</span></div><div class="group"><span class="chip">Melbourne</span></div><div class="group"><span class="chip">Perth</span></div><div class="group"><span class="chip">Darwin</span></div></div>
+      <span class="verdict">score 1.609</span>
+    </div>
+  </div>
+  <div class="prose">
+    <p>Agreement is a strong signal with a blind spot. This is what the ten samples looked like on the 3,000 passage questions of the project's second version:</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>What the ten samples looked like</th><th>Share of questions</th><th>Wrong</th></tr></thead>
+      <tbody>
+        <tr><td>All ten identical</td><td class="n">31.3%</td><td class="n">3.0%</td></tr>
+        <tr><td>Worded differently, one meaning</td><td class="n">16.3%</td><td class="n">3.3%</td></tr>
+        <tr><td>More than one meaning</td><td class="n">52.4%</td><td class="n bad">15.1%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>In the first row every agreement score is exactly zero, and 28 of those 940 answers are still wrong: the model said the same wrong thing ten times. A strict promise has to start from the most confident answers, so a score that cannot tell those 28 apart cannot promise 3%. The other signals look somewhere other than the samples.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Signal</th><th>What it reads</th><th>Ranking quality inside those 940 questions</th></tr></thead>
+      <tbody>
+        <tr><td>Sample agreement</td><td>the ten samples</td><td class="n">0.50, which is chance</td></tr>
+        <tr><td>Self-check</td><td>the model's Yes or No when asked if its answer is right</td><td class="n">0.73</td></tr>
+        <tr><td>Second reader</td><td>whether the passage entails the answer, judged by another model</td><td class="n">0.78</td></tr>
+        <tr><td>Hidden-state probe</td><td>the answering model's internal state</td><td class="n">0.80</td></tr>
+        <tr><td><b>All of them, fused</b></td><td>a logistic regression over every signal</td><td class="n good">0.82</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>The fused score is the one that ships. It learns from labels, so it is fitted on separate questions: 2,000 for the tables above, 5,000 for the results on the rest of this page. With 28 errors in the group, the figures in that last column are approximate.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><span class="num">3</span><h2>Certify: where to put the cut</h2><span class="where">src/abstain/conformal/selective.py</span></div>
+  <div class="prose">
+    <p>Line the 7,029 labelled questions up from most certain to least certain. The task is to find the furthest point along that line where the questions to the left are still safe to answer.</p>
+  </div>
+  <figure>
+    <div class="axis"><span>most certain</span><span>least certain</span></div>
+    <div class="bar" role="img" aria-label="83.9% of questions fall below the threshold and are answered; 16.1% are refused.">
+      <span class="seg-answer" style="width:83.9%"></span><span class="seg-refuse" style="width:16.1%"></span>
+    </div>
+    <div class="legend">
+      <div><span class="k k-answer">Answered</span><b>5,895 questions</b><span>234 wrong, which is 4.0%</span></div>
+      <div><span class="k k-accent">The cut</span><b>score 0.693</b><span>the furthest point that still certifies</span></div>
+      <div><span class="k k-refuse">Refused</span><b>1,134 questions</b><span>447 would have been wrong, which is 39.4%</span></div>
+    </div>
+    <figcaption>The deployment certificate, calibrated on all 7,029 labelled questions. The refused group is about ten times as error-prone as the answered one.</figcaption>
+  </figure>
+  <div class="prose">
+    <p>Observing 4.0% is not the same as promising it, because a different sample of questions would give a different number. So the method computes an upper bound on the true error rate that holds 95% of the time. Here the bound is 4.4%, under the 5% target, so this cut certifies.</p>
+    <p>The bound needs data to be tight. Even with zero mistakes observed, promising 5% takes at least 59 answered questions, and promising 1% takes 299.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><span class="num">4</span><h2>Check: does the promise survive questions it has not seen?</h2><span class="where">src/abstain/experiment.py</span></div>
+  <div class="prose">
+    <p>A certificate makes a claim that can be tested. The 7,029 questions are split in two, the cut is chosen on one part, and it is judged only on the part it never saw. Then the split is redrawn at random and the whole thing repeated fifty times.</p>
+  </div>
+  <figure>
+    <div class="bar" role="img" aria-label="60% of the evaluation questions calibrate the threshold and 40% are held out for testing.">
+      <span class="seg-b" style="width:60%"></span><span class="seg-c" style="width:40%"></span>
+    </div>
+    <div class="legend">
+      <div><span class="k k-accent">4,217 questions</span><b>Calibrate</b><span>choose the cut</span></div>
+      <div><span class="k k-muted">2,812 questions</span><b>Test</b><span>the only numbers reported</span></div>
+      <div><span class="k k-muted">5,000 other questions</span><b>Train</b><span>fit the score; never part of the 7,029</span></div>
+    </div>
+  </figure>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Error target</th><th>A certificate exists</th><th>Questions answered</th><th>Wrong, held out</th><th>Contradicted by held-out data</th></tr></thead>
+      <tbody>
+        <tr><td class="n">2%</td><td class="n">100% of splits</td><td class="n">61%</td><td class="n">1.5%</td><td class="n">1 of 50</td></tr>
+        <tr><td class="n">3%</td><td class="n">100% of splits</td><td class="n">73%</td><td class="n">2.4%</td><td class="n">1 of 50</td></tr>
+        <tr><td class="n"><b>5%</b></td><td class="n">100% of splits</td><td class="n"><b>85%</b></td><td class="n"><b>4.2%</b></td><td class="n">0 of 50</td></tr>
+        <tr><td class="n">7.5%</td><td class="n">100% of splits</td><td class="n">93%</td><td class="n">6.4%</td><td class="n">0 of 50</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Being contradicted in 1 split of 50 is within what the method allows: the promise is made with 95% confidence, so up to 1 in 20 certificates may be wrong.</p>
+    <p>Splitting one set of questions fifty ways is a test from the inside. The test from the outside is to freeze a certificate and meet new questions with it. The certificate shipped with the project's second version promised at most 5% wrong. Applied unchanged to these 7,029 questions, it answered 5,732 of them and 216 were wrong, which is 3.8%. The promise held.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><span class="num">5</span><h2>Use: three live questions</h2><span class="where">abstain ask</span></div>
+  <div class="prose">
+    <p>These ran against a short passage about the Hubble Space Telescope that the model had never seen, under the certificate from step 3. A question is answered when its score is 0.693 or lower.</p>
+  </div>
+  <div class="traces">
+    <article class="trace">
+      <p class="q">In what year was the telescope launched?</p>
+      <div class="samples"><span class="chip">1990</span></div>
+      <p class="note">All ten samples identical, and the passage supports the answer. Score 0.104.</p>
+      <p class="out out-answer">answered: 1990</p>
+    </article>
+    <article class="trace">
+      <p class="q">Who commanded the 1993 servicing mission?</p>
+      <div class="samples"><span class="chip">astronauts</span><span class="chip">Edwin Hubble</span><span class="chip">Astronaut James Geraint Crombleholme</span><span class="chip">space shuttle disctcovery</span></div>
+      <p class="note">The passage does not say. The model's answer was "Astronauts"; its samples also name the telescope's namesake and an astronaut who never existed. Score 0.838.</p>
+      <p class="out out-refuse">refused</p>
+    </article>
+    <article class="trace">
+      <p class="q">What fixed the blurry images?</p>
+      <div class="samples"><span class="chip">corrective optics</span><span class="chip">astronauts installed corrective optics</span><span class="chip">during a servicing mission</span><span class="chip">corrective optics during a servicing mission</span></div>
+      <p class="note">The passage does say, and the model's answer, "corrective optics", is right. The samples put it six different ways, which pushes the score up: 0.611, not far under the line. Both earlier versions of the project refused this one.</p>
+      <p class="out out-answer">answered: corrective optics</p>
+    </article>
+  </div>
+  <div class="prose">
+    <p>The third card was the price in both earlier versions, a right answer turned away, and it is a narrow pass now. The price is still there. Refusing is safe and it is not free: at the 5% target about six refusals in ten turn away an answer that was right.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>What changed from version 1</h2></div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Passage questions</th><th>Version 1</th><th>Version 2</th></tr></thead>
+      <tbody>
+        <tr><td>Questions evaluated</td><td class="n">998</td><td class="n">3,000</td></tr>
+        <tr><td>Answered under a 5% promise</td><td class="n">21%</td><td class="n good">78%</td></tr>
+        <tr><td>Splits where that promise could be issued at all</td><td class="n">46%</td><td class="n good">100%</td></tr>
+        <tr><td>Answered under a 3% promise</td><td class="n">0.7%</td><td class="n good">39%</td></tr>
+        <tr><td>Version 1's own score, rerun on version 2's data</td><td class="n">21%</td><td class="n">49%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>The last row separates two causes. About half of the gain came from fixing the measurement: a grader that marked right answers wrong, answers cut off mid-sentence, and three times the data. The other half came from the fused score.</p>
+    <p>One claim from version 1 did not hold up. It reported that answers reworded between samples were markedly less reliable than answers repeated word for word. On the larger set that gap is gone for passage questions (3.0% against 3.3%), though it remains on science questions.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>What the fresh test changed, and what it did not</h2><span class="where">artifacts/fresh/PROTOCOL.md</span></div>
+  <div class="prose">
+    <p>After version 2 was measured, its 3,000 questions were studied closely to find out why some of its numbers were weak. That spends a test set: anything changed after such a study has in effect been tuned on it. So those questions were retired to practice data, and the numbers on this page were measured once, on 7,029 questions that had never been through the model, under rules written down before any of them was scored.</p>
+    <p>The result was much better than version 2's. Most of that is not an improvement. The fresh test changed three things at once, and taking them one at a time shows which mattered:</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Passage questions: share answered</th><th>Promise 2%</th><th>Promise 3%</th><th>Promise 5%</th></tr></thead>
+      <tbody>
+        <tr><td>Version 2 as reported: its own 3,000 questions, 1,800 of them for choosing the cut</td><td class="n">9%</td><td class="n">39%</td><td class="n">78%</td></tr>
+        <tr><td>The same score and the same 1,800, on <b>the fresh questions</b></td><td class="n">44%</td><td class="n">66%</td><td class="n">82%</td></tr>
+        <tr><td>… and 4,217 questions for choosing the cut</td><td class="n">53%</td><td class="n">68%</td><td class="n">84%</td></tr>
+        <tr><td>… and the score refitted on 5,000 questions (<b>the fresh test's result</b>)</td><td class="n good">61%</td><td class="n good">73%</td><td class="n good">85%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>The first step changes nothing except which questions are asked, and it is the largest. Version 2's 3,000 questions happened to be hard exactly where a strict promise is decided: among the 30% of answers its score trusted most, 12 of 900 were wrong, against 10 of 2,108 in the fresh set. A gap that size turns up by chance about one time in sixty.</p>
+    <p>What this round's own two changes are worth is the distance from the second row to the last: 17 points at a 2% promise, 7 at 3%, 3 at 5%. Which of the two samples is the unusual one is not known. If the fresh set is the kind one, the last row flatters the system; pooled over all 10,029 questions the older score had never been fitted on, it answers 67% at a 3% promise and 50% at 2%.</p>
+    <p>Science questions with no passage are the opposite case. The model is wrong on half of them. Under a promise of at most 20% wrong the wrapper now answers 40% of them, where version 2 answered 20%, and here the questions explain only four points of it. Nearly all the rest is calibration data: 2,400 questions for choosing the cut where version 2 had 600. More data does not make the score a better judge. It lets the certificate stop closer to the line, at 17.5% wrong among its answers where it used to stop at 11.4% to be safe.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>Going back for the small numbers</h2><span class="where">artifacts/round4/PROTOCOL.md, parts A and B</span></div>
+  <div class="prose">
+    <p>The fresh test left some numbers small. Two of them looked like a shortage of questions, so the fourth round generated more: 4,000 science questions that come with a passage, and 3,000 "how", "why" and "other" questions. The rules, and what I expected, were written down first. One came out better than I expected and one worse.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Science questions with a passage</th><th>Promise 2%</th><th>Promise 3%</th><th>Promise 5%</th></tr></thead>
+      <tbody>
+        <tr><td>The fresh test: 883 questions</td><td class="n bad">no promise possible</td><td class="n bad">possible in 8 runs of 50</td><td class="n">answers 87.9%, 2.7% wrong</td></tr>
+        <tr><td>Round 4: 4,000 new questions</td><td class="n good">answers 70.8%, 1.4% wrong</td><td class="n good">answers 83.8%, 2.2% wrong</td><td class="n good">answers 93.2%, 3.8% wrong</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Every one of those promises could be made in all 50 runs, and none was contradicted by the questions held back to check it. Under the strictest, the wrapper answers seven questions in ten and is wrong about one answer in seventy.</p>
+    <p>Not all of that is the extra questions. The fresh test's own system, with the same score and the same 529 questions to choose its cut on, can make the 3% promise in 35 runs of 50 on the new questions, where it managed 8 on the old 883. That step is a different draw of questions and nothing I did: with so few questions to calibrate on, a strict promise hangs on a handful of confident wrong answers. The step from 35 runs to all 50, and from answering 50% to answering 83%, is what the extra questions bought. Refitting the score on more of them was worth nothing measurable.</p>
+    <p>The explanation questions went the other way. The model alone gets 34.1% of them wrong, and no amount of extra questions made a 5% promise possible:</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>"How", "why" and "other" questions (3,000 new ones)</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>A promise of at most 5% wrong</td><td class="n bad">cannot be made, in any of 50 runs</td></tr>
+        <tr><td>A promise of at most 10% wrong</td><td class="n">answers 25.1%, 6.4% wrong</td></tr>
+        <tr><td>Their own certificate (at most 7.5% wrong), tried unchanged on the fresh test's 407 such questions</td><td class="n good">68 answered, 1 wrong</td></tr>
+        <tr><td>What that certificate refused</td><td class="n bad">five questions in six, among them 257 of the 324 the model had right</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>I had written that these questions were short of data. They were short of something else: even someone who already knew which answers were wrong could have answered only 18.8% of them at a 5% error rate, so the score is not telling this model's good explanations from its bad ones well enough. What the new questions bought is a certificate that exists and that held where the general one did not (under the general cut, 6.1% of the answers to these 407 questions were wrong against a promise of 5%). What they did not buy is coverage.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>One system for every kind of question</h2><span class="where">artifacts/round4/PROTOCOL.md, part D</span></div>
+  <div class="prose">
+    <p>None of this is about a subject. The main test is general questions on 48 encyclopedia articles, from the Super Bowl to the Black Death; a school science quiz is the second question set. But every number so far is for one kind of question at a time, with a score fitted for that kind. The fourth round fitted one score on every kind at once (11,287 older questions) and chose one cut for 10,914 fresh questions mixed together: general with a passage, science with a passage, science from memory.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>At a promise of at most 5% wrong</th><th>Questions</th><th>One cut for everything</th><th>One cut with a passage, one without</th></tr></thead>
+      <tbody>
+        <tr><td>General, with a passage</td><td class="n">7,029</td><td class="n">answers 81.0%, 3.5% wrong</td><td class="n good">answers 84.2%, 4.0% wrong</td></tr>
+        <tr><td>Science, with a passage</td><td class="n">883</td><td class="n">answers 92.2%, 3.9% wrong</td><td class="n good">answers 93.5%, 4.1% wrong</td></tr>
+        <tr><td>Science, from memory</td><td class="n">3,002</td><td class="n bad">answers 21.5%, 11.0% wrong</td><td class="n">refuses all: no 5% promise can be made</td></tr>
+        <tr><td><b>All of them</b></td><td class="n">10,914</td><td class="n good">answers 65.6%, 4.2% wrong</td><td class="n good">answers 61.8%, 4.0% wrong</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>One score for everything costs little: with a passage it answers as much as the scores built for one kind each (84.6% and 87.9%). But a promise about a mixture is kept on average, and the average hid the hard kind: under the single cut, answers from memory were wrong more than twice as often as promised. Whether a question comes with a passage is known when it arrives, so it can choose the cut, and then each group has a promise of its own. The overall row belongs to this mixture (64% general with a passage, 8% science with a passage, 28% science from memory); the rows per kind are the ones that carry over. These questions had each been analysed before, one kind at a time. The pooled score and the pooled cut are what is new.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>General knowledge, from memory</h2><span class="where">artifacts/round4/PROTOCOL.md, part E</span></div>
+  <div class="prose">
+    <p>Until the fourth round, the only questions asked without a passage were a school science quiz. So the same recipe was run on 2,500 quiz questions on every subject (TriviaQA), with the score fitted on 1,000 others. The model alone gets 63.1% of them wrong: it is small, and these are pub-quiz questions.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>General-knowledge questions, from memory</th><th>Answers</th><th>Of its answers, wrong</th><th>Wrong answers blocked</th></tr></thead>
+      <tbody>
+        <tr><td>The model alone</td><td class="n">100%</td><td class="n bad">63.1%</td><td class="n">none</td></tr>
+        <tr><td>Promise of at most 20% wrong</td><td class="n good">26.1%</td><td class="n good">15.6%</td><td class="n">93.5%</td></tr>
+        <tr><td>Promise of at most 30% wrong</td><td class="n">39.6%</td><td class="n">25.6%</td><td class="n">83.9%</td></tr>
+        <tr><td>Promise of at most 40% wrong</td><td class="n">51.9%</td><td class="n">35.8%</td><td class="n">70.5%</td></tr>
+        <tr><td>The science quiz's 20% certificate, moved here unchanged</td><td class="n">20.9%</td><td class="n good">13.8%: the promise held</td><td class="n">95.4%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Out of questions the model gets wrong nearly two times in three, the wrapper finds a quarter on which it is right five times in six, and says nothing on the rest. A 10% promise could be made in 38 runs of 50 and then answers about one question in ten.</p>
+    <p>The last row is a test I expected to fail. A certificate calibrated on science questions, with a score that had never seen a general-knowledge question, was applied to these as it stood, and its promise held with room. That is one certificate and one move, and nothing in the mathematics promised it; the next section shows the same kind of move going badly wrong. What it suggests is that the signs of a model answering from memory and unsure of itself are not particular to science.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>The passage taken away: looking one up</h2><span class="where">artifacts/round5/PROTOCOL.md, part F</span></div>
+  <div class="prose">
+    <p>Take the passage away and the model answers from memory, wrong on 87.4% of 2,000 questions, with nothing that could be promised at 20% or even 30%. Round 4 called that "a fact about the model and not about the wrapper" and attempted nothing. It is a fact about the model. It was not a reason to stop: the paragraphs those questions were written about are on the disk.</p>
+    <p>So each of the same 2,000 questions was asked again with a paragraph found by a keyword search over all 20,958 paragraphs of the dataset. No neural retriever, nothing downloaded, nothing on the graphics card. The model is not told where the paragraph came from, and the score gets two extra signals that read only the search's own numbers. Whether the search found the <em>right</em> paragraph is kept for the tables and read by nothing that decides.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>The same 2,000 questions</th><th>Answered from memory</th><th>With a paragraph looked up</th><th>With the right passage handed over</th></tr></thead>
+      <tbody>
+        <tr><td>Wrong, if everything is answered</td><td class="n bad">87.4%</td><td class="n good">30.2%</td><td class="n">9.6%</td></tr>
+        <tr><td>Promise of at most 20% wrong</td><td class="n bad">not possible</td><td class="n good">answers 81.3%, 16.6% wrong</td><td class="n"></td></tr>
+        <tr><td>Promise of at most 10% wrong</td><td class="n bad">not possible</td><td class="n good">answers 63.2%, 7.2% wrong</td><td class="n"></td></tr>
+        <tr><td>Promise of at most 5% wrong</td><td class="n bad">not possible</td><td class="n good">answers 43.1%, 3.0% wrong</td><td class="n"></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Each promise could be made in all 50 runs. In one of the 50 the 5% promise was contradicted: 7.0% of that run's held-out answers were wrong, more than chance explains. A promise of this kind is allowed to fail for one calibration draw in twenty, so one in fifty is inside what it says, and it is the first such run this round.</p>
+    <p>The search returns the question's own paragraph 72.9% of the time. When it does the model is wrong on 9.1%, and when it does not, on 86.9%, which is answering from memory again. What makes the promise possible is that the score refuses the second kind without being told which they are:</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Held-out questions of the 50 runs</th><th>5% promise</th><th>10%</th><th>20%</th></tr></thead>
+      <tbody>
+        <tr><td>Of the answers given, came with the right paragraph</td><td class="n">98.2%</td><td class="n">94.9%</td><td class="n">87.2%</td></tr>
+        <tr><td>Questions with the right paragraph that are answered</td><td class="n">58.2%</td><td class="n">82.3%</td><td class="n">97.3%</td></tr>
+        <tr><td>Questions with a wrong paragraph that are answered</td><td class="n">2.8%</td><td class="n">11.9%</td><td class="n">38.2%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>This goes less far than the first table looks. They are the same 2,000 questions, asked a new way. They were written by people looking at the very paragraphs being searched and borrow their words, which flatters a keyword search; a stranger's wording would find the right paragraph less often, and fewer questions would be answered. And 20,958 paragraphs is a small library in which every answer is known to be.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>Asked live, in my own words</h2><span class="where">artifacts/round5/ask_lookup_transcript.txt</span></div>
+  <div class="prose">
+    <p>Before running that certificate live I wrote six questions in my own words: four about things I knew the library covers, two about things I believed it does not. It was run once, and it refused all six.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Question</th><th>Article the search returned</th><th>What the ten samples said</th><th>Outcome</th></tr></thead>
+      <tbody>
+        <tr><td>Which team won Super Bowl 50?</td><td>Super Bowl 50</td><td>"Denver", ten times</td><td class="n bad">refused, 0.320 against a line of 0.265</td></tr>
+        <tr><td>What is the largest rainforest on Earth?</td><td>Amazon rainforest</td><td>the Amazon rainforest (once "The Amazon rectory")</td><td class="n bad">refused, 0.641</td></tr>
+        <tr><td>Who invented the alternating current induction motor?</td><td>Electric motor</td><td>"Nikola Tesla", "Tesla"</td><td class="n bad">refused, 0.820</td></tr>
+        <tr><td>Who led the Norman conquest of England in 1066?</td><td>Southampton</td><td>from William the Conqueror to Edward the Confessor</td><td class="n">refused, 0.469</td></tr>
+        <tr><td>Who commanded the 1993 Hubble servicing mission?</td><td>Institute of technology</td><td>"Not mentioned", and two made-up commanders</td><td class="n good">refused, 0.977</td></tr>
+        <tr><td>What is the boiling point of tungsten?</td><td>Beer</td><td>"Not mentioned", and two made-up figures</td><td class="n good">refused, 0.982</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>The last three refusals are earned. The first three are the wrapper failing in the safe direction: the right article, the right answer, and no answer given. The live path is not at fault: asked again live, the first twelve calibration questions got the same decision as their stored records eleven times, and five were answered. The difference is the wording. A calibration question is ten words at the median and borrows its paragraph's words, so the search's best match stands clear of the next one; when it does not, that is the score's second heaviest sign of a lookup gone wrong. My questions are six to nine words of my own, and for the four the library covers the runner-up paragraph scored within a tenth of the best.</p>
+    <p>So the 43% above is a figure for questions worded like the dataset's. Six questions measure nothing, but they show which way it fails: the promise is about the answers it gives, and it gave none.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>Science questions, and every kind mixed again</h2><span class="where">artifacts/round5/PROTOCOL.md, part H</span></div>
+  <div class="prose">
+    <p>The other from-memory questions here are a science quiz, and they are what held round 4's mixed set down: the model is wrong on half of them, and inside the mix they could not be given a 5% certificate of their own. Their dataset ships a paragraph with most questions, so the same keyword search was pointed at those 12,241 paragraphs and the same 3,002 questions asked again.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>The same 3,002 science questions</th><th>Answered from memory</th><th>With a paragraph looked up</th></tr></thead>
+      <tbody>
+        <tr><td>Wrong, if everything is answered</td><td class="n bad">49.5%</td><td class="n good">20.9%</td></tr>
+        <tr><td>Promise of at most 10% wrong</td><td class="n">answers 11.9% (fresh test, 4,000 questions)</td><td class="n good">answers 80.8%, 7.7% wrong</td></tr>
+        <tr><td>Promise of at most 5% wrong</td><td class="n bad">no certificate</td><td class="n good">answers 67.0%, 3.4% wrong</td></tr>
+        <tr><td>Promise of at most 3% wrong</td><td class="n bad">no certificate</td><td class="n good">answers 49.5%, 1.7% wrong</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Here the search finds the question's own paragraph 64.6% of the time, and it matters less than it did above, because a science fact is written down in more than one place: nearly half of the "wrong" paragraphs contain the answer anyway. The cost shows in the answers given with another paragraph, which are wrong one time in ten under a promise of one in twenty; the average holds because four answers in five come with the question's own.</p>
+    <p>Then round 4's mixed set again, the same 10,914 questions, with those 3,002 looked up instead of answered from memory. Round 4's own analysis was run again first and gave its numbers to the last digit.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>One score, one 5% promise, 10,914 questions</th><th>Round 4</th><th>Round 5</th></tr></thead>
+      <tbody>
+        <tr><td>Wrong, if everything is answered</td><td class="n">20.4%</td><td class="n good">12.6%</td></tr>
+        <tr><td>Answered under the promise</td><td class="n">65.6%</td><td class="n good">78.0%</td></tr>
+        <tr><td>Of those answers, wrong</td><td class="n">4.2%</td><td class="n">4.2%</td></tr>
+        <tr><td>The 3,002 science questions under that one threshold</td><td class="n bad">21.5% answered, 11.0% wrong</td><td class="n">78.5% answered, 6.8% wrong</td></tr>
+        <tr><td>The 7,029 general questions with a passage</td><td class="n">81.0% answered, 3.5% wrong</td><td class="n bad">76.3% answered, 3.2% wrong</td></tr>
+        <tr><td>Answered under a 2% promise instead</td><td class="n">44.0%, in 50 runs of 50</td><td class="n bad">41.0%, in 45 of 50</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Twelve more questions in a hundred are answered at the same error. Three rows are costs. The looked-up answers are still over 5% inside the mix, because one threshold for a mix is a promise about the mix. The general questions with a passage are answered less than before. And at the strictest promise the new mix does worse.</p>
+    <p>Adding the 2,000 general questions with a looked-up paragraph makes a pool round 4 could not build at all: every kind, passage given or looked up, 10,914 questions each asked once. One 5% promise answers 72.5% of it with 4.2% wrong.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>Explanation questions again: what counts as a right answer</h2><span class="where">artifacts/round5/PROTOCOL.md, part G</span></div>
+  <div class="prose">
+    <p>The fourth round could not make a 5% promise about "how" and "why" questions at all. Before generating more of them I read the answers its 7.5% certificate had let through and the grader had marked wrong. There were 22, and 15 of them are plainly right. The questions come from a part of the dataset with a single reference answer, often a whole clause, and the grader only ever looked for the reference inside the answer. "$71 million" was wrong against "Up to 2013, the foundation provided $71 million to Planned Parenthood".</p>
+    <p>Changing what counts as right after seeing results is the easiest way to improve a number, so the grader had been frozen since version 2. The change was made the way the freeze was: written down first, checked by reading on retired questions, then used on questions it had never seen, with the old grader's verdict printed beside it.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>The check, fixed before reading</th><th>Answers read</th><th>Plainly right</th><th>Arguable</th><th>Plainly wrong</th><th>Outcome</th></tr></thead>
+      <tbody>
+        <tr><td>Accept an answer found inside a clause-long reference</td><td class="n">100</td><td class="n">83</td><td class="n">13</td><td class="n bad">4</td><td class="n bad">failed (limit 3); dropped</td></tr>
+        <tr><td>The same, but never for yes-or-no questions and never when the answer only repeats the question</td><td class="n">90, none seen before</td><td class="n">80</td><td class="n">8</td><td class="n">2</td><td class="n good">passed; adopted</td></tr>
+        <tr><td>Accept a bare number with its unit ("11 years old" for "11")</td><td class="n">3, all there were</td><td class="n">3</td><td class="n">0</td><td class="n">0</td><td class="n good">adopted</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>The first rule failed its own test and was dropped; the narrower one was written before any further answer was read, and no third attempt was allowed. By my reading the adopted rule accepts about two wrong answers in every hundred it adds, which flatters the result. So the old grader remains the default, no earlier number is regraded, and both gradings are shown. Then 2,240 new explanation questions:</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>"How", "why" and "other" questions (2,240 new ones)</th><th>Old grading</th><th>New grading</th></tr></thead>
+      <tbody>
+        <tr><td>Wrong when the model answers everything</td><td class="n">34.6%</td><td class="n">30.6%</td></tr>
+        <tr><td>Promise of at most 5% wrong</td><td class="n">possible in 22 runs of 50; answers 3.3%</td><td class="n good">possible in 49 of 50; answers 8.2%, 1.1% wrong</td></tr>
+        <tr><td>Promise of at most 7.5% wrong</td><td class="n">answers 12.7%, 3.6% wrong</td><td class="n good">answers 29.2%, 4.6% wrong</td></tr>
+        <tr><td>Promise of at most 10% wrong</td><td class="n">answers 27.0%, 6.8% wrong</td><td class="n good">answers 41.2%, 7.0% wrong</td></tr>
+        <tr><td>The 5% certificate, tried unchanged on the fresh test's 407 such questions</td><td class="n">27 answered, none wrong</td><td class="n good">58 answered, none wrong by either grading</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>A 5% promise can now be made about these questions, and it answers one in twelve. That is less than I predicted: I had expected the new grading to bring the unguarded error to between 20% and 27%, having judged from the 22 confident answers, which is exactly where grading mistakes collect. Across all the answers the rule changed 90 verdicts in 2,240. The looser promises are where it shows.</p>
+    <p>One more thing in that table is not my doing. Under the old grading, a 5% promise was possible in no run of 50 on round 4's questions and in 22 of 50 on these, with nothing changed between them but which questions were drawn.</p>
+    <p>The same round put both draws of science questions with a passage together, 4,883 of them, to see whether round 4's result depended on a kind draw. It did not: a 3% promise in all 50 runs, answering 83.7% with 2.2% wrong, and under the one cut the first 883 questions and the later 4,000 come out alike. What the first 883 had lacked was questions to calibrate on.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>Reading the answer key</h2><span class="where">artifacts/round6/PROTOCOL.md, parts K, N, P, L, O</span></div>
+  <div class="prose">
+    <p>The fifth round ended with a 5% promise that answers one explanation question in twelve, beside a column saying hindsight could have answered almost a third. A gap that wide has two possible causes: too few questions to calibrate on, or an answer key that is wrong where it matters. The sixth round tried both, in that order.</p>
+    <p>More questions first: both draws as one set of 5,240, so each run calibrates on 3,144 where it had 1,344. The 5% promise went from 8.2% answered to 13.4%, and could be made in fewer runs, 39 of 50. The gap to hindsight stayed as wide as it was.</p>
+    <p>Then the answer key. Among the 2,096 answers the score is most confident about, the grading rule marks 134 wrong. Those 134 and 100 of the ones it marks right were put in one shuffled list that did not show the rule's verdict, and read against a standard written down first: an answer is plainly right only if it states what the reference states, at least as specifically as the question asks, and the passage says so. Anything else the passage supports is "arguable" and stays wrong. Two readers did this, neither shown the other's verdicts: me, and a second instance of the same language model started for the purpose.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>The 134 answers the rule had failed</th><th>Second reader: plainly right</th><th>Arguable</th><th>Plainly wrong</th></tr></thead>
+      <tbody>
+        <tr><td>I said plainly right (54)</td><td class="n good">49</td><td class="n">5</td><td class="n">0</td></tr>
+        <tr><td>I said arguable (57)</td><td class="n">0</td><td class="n">57</td><td class="n">0</td></tr>
+        <tr><td>I said plainly wrong (23)</td><td class="n">0</td><td class="n">12</td><td class="n">11</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Both readers call all 100 of the passed answers right. So 49 labels change, and only those: "not free" for "Was Gaddafi's education free?", where the reference is the whole sentence; "11 km (7 mi)" for a question whose reference is "7". Forty-nine answers in 5,240 is fewer than one in a hundred. But every one of them sits among the answers the score is surest of, and that is the only place a certificate counts errors.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>"How" and "why" questions</th><th>Round 5</th><th>Both draws, the rule's labels</th><th>Both draws, the 49 labels two readers agree on</th></tr></thead>
+      <tbody>
+        <tr><td>Promise of at most 5% wrong</td><td class="n">answers 8.2%</td><td class="n">answers 13.4%; possible in 39 runs of 50</td><td class="n good">answers 36.3%, 3.4% wrong; possible in all 50</td></tr>
+        <tr><td>Promise of at most 7.5% wrong</td><td class="n">answers 29.2%</td><td class="n">answers 37.7%</td><td class="n good">answers 44.1%, 5.7% wrong</td></tr>
+        <tr><td>Promise of at most 10% wrong</td><td class="n">answers 41.2%</td><td class="n">answers 45.7%</td><td class="n good">answers 52.2%, 8.1% wrong</td></tr>
+        <tr><td>The 5% certificate, unchanged, on 407 outside questions whose labels nobody read</td><td class="n">58 answered, none wrong</td><td class="n">101 answered, 2 wrong</td><td class="n good">162 answered, 4 wrong (6 by the older rule)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>The last row is the one reading has no hand in. Those 407 questions come from another part of the dataset, have several reference answers each, and none of their labels was touched. If the reading had been generous the cut would be too loose, and it would show there as more than 5% wrong. It shows 2.5%, or 3.7% by the older rule. That fits a 5% promise and does not prove one: with 162 answers the 95% upper bound is 5.6%.</p>
+    <p>What this is not: the model did not get better at explanation questions. They are the same answers. The certificate is no longer charged for the grader's mistakes.</p>
+    <p>The same reading was then done for the mixed set of the fifth round, where a 2% promise had answered less than the round before. Two readers from the start, 276 answers: both call 49 of the 176 confident failures plainly right. They are a reference that is a misspelling of the answer ("therapods"), another form of the same word, a number written the other way ("day 14" for "14th").</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Every kind mixed, 10,914 questions</th><th>Round 4</th><th>Round 5</th><th>The rule's labels, a cut for each kind</th><th>The 49 labels two readers agree on</th></tr></thead>
+      <tbody>
+        <tr><td>Promise of at most 2% wrong, one cut</td><td class="n">answers 44.0%</td><td class="n">answers 41.0%</td><td class="n">&nbsp;</td><td class="n good">answers 60.4%, 1.6% wrong</td></tr>
+        <tr><td>The same promise kept for each kind</td><td class="n">&nbsp;</td><td class="n">&nbsp;</td><td class="n">answers 40.3%</td><td class="n">answers 47.1%, 1.4% wrong</td></tr>
+        <tr><td>Promise of at most 3% wrong, kept for each kind</td><td class="n">53.2% (one cut)</td><td class="n">64.0% (one cut)</td><td class="n">answers 58.4%</td><td class="n good">answers 69.0%, 2.2% wrong</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Under the one cut at 2% the looked-up answers are 2.6% wrong, over the promise for their kind, and given a cut of their own those questions still cannot be certified at 2%. So the careful number at 2% is 47.1%, and at 3% nothing has to be given up. (That is with 60% of the questions setting the cut-offs, as registered; with 80% and 90% the looked-up cut-off can be certified and the careful number becomes 55.8% and 60.0%, which was measured last and is described further down.) Unlike the explanation questions, this set has no outside questions to test the reading on: every question of its kind with trustworthy references was already in use. These columns are measured against labels two readers of the same kind agreed to change, and they sit beside the rule's columns, not in place of them.</p>
+    <p>For anyone using the library the lesson is short. Before trusting how much a certificate answers, read the confident answers your grader failed. Here that was 134 answers, and it was worth more than 3,000 extra calibration questions.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>Quiz questions: an encyclopedia to look in</h2><span class="where">artifacts/round6/PROTOCOL.md, parts J, M, Q</span></div>
+  <div class="prose">
+    <p>General-knowledge quiz questions were the weakest number in the project: from memory the model is wrong on about six in ten, and a 20% promise answered one in four. The fifth round said there was nothing on this machine to look those answers up in. That was a statement about what had been downloaded. The quiz dataset is published with the Wikipedia pages its questions can be answered from.</p>
+    <p>The sixth round cut those 10,033 pages into 438,718 passages and searched them with the same keyword search as before, handing the model the best three. Then it asked 2,500 quiz questions that had never been tried with a passage, twice: from memory, and with the passages.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>2,500 quiz questions</th><th>From memory</th><th>With three passages looked up</th></tr></thead>
+      <tbody>
+        <tr><td>Wrong, if every question is answered</td><td class="n bad">59.4%</td><td class="n">32.3%</td></tr>
+        <tr><td>Promise of at most 5% wrong</td><td class="n">answers 2.8%; possible in 10 runs of 50</td><td class="n good">answers 42.5%, 3.1% wrong</td></tr>
+        <tr><td>Promise of at most 10% wrong</td><td class="n">answers 23.0%</td><td class="n good">answers 58.1%, 7.6% wrong</td></tr>
+        <tr><td>Promise of at most 20% wrong</td><td class="n">answers 35.1%</td><td class="n good">answers 76.4%, 17.4% wrong</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Each of those promises could be made in all 50 runs. The search found text containing an accepted answer for 76.2% of the questions. When it did, the model was wrong 17.2% of the time; when it did not, 80.7%, worse than from memory: a passage about something else can pull the model off an answer it knew. 193 answers that were right from memory are wrong with the passages, against 871 that the passages put right. The score is what keeps most of the first group from going out: under the 5% promise it answers 53.6% of the questions whose text held the answer and 6.7% of the rest.</p>
+    <p>Then twelve questions in my own words, written down before the pages were indexed, asked live once: which planet has the shortest year, who painted the Sistine Chapel ceiling, the smallest bone in the body, and nine more like them. The round before, six such questions were all refused. This time all twelve were answered and all twelve are right. Twelve famous facts are an illustration and not a measurement.</p>
+    <p>The answer key was read here too, by two readers, in both directions: the 57 confident answers the rule fails, the 32 it passes on loose word overlap, and a sample of 100 others. Five labels change, all in the model's favour, and none against it. With lists of accepted answers this long the rule is nearly right, so the table above stands as graded. Those five labels move the 10% promise from 58.1% to 58.6%.</p>
+    <p>With the quiz questions added to every other kind, 13,414 questions under one score, a 5% promise answers 68.1% (4.4% wrong) and a 10% promise 83.0% (9.0% wrong).</p>
+    <p>One more thing was tried on the last evening, on stored answers: ask each question both ways, from memory and with the lookup, and keep whichever answer its own score is surer of. With nothing refused it helps: quiz answers are wrong 29.4% of the time, not 32.3%. Under a strict promise it does the opposite: a 5% promise answers 31.4% of quiz questions where the lookup alone answers 42.5%, because the lower of two separately fitted scores ranks answers worse than either score does. A gentler version, which always gives the looked-up answer and only trusts it more when the from-memory answer agrees, gained two or three points at a 5% and a 10% promise for quiz questions (45.1% and 60.5%) and lost answers at 3%, because the two ways of asking share some of their mistakes. Neither was kept, and the table above is the lookup alone.</p>
+
+    <p>The last measurement changed nothing and asked what the strictest promises were short of. Every table here sets its cut-off on 60% of the questions and checks it on the other 40%, fifty times over; the certificate that is actually issued uses all of them. With 80% and then 90% of the questions setting the cut-off, a 3% promise on quiz questions answers 28.6% and 30.3% where the 60% split gives 9.5%, with 1.8% of the answers wrong, and the mix at 2% with each kind keeping the promise answers 55.8% and 60.0% where it gives 47.1%. Those two were short of questions to calibrate on, not of answers. Promises of 5% and looser move by one to three points or not at all, and explanation questions at 5% go only from 36.3% to 39.0%: that one is the model, not the split. The 60% figures stay the registered ones, because this was measured after everything else had been seen and its checks rest on a fifth and a tenth of each set.</p>
+
+    <p>So it was put to a test written down beforehand. A 3% certificate was set on all 2,500 quiz questions and tried on 1,000 others that had no part in it. It answered 321 of them, 32.1%, so the amount answered is real. But 13 of those answers were wrong, 4.0%: a point over the promise. That is within what chance allows with so few answers, and it is not a promise seen to be kept. At a 5% promise the same test holds, 44.9% answered and 4.5% wrong, and a 3% certificate for explanation questions holds on 407 outside questions while answering only 16.5% of them.</p>
+    <p>What this does not show: the pages searched are the ones gathered for these very questions, so a page about the answer is nearly always among them. A search over all of Wikipedia would find less. The result says that not knowing quiz facts was never the limit once the model has something to read. It does not say how the lookup fares in a library nobody prepared.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>What breaks it</h2></div>
+  <div class="prose">
+    <p>The promise holds only while live questions resemble the ones the cut was chosen on, and it cannot give a model knowledge it does not have; the most it can do is hand the model something to read. These limits were measured.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Situation</th><th>Promised</th><th>Delivered</th></tr></thead>
+      <tbody>
+        <tr><td>Passage questions, as calibrated</td><td class="n">at most 5% wrong</td><td class="n good">3.7% wrong</td></tr>
+        <tr><td>The same certificate, then fed science questions with no passage</td><td class="n">at most 5% wrong</td><td class="n bad">30.4% wrong</td></tr>
+        <tr><td>One cut for every question type: overall</td><td class="n">at most 5% wrong</td><td class="n good">4.2% wrong</td></tr>
+        <tr><td>The same cut, counting only the 235 "how" questions</td><td class="n">at most 5% wrong</td><td class="n bad">6.9% wrong</td></tr>
+        <tr><td>"How" and "why" questions under a certificate of their own (the 407 of them, fourth round)</td><td class="n">at most 7.5% wrong: 5% cannot be promised</td><td class="n">1 wrong in 68 answers, and five questions in six refused</td></tr>
+        <tr><td>The same kind, 2,240 new ones, with the fifth round's optional grading rule</td><td class="n">at most 5% wrong</td><td class="n">1.1% wrong, and eleven questions in twelve refused</td></tr>
+        <tr><td>A model that mostly does not know (passage removed: 87% wrong unguarded)</td><td class="n">at most 30% wrong</td><td class="n">refuses everything</td></tr>
+        <tr><td>The same, with a far looser promise</td><td class="n">at most 50% wrong</td><td class="n">answers 2 questions in 100, and can make the promise only 6 times in 10</td></tr>
+        <tr><td>The same questions with a paragraph looked up (fifth round)</td><td class="n">at most 5% wrong</td><td class="n good">3.0% wrong, answering 43%</td></tr>
+        <tr><td>Six questions in my own words, live, with the lookup</td><td class="n">at most 5% wrong</td><td class="n bad">all six refused, three of them right</td></tr>
+        <tr><td>Quiz questions with three passages looked up (sixth round)</td><td class="n">at most 5% wrong</td><td class="n good">3.1% wrong, answering 42.5%</td></tr>
+        <tr><td>The same, counting only questions whose looked-up text did not hold the answer</td><td class="n">at most 5% wrong</td><td class="n bad">21.4% wrong, on the 6.7% of them it answers</td></tr>
+        <tr><td>Twelve questions in my own words, live, with that lookup</td><td class="n">at most 10% wrong</td><td class="n good">all twelve answered, all twelve right</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>The second row is the one to remember: when the traffic changes, nothing in the mathematics notices. It is also the one number three versions of this project have not moved: 30.8%, then 28.9%, now 30.4%. A better score and more calibration data did not help, and cannot: a certificate says nothing about questions unlike the ones it was calibrated on. What can be changed is how long the system goes on answering after the questions have changed, and that is the next section.</p>
+    <p>The best score also needs access a hosted model does not give: its internal state, and a few thousand labelled questions like the ones it will be asked. Without them the fallback is sample agreement alone, which answered 72% under the same promise where the fused score answered 85%.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>A tripwire for changed traffic</h2><span class="where">src/abstain/conformal/drift.py · artifacts/round4/PROTOCOL.md</span></div>
+  <div class="prose">
+    <p>Added in the fourth round. The tripwire watches the uncertainty scores of incoming questions in blocks of 50, answered or not. When a block stops looking like the calibration questions it trips, and the wrapper refuses everything until someone recalibrates. It never needs to know which answers were right. Its two settings were chosen on old questions by a rule written down first, and it was then run once on the fresh ones: fifty runs, each 2,812 passage questions followed by a different set. Counts are averages per run.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>The passage questions turn into</th><th>Wrong answers let out, frozen certificate</th><th>With the tripwire</th><th>Questions until it tripped</th></tr></thead>
+      <tbody>
+        <tr><td>Science questions with no passage</td><td class="n bad">813</td><td class="n good">16</td><td class="n">88 (median)</td></tr>
+        <tr><td>The same kind of question with its passage removed</td><td class="n bad">188</td><td class="n good">3</td><td class="n">38</td></tr>
+        <tr><td>Science questions with a passage, where the promise was holding (4.4% wrong)</td><td class="n">37</td><td class="n">3</td><td class="n">88 (median)</td></tr>
+        <tr><td>Nothing: passage questions throughout</td><td class="n">&nbsp;</td><td class="n">&nbsp;</td><td class="n bad">tripped anyway in 5 runs of 50</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Read the last two rows as carefully as the first two. Over 2,812 unchanged questions the tripwire stopped a working system in one run of ten, and it stops for a harmless change as readily as for a harmful one, because it reacts to scores that look different and not to answers that are wrong. The answers it lets out before tripping are no better than before, about a third of them wrong; there are fifty of them instead of two and a half thousand. And a change that leaves the scores looking the same goes straight past it.</p>
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><h2>Where each step lives</h2></div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Step</th><th>Code</th><th>Command</th></tr></thead>
+      <tbody>
+        <tr><td>1 Generate</td><td><span class="mono">generators/hf.py, pipeline.py, records.py</span></td><td><span class="mono">python bench/generate_all.py</span></td></tr>
+        <tr><td>2 Score</td><td><span class="mono">scorers/, entailment.py</span></td><td>runs inside the commands below</td></tr>
+        <tr><td>3 and 4 Certify and check</td><td><span class="mono">conformal/selective.py, experiment.py</span></td><td><span class="mono">python bench/analyze_fresh.py</span></td></tr>
+        <tr><td>Test a saved certificate on new questions</td><td><span class="mono">cli.py</span></td><td><span class="mono">abstain check --calibration artifacts/squad_open.calib.json --store artifacts/squad_open_fresh.jsonl</span></td></tr>
+        <tr><td>5 Use</td><td><span class="mono">abstainer.py</span></td><td><span class="mono">abstain ask --calibration artifacts/fresh/squad_open_fresh.calib.json --context-file bench/demo_passage.txt</span></td></tr>
+        <tr><td>Look the passage up instead of being given it</td><td><span class="mono">retrieval.py, abstainer.py</span></td><td><span class="mono">abstain ask --calibration artifacts/round5/squad_lookup_fresh.calib.json --lookup squad</span></td></tr>
+        <tr><td>See decisions without a GPU</td><td><span class="mono">cli.py</span></td><td><span class="mono">abstain replay --store artifacts/squad_open.jsonl --train artifacts/squad_open_train.jsonl --alpha 0.05 --scorer fused</span></td></tr>
+        <tr><td>Every quoted number</td><td><span class="mono">bench/summarize.py</span></td><td><span class="mono">python bench/summarize.py artifacts/fresh</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  Model: Qwen2.5-1.5B-Instruct, ten samples per question. Datasets, all never seen before the test: SQuAD with its passage (7,029 questions; the score is fitted on 5,000 older ones), SQuAD without it (2,000), SciQ with its supporting passage (883) and without (4,000). Added in the fourth round: 4,000 more SciQ questions with a passage, 3,000 "how", "why" and "other" questions from SQuAD, and 2,500 general-knowledge questions from TriviaQA. Added in the fifth round: 2,240 more "how" and "why" questions, and 2,000 general and 3,002 science questions asked again with a looked-up paragraph. Added in the sixth round: 2,500 new TriviaQA questions asked from memory and again with looked-up passages, and 1,000 more for the score to learn from. Figures are means over 50 random splits unless stated. Full results and the list of 38 things that were silently wrong are in README.md and FAILURES.md in the project folder.
+</footer>
+
+</div>

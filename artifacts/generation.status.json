@@ -1,0 +1,1 @@
+{"pid": 25828, "started": 1793082699.3717544, "state": "done", "pause_at": 75.0, "current": null, "datasets": [{"name": "nq_enwiki_train", "total": 1000, "done": 1000}, {"name": "nq_enwiki_fresh", "total": 3610, "done": 3610}, {"name": "trivia_enwiki_fresh", "total": 2500, "done": 2500}], "updated": 1793104841.463438, "rate": 0.27, "eta_min": 0, "failed": 0}

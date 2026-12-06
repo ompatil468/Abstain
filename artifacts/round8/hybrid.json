@@ -1,0 +1,167 @@
+{
+  "squad": {
+    "questions": 1000,
+    "join": 1,
+    "keyword_text_is_the_stored_text": 1.0,
+    "ms_per_question": {
+      "keyword": 1.1437717999906454,
+      "meaning": 447.2581894999821,
+      "both": 447.2581894999821
+    },
+    "first": {
+      "keyword": {
+        "has_answer": 0.734,
+        "own_first": 0.708
+      },
+      "meaning": {
+        "has_answer": 0.648,
+        "own_first": 0.61
+      },
+      "both": {
+        "has_answer": 0.75,
+        "own_first": 0.722
+      }
+    },
+    "second": {
+      "keyword": {
+        "has_answer": 0.724,
+        "own_first": 0.7
+      },
+      "meaning": {
+        "has_answer": 0.67,
+        "own_first": 0.636
+      },
+      "both": {
+        "has_answer": 0.738,
+        "own_first": 0.708
+      }
+    },
+    "all": {
+      "keyword": {
+        "has_answer": 0.729,
+        "own_first": 0.704
+      },
+      "meaning": {
+        "has_answer": 0.659,
+        "own_first": 0.623
+      },
+      "both": {
+        "has_answer": 0.744,
+        "own_first": 0.715
+      }
+    }
+  },
+  "sciq": {
+    "questions": 800,
+    "join": 1,
+    "keyword_text_is_the_stored_text": 1.0,
+    "ms_per_question": {
+      "keyword": 0.8493888750035694,
+      "meaning": 311.3714926249975,
+      "both": 311.3714926249975
+    },
+    "first": {
+      "keyword": {
+        "has_answer": 0.79,
+        "own_first": 0.6675
+      },
+      "meaning": {
+        "has_answer": 0.63,
+        "own_first": 0.4075
+      },
+      "both": {
+        "has_answer": 0.7425,
+        "own_first": 0.5525
+      }
+    },
+    "second": {
+      "keyword": {
+        "has_answer": 0.74,
+        "own_first": 0.635
+      },
+      "meaning": {
+        "has_answer": 0.6125,
+        "own_first": 0.45
+      },
+      "both": {
+        "has_answer": 0.6925,
+        "own_first": 0.5525
+      }
+    },
+    "all": {
+      "keyword": {
+        "has_answer": 0.765,
+        "own_first": 0.65125
+      },
+      "meaning": {
+        "has_answer": 0.62125,
+        "own_first": 0.42875
+      },
+      "both": {
+        "has_answer": 0.7175,
+        "own_first": 0.5525
+      }
+    }
+  },
+  "trivia": {
+    "questions": 1000,
+    "join": 3,
+    "keyword_text_is_the_stored_text": 1.0,
+    "ms_per_question": {
+      "keyword": 17.19679929999529,
+      "meaning": 736.5783542999916,
+      "both": 736.5783542999916
+    },
+    "first": {
+      "keyword": {
+        "has_answer": 0.742,
+        "own_first": 0.722
+      },
+      "meaning": {
+        "has_answer": 0.766,
+        "own_first": 0.818
+      },
+      "both": {
+        "has_answer": 0.776,
+        "own_first": 0.796
+      }
+    },
+    "second": {
+      "keyword": {
+        "has_answer": 0.744,
+        "own_first": 0.738
+      },
+      "meaning": {
+        "has_answer": 0.752,
+        "own_first": 0.804
+      },
+      "both": {
+        "has_answer": 0.772,
+        "own_first": 0.794
+      }
+    },
+    "all": {
+      "keyword": {
+        "has_answer": 0.743,
+        "own_first": 0.73
+      },
+      "meaning": {
+        "has_answer": 0.759,
+        "own_first": 0.811
+      },
+      "both": {
+        "has_answer": 0.774,
+        "own_first": 0.795
+      }
+    }
+  },
+  "verdict": {
+    "qualified": [],
+    "chosen": "keyword",
+    "mean_has_answer": {
+      "keyword": 0.7456666666666667,
+      "meaning": 0.67975,
+      "both": 0.7451666666666666
+    }
+  }
+}

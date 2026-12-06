@@ -1,0 +1,20 @@
+{
+  "passages": 438718,
+  "shards": 7,
+  "postings": 22719757,
+  "postings_per_passage": 51.78669897291654,
+  "bytes_on_disk": 89602277,
+  "bytes_per_posting": 3.943804372555569,
+  "build_seconds": {
+    "in_memory": 36.557439399999566,
+    "on_disk": 28.259622000000036
+  },
+  "questions": 1000,
+  "different": 0,
+  "of_which_near_ties": 0,
+  "differences": [],
+  "ms_per_question": {
+    "in_memory": 17.25458370000024,
+    "on_disk": 13.81051040000466
+  }
+}

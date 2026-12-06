@@ -1,0 +1,118 @@
+{
+  "store": "sciq_lookup_fresh",
+  "questions": 3002,
+  "corpus": "sciq",
+  "paragraphs_searched": 12241,
+  "lookup_right": 0.6462358427714857,
+  "lookup_right_on_training_questions": 0.65125,
+  "wrong_unguarded": {
+    "looked_up": 0.20919387075283144,
+    "from_memory": 0.4950033311125916,
+    "looked_up_when_lookup_right": 0.05360824742268041,
+    "looked_up_when_lookup_wrong": 0.4934086629001883,
+    "looked_up_when_paragraph_has_the_answer": 0.05500644606789858,
+    "looked_up_when_it_does_not": 0.7407407407407407
+  },
+  "right_although_lookup_wrong": 538,
+  "returned_paragraph_has_the_answer": 0.7751499000666222,
+  "has_the_answer_when_lookup_wrong": 0.4708097928436911,
+  "ranking": {
+    "fused_for_a_wrong_answer": 0.9284210851099223,
+    "lookup_ambiguity_for_a_wrong_lookup": 0.8443767352010406,
+    "lookup_weakness_for_a_wrong_lookup": 0.7004628011726561,
+    "fused_for_a_wrong_lookup": 0.8437057099035082
+  },
+  "fused_weights": {
+    "activation_probe": 0.7070615387925626,
+    "lookup_ambiguity": 0.44134421319358935,
+    "check_probe": 0.32966477922704285,
+    "self_check_plain": 0.21651560513031287,
+    "semantic_cluster_count": 0.16295702379289698,
+    "answer_support": 0.16036984630012074,
+    "not_in_passage": -0.15317259966567906,
+    "lookup_weakness": 0.12769168766467373,
+    "grounding": 0.12251759427221955,
+    "predictive_entropy": 0.11396091661865587,
+    "neg_sum_logprob": 0.10497400053292229,
+    "answer_length": 0.1049111371822004,
+    "lexical_diversity": 0.10101076679939215,
+    "grounding_contradicted": 0.09455427401186473,
+    "neg_mean_logprob": -0.0771734032746346,
+    "semantic_entropy": 0.06319903253843454,
+    "self_check": -0.03203664712615964,
+    "first_token_logprob": -0.018535339677227442,
+    "min_token_logprob": 0.009932032221012228
+  },
+  "splits": 50,
+  "promises": [
+    {
+      "alpha": 0.05,
+      "certified_in": 50,
+      "held_out_questions": 60050,
+      "answered": 0.6696253122398002,
+      "wrong": 0.03434383626370893,
+      "answers_from_a_right_lookup": 0.8149262639576236,
+      "wrong_when_lookup_right": 0.019500137324910738,
+      "wrong_when_lookup_wrong": 0.09970438054286482,
+      "answered_of_right_lookups": 0.8438006952491309,
+      "answered_of_wrong_lookups": 0.3507895357058685,
+      "counts": {
+        "test": 60050,
+        "test_hit": 38835,
+        "answered": 40211,
+        "answered_hit": 32769,
+        "errors": 1381,
+        "errors_hit": 639,
+        "test_miss": 21215,
+        "answered_miss": 7442,
+        "errors_miss": 742
+      }
+    },
+    {
+      "alpha": 0.1,
+      "certified_in": 50,
+      "held_out_questions": 60050,
+      "answered": 0.8077435470441299,
+      "wrong": 0.07681682300793732,
+      "answers_from_a_right_lookup": 0.7643954231522524,
+      "wrong_when_lookup_right": 0.034280011867195294,
+      "wrong_when_lookup_wrong": 0.21482324116205812,
+      "answered_of_right_lookups": 0.9547315565855543,
+      "answered_of_wrong_lookups": 0.538675465472543,
+      "counts": {
+        "test": 60050,
+        "test_hit": 38835,
+        "answered": 48505,
+        "answered_hit": 37077,
+        "errors": 3726,
+        "errors_hit": 1271,
+        "test_miss": 21215,
+        "answered_miss": 11428,
+        "errors_miss": 2455
+      }
+    },
+    {
+      "alpha": 0.2,
+      "certified_in": 50,
+      "held_out_questions": 60050,
+      "answered": 0.9455953372189841,
+      "wrong": 0.16557772572777063,
+      "answers_from_a_right_lookup": 0.681594843527112,
+      "wrong_when_lookup_right": 0.04898845050771258,
+      "wrong_when_lookup_wrong": 0.4151548672566372,
+      "answered_of_right_lookups": 0.9966010042487446,
+      "answered_of_wrong_lookups": 0.8522271977374499,
+      "counts": {
+        "test": 60050,
+        "test_hit": 38835,
+        "answered": 56783,
+        "answered_hit": 38703,
+        "errors": 9402,
+        "errors_hit": 1896,
+        "test_miss": 21215,
+        "answered_miss": 18080,
+        "errors_miss": 7506
+      }
+    }
+  ]
+}

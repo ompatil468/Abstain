@@ -1,0 +1,145 @@
+{
+  "scorer": "fused",
+  "alpha": 0.05,
+  "splits": 50,
+  "marginal_certified_rate": 1.0,
+  "overall": {
+    "marginal_coverage": 0.8463798008534851,
+    "marginal_risk": 0.04235258527239267,
+    "grouped_coverage": 0.5899146514935989,
+    "grouped_risk": 0.03038267705143353
+  },
+  "groups": [
+    {
+      "group": "what",
+      "n": 3995,
+      "calibrated_as": "what",
+      "marginal_coverage": 0.8424085999949883,
+      "marginal_risk": 0.04490154084121602,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.7760042097877565,
+      "grouped_risk": 0.03306639111340739
+    },
+    {
+      "group": "who",
+      "n": 748,
+      "calibrated_as": "who",
+      "marginal_coverage": 0.8677040203018566,
+      "marginal_risk": 0.036096359578234434,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.6648190196340323,
+      "grouped_risk": 0.02370668006027122
+    },
+    {
+      "group": "when",
+      "n": 477,
+      "calibrated_as": "when",
+      "marginal_coverage": 0.9397377185678601,
+      "marginal_risk": 0.02126481337911175,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.9013322231473772,
+      "grouped_risk": 0.019630484988452657
+    },
+    {
+      "group": "which",
+      "n": 474,
+      "calibrated_as": "which",
+      "marginal_coverage": 0.8667728237791932,
+      "marginal_risk": 0.04470300061236987,
+      "grouped_certified_rate": 0.16,
+      "grouped_coverage": 0.09447983014861996,
+      "grouped_risk": 0.025842696629213482
+    },
+    {
+      "group": "how_many",
+      "n": 429,
+      "calibrated_as": "how_many",
+      "marginal_coverage": 0.9037089037089037,
+      "marginal_risk": 0.032755049197307096,
+      "grouped_certified_rate": 0.24,
+      "grouped_coverage": 0.17561717561717563,
+      "grouped_risk": 0.028647568287808126
+    },
+    {
+      "group": "where",
+      "n": 312,
+      "calibrated_as": "where",
+      "marginal_coverage": 0.8579226200032107,
+      "marginal_risk": 0.048278443113772454,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "how",
+      "n": 235,
+      "calibrated_as": "how",
+      "marginal_coverage": 0.6673710904480136,
+      "marginal_risk": 0.06934768841038633,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "why",
+      "n": 107,
+      "calibrated_as": "why",
+      "marginal_coverage": 0.5837587006960557,
+      "marginal_risk": 0.054848966613672494,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "how_much",
+      "n": 99,
+      "calibrated_as": "how_much",
+      "marginal_coverage": 0.8932668329177057,
+      "marginal_risk": 0.04913456169737577,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "other",
+      "n": 65,
+      "calibrated_as": "other",
+      "marginal_coverage": 0.5019098548510313,
+      "marginal_risk": 0.0319634703196347,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "how_long",
+      "n": 43,
+      "calibrated_as": "how_long",
+      "marginal_coverage": 0.958011049723757,
+      "marginal_risk": 0.10034602076124567,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "whose",
+      "n": 24,
+      "calibrated_as": "whose",
+      "marginal_coverage": 0.8449781659388647,
+      "marginal_risk": 0.0,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "whom",
+      "n": 21,
+      "calibrated_as": "whom",
+      "marginal_coverage": 0.8828828828828829,
+      "marginal_risk": 0.0,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    }
+  ],
+  "policy_groups": []
+}

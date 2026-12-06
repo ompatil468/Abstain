@@ -1,0 +1,121 @@
+{
+  "store": "squad_lookup_fresh",
+  "questions": 2000,
+  "corpus": "squad",
+  "paragraphs_searched": 20958,
+  "lookup_right": 0.729,
+  "lookup_right_on_training_questions": 0.704,
+  "wrong_unguarded": {
+    "looked_up": 0.302,
+    "from_memory": 0.874,
+    "looked_up_when_lookup_right": 0.09122085048010974,
+    "looked_up_when_lookup_wrong": 0.8690036900369004,
+    "right_passage_given": 0.096,
+    "looked_up_when_paragraph_has_the_answer": 0.10242941562705186,
+    "looked_up_when_it_does_not": 0.939203354297694
+  },
+  "right_although_lookup_wrong": 71,
+  "wrong_looked_up_but_right_when_given": 418,
+  "wrong_looked_up_and_wrong_when_given": 186,
+  "returned_paragraph_has_the_answer": 0.7615,
+  "has_the_answer_when_lookup_wrong": 0.11992619926199262,
+  "ranking": {
+    "fused_for_a_wrong_answer": 0.9199154632915235,
+    "lookup_ambiguity_for_a_wrong_lookup": 0.8813303873779479,
+    "lookup_weakness_for_a_wrong_lookup": 0.6747098335180882,
+    "fused_for_a_wrong_lookup": 0.9344879251261649
+  },
+  "fused_weights": {
+    "activation_probe": 0.7457440772230082,
+    "lookup_ambiguity": 0.6462370307306415,
+    "self_check_plain": 0.4381206924579195,
+    "grounding": 0.4044712917848974,
+    "min_token_logprob": 0.2105617470911862,
+    "answer_support": 0.18900492465796173,
+    "not_in_passage": -0.17149816907631144,
+    "lexical_diversity": 0.16687490082103779,
+    "self_check": 0.16479594656646238,
+    "neg_sum_logprob": 0.14161339288677904,
+    "answer_length": -0.13261986914876395,
+    "lookup_weakness": -0.1158234695212087,
+    "grounding_contradicted": 0.10663216541243035,
+    "check_probe": 0.0990780593409091,
+    "semantic_cluster_count": -0.060357745767649656,
+    "neg_mean_logprob": -0.041170937246598406,
+    "semantic_entropy": 0.03878751309072368,
+    "predictive_entropy": -0.028163643827529637,
+    "first_token_logprob": -0.0214699129710689
+  },
+  "splits": 50,
+  "promises": [
+    {
+      "alpha": 0.05,
+      "certified_in": 50,
+      "held_out_questions": 40000,
+      "answered": 0.4314,
+      "wrong": 0.03111961057023644,
+      "answers_from_a_right_lookup": 0.9822670375521557,
+      "wrong_when_lookup_right": 0.02265486725663717,
+      "wrong_when_lookup_wrong": 0.5,
+      "answered_of_right_lookups": 0.5816347539633518,
+      "answered_of_wrong_lookups": 0.028181985632713208,
+      "counts": {
+        "test": 40000,
+        "test_hit": 29142,
+        "answered": 17256,
+        "answered_hit": 16950,
+        "errors": 537,
+        "errors_hit": 384,
+        "test_miss": 10858,
+        "answered_miss": 306,
+        "errors_miss": 153
+      }
+    },
+    {
+      "alpha": 0.1,
+      "certified_in": 50,
+      "held_out_questions": 40000,
+      "answered": 0.632175,
+      "wrong": 0.07229010954245264,
+      "answers_from_a_right_lookup": 0.9487879147387986,
+      "wrong_when_lookup_right": 0.04493164388129377,
+      "wrong_when_lookup_wrong": 0.5791505791505791,
+      "answered_of_right_lookups": 0.8232791160524329,
+      "answered_of_wrong_lookups": 0.1192668999815804,
+      "counts": {
+        "test": 40000,
+        "test_hit": 29142,
+        "answered": 25287,
+        "answered_hit": 23992,
+        "errors": 1828,
+        "errors_hit": 1078,
+        "test_miss": 10858,
+        "answered_miss": 1295,
+        "errors_miss": 750
+      }
+    },
+    {
+      "alpha": 0.2,
+      "certified_in": 50,
+      "held_out_questions": 40000,
+      "answered": 0.812875,
+      "wrong": 0.16629248039366445,
+      "answers_from_a_right_lookup": 0.8724896201753037,
+      "wrong_when_lookup_right": 0.07871267933307484,
+      "wrong_when_lookup_wrong": 0.7655571635311144,
+      "answered_of_right_lookups": 0.9734747100404914,
+      "answered_of_wrong_lookups": 0.38183827592558484,
+      "counts": {
+        "test": 40000,
+        "test_hit": 29142,
+        "answered": 32515,
+        "answered_hit": 28369,
+        "errors": 5407,
+        "errors_hit": 2233,
+        "test_miss": 10858,
+        "answered_miss": 4146,
+        "errors_miss": 3174
+      }
+    }
+  ]
+}

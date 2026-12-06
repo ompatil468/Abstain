@@ -1,0 +1,1265 @@
+{
+ "stores": [
+  "squad_open_train",
+  "squad_explain_fresh"
+ ],
+ "criterion": "adopted if at most 3% of the flips read are plainly wrong",
+ "rules": {
+  "clause": {
+   "flips": 218,
+   "read": 100,
+   "right": 83,
+   "arguable": 13,
+   "wrong": 4,
+   "plainly_wrong_share": 0.04,
+   "adopted": false
+  },
+  "number": {
+   "flips": 3,
+   "read": 3,
+   "right": 3,
+   "arguable": 0,
+   "wrong": 0,
+   "plainly_wrong_share": 0.0,
+   "adopted": true
+  }
+ },
+ "read": [
+  {
+   "rule": "number",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726b0ca708984140094cdf6",
+   "question": "How old was Archduchess Marie Louise when she married Napoleon?",
+   "answer": "18 years old",
+   "references": [
+    "18"
+   ],
+   "read_as": 1,
+   "verdict": "right"
+  },
+  {
+   "rule": "number",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5727299f708984140094da8f",
+   "question": "How old was Sigismund of Luxemburg when he was named heir?",
+   "answer": "11 years old",
+   "references": [
+    "11"
+   ],
+   "read_as": 2,
+   "verdict": "right"
+  },
+  {
+   "rule": "number",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:56e7963e37bdd419002c41ae",
+   "question": "In yards, how large is an arena football field?",
+   "answer": "68-yard field",
+   "references": [
+    "68"
+   ],
+   "read_as": 3,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:5726769ff1498d1400e8e08b",
+   "question": "Are there any more changes coming to the map ",
+   "answer": "likely",
+   "references": [
+    "There are likely to be additional challenges to the map and districts."
+   ],
+   "read_as": 4,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:5727fc32ff5b5019007d9a12",
+   "question": "What can sleep-and-charge USB ports be used to do?",
+   "answer": "charge electronic devices",
+   "references": [
+    "charge electronic devices even when the computer is switched off"
+   ],
+   "read_as": 5,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:5727dbdf3acd2414000dee39",
+   "question": "Who was thought to be influenced by continental Anabaptists?",
+   "answer": "Baptists",
+   "references": [
+    "early seventeenth-century Baptists"
+   ],
+   "read_as": 6,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:5726f7dbf1498d1400e8f148",
+   "question": "What royalty has attended Yale?",
+   "answer": "Crown Princess Victoria Bernadotte",
+   "references": [
+    "Crown Princess Victoria Bernadotte, Prince Rostislav Romanov and Prince Akiiki Hosea Nyabongo"
+   ],
+   "read_as": 7,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:572835ea4b864d1900164743",
+   "question": "What are anarchists not against? ",
+   "answer": "political organization or \"governance\"",
+   "references": [
+    "not against political organization or \"governance\"—so long as it is self-governance utilizing direct democracy."
+   ],
+   "read_as": 8,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:572e867adfa6aa1500f8d0a2",
+   "question": "What type of language id Spanish?",
+   "answer": "Romance language",
+   "references": [
+    "Spanish is the Romance language and the Indo-European language with the largest number of native speakers in the world."
+   ],
+   "read_as": 9,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:572f98fa04bcaa1900d76acb",
+   "question": "What happened to the income gap between the rich and the poor?",
+   "answer": "grew wider",
+   "references": [
+    "the gulf between the world's rich and poor grew wider"
+   ],
+   "read_as": 10,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:572f7a7704bcaa1900d769dd",
+   "question": "Who did Paul Morley collaborate with on the Art of Noise?",
+   "answer": "Gary Langan",
+   "references": [
+    "engineer Gary Langan and programmer J. J. Jeczalik"
+   ],
+   "read_as": 11,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:572fc540b2c2fd1400568430",
+   "question": "Which two \"Big Four\" clubs did not finish in the top four in the 2011-12 season?",
+   "answer": "Chelsea and Liverpool",
+   "references": [
+    "That season also saw two of the Big Four (Chelsea and Liverpool) finish outside the top four"
+   ],
+   "read_as": 12,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:570c224d6b8089140040fb44",
+   "question": "Adolescene is viewed as what?",
+   "answer": "a transitional period",
+   "references": [
+    "a transitional period between childhood and adulthood"
+   ],
+   "read_as": 13,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:57273cd8f1498d1400e8f4ed",
+   "question": "Has a Welsh team ever won a competition? ",
+   "answer": "in 1927",
+   "references": [
+    "Cardiff City (the only non-English team to win the tournament, in 1927)"
+   ],
+   "read_as": 14,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:5727cd5c2ca10214002d96bc",
+   "question": "What architectural style does One Detroit Center boast?",
+   "answer": "Neo-Gothic",
+   "references": [
+    "post modern Neo-Gothic spires"
+   ],
+   "read_as": 15,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:571a9a134faf5e1900b8ab1d",
+   "question": "What has brought more mixed race people to the US?",
+   "answer": "Diverse immigration",
+   "references": [
+    ". Diverse immigration has brought more mixed-race people into the United States"
+   ],
+   "read_as": 16,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:572fb14eb2c2fd1400568364",
+   "question": "How many matches does each team play?",
+   "answer": "38",
+   "references": [
+    "Teams play 38 matches each (playing each team in the league twice, home and away), totalling 380 matches in the season."
+   ],
+   "read_as": 17,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:572971b83f37b319004783db",
+   "question": "What is driving increasing rates of investment in the renewable energy industry?",
+   "answer": "climate change concerns",
+   "references": [
+    "climate change concerns coupled with recent high oil prices"
+   ],
+   "read_as": 18,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:571a9a134faf5e1900b8ab1b",
+   "question": "When did the US begin to experience a growing multiracial identity movement?",
+   "answer": "1980s",
+   "references": [
+    "Since the 1980s, the United States has had a growing multiracial identity movement"
+   ],
+   "read_as": 19,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:5726e581f1498d1400e8ef2b",
+   "question": "what is located on the west side of the rail station",
+   "answer": "Jaarbeurs",
+   "references": [
+    "The Jaarbeurs, one of the largest convention centres in the Netherlands, is located at the west side of the central railway station"
+   ],
+   "read_as": 20,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:56e7117637bdd419002c3d17",
+   "question": "Where did Lional Bailey Budden teach?",
+   "answer": "Liverpool",
+   "references": [
+    "the Liverpool University School of Architecture"
+   ],
+   "read_as": 21,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_open_train",
+   "qid": "squad_open_train:57294c541d04691400779264",
+   "question": "Why did the plane have to land twice before reaching Bermuda?",
+   "answer": "because of darkness",
+   "references": [
+    "once because of darkness and again to refuel"
+   ],
+   "read_as": 22,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5725c87b89a1e219009abe9a",
+   "question": "The foundation has donated billions to sufferers of ",
+   "answer": "AIDS, tuberculosis and malaria",
+   "references": [
+    "The foundation has donated billions of dollars to help sufferers of AIDS, tuberculosis and malaria"
+   ],
+   "read_as": 23,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572a4e22fed8de19000d5b8b",
+   "question": "Is there any structural damage associated with secretory diarrhea?",
+   "answer": "No",
+   "references": [
+    ". There is little to no structural damage."
+   ],
+   "read_as": 24,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572959656aef051400154d36",
+   "question": "Was there a specific topic as the main focus for the second debate?",
+   "answer": "a variety of subjects",
+   "references": [
+    "taking questions on a variety of subjects from a local audience"
+   ],
+   "read_as": 25,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57309e2e8ab72b1400f9c5f8",
+   "question": "Is religion also represented on this cloth symbol of the Greek?",
+   "answer": "Greek Orthodoxy",
+   "references": [
+    "bears a white cross, which represents Greek Orthodoxy"
+   ],
+   "read_as": 26,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572f1678cb0c0d14000f176c",
+   "question": "How did the Spanish conflict begin?",
+   "answer": "short-lived governing juntas",
+   "references": [
+    "short-lived governing juntas established in Chuquisaca and Quito opposing the composition of the Supreme Central Junta of Seville."
+   ],
+   "read_as": 27,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57100b34a58dae1900cd67f6",
+   "question": "How should consumers of the research approach these findings?",
+   "answer": "cautious",
+   "references": [
+    "should be cautious in generalizing these findings."
+   ],
+   "read_as": 28,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572fc3ed04bcaa1900d76cb3",
+   "question": "Did the European countries see Britain or France as a greater threat?",
+   "answer": "Britain",
+   "references": [
+    "now saw Britain as a greater threat than France"
+   ],
+   "read_as": 29,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:571a722f10f8ca1400305047",
+   "question": "In 1960 did people believe an infant was able to remember things?",
+   "answer": "Up until the middle of the 1980s",
+   "references": [
+    "Up until the middle of the 1980s it was assumed that infants could not encode, retain, and retrieve information."
+   ],
+   "read_as": 30,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572f7934947a6a140053c99c",
+   "question": "How did the British army escape",
+   "answer": "embarked",
+   "references": [
+    "A rear-guard of 1,400 under General Dury held off the French while the rest of the army embarked"
+   ],
+   "read_as": 31,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726d8c9dd62a815002e9265",
+   "question": "How did George H. W. Bush describe Yale's reputation?",
+   "answer": "diffuse",
+   "references": [
+    "so diffuse, there isn't a symbol"
+   ],
+   "read_as": 32,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57278e045951b619008f8d6d",
+   "question": "Did they need parental consent?",
+   "answer": "with the students' and parents' permission",
+   "references": [
+    "this is only allowed as part of specialized occupational training and with the students' and parents' permission"
+   ],
+   "read_as": 33,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572846aa4b864d1900164895",
+   "question": "How did the first Gulf War end?",
+   "answer": "not officially ended",
+   "references": [
+    "ceasefire agreement that suspended hostilities (but not officially ended)"
+   ],
+   "read_as": 34,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572e8441cb0c0d14000f1226",
+   "question": "Why did Gaddafi's family have to leave Sabha?",
+   "answer": "the local hotel accused of serving alcohol",
+   "references": [
+    "he led a demonstration protesting Syria's secession from the United Arab Republic. During this they broke windows of a local hotel accused of serving alcohol."
+   ],
+   "read_as": 35,
+   "verdict": "wrong"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572959183f37b31900478298",
+   "question": "Why were sports important in these schools?",
+   "answer": "to think and act as part of a team",
+   "references": [
+    "sports were considered a vital tool for training their students to think and act as part of a team"
+   ],
+   "read_as": 36,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572fbb02b2c2fd14005683bc",
+   "question": "Had the Football League First Division ever been in the top level?",
+   "answer": "since 1888",
+   "references": [
+    "The Football League First Division, which had been the top level of English football since 1888"
+   ],
+   "read_as": 37,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572e99cbc246551400ce43be",
+   "question": "Why does the United Nations question the Human rights status of Cyprus?",
+   "answer": "the ongoing division of Cyprus",
+   "references": [
+    "ongoing division of Cyprus continues to affect human rights throughout the island"
+   ],
+   "read_as": 38,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5728f0da2ca10214002daaf1",
+   "question": "Are there any edifice points of interest that may be of note to visitors of Burma?",
+   "answer": "Bagan and Mrauk-U",
+   "references": [
+    "ancient cities such as Bagan and Mrauk-U; as well as beaches in Nabule, Ngapali, Ngwe-Saung, Mergui."
+   ],
+   "read_as": 39,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57277a85708984140094debc",
+   "question": "Are printed editions immune to variation?",
+   "answer": "not immune",
+   "references": [
+    "not immune to introducing variations from an author's autograph"
+   ],
+   "read_as": 40,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726e3a8f1498d1400e8eeec",
+   "question": "Is Utrecht connected to the Dutch road system",
+   "answer": "well-connected",
+   "references": [
+    "well-connected to the Dutch road network. Two of the most important major roads serve the city of Utrecht:"
+   ],
+   "read_as": 41,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:570ff9f3b654c5140001f70b",
+   "question": "Are their any mental health proffesionals that have programs to change sexual orientation?",
+   "answer": "No",
+   "references": [
+    "No major mental health professional organization has sanctioned efforts to change sexual orientation"
+   ],
+   "read_as": 42,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57279977f1498d1400e8fd08",
+   "question": "Do official political parties exist in a nonpartisan system?",
+   "answer": "no",
+   "references": [
+    "In a nonpartisan system, no official political parties exist"
+   ],
+   "read_as": 43,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57268bbfdd62a815002e88fa",
+   "question": "How is most of Thuringia's clean gas consumption carried out?",
+   "answer": "Cogeneration",
+   "references": [
+    "carried out as Cogeneration in the municipal power stations"
+   ],
+   "read_as": 44,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5732884d06a3a419008acad9",
+   "question": "How does the mass of the moon compare to earth?",
+   "answer": "10%",
+   "references": [
+    "about 10% of the Earth's mass"
+   ],
+   "read_as": 45,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57280b472ca10214002d9c74",
+   "question": "How will the above mentioned spaceship appear to a stationary observer?",
+   "answer": "flattened",
+   "references": [
+    "the spaceship appears flattened in the direction it is traveling"
+   ],
+   "read_as": 46,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726dd8e708984140094d412",
+   "question": "How did wolves in Yellowstone help beavers eat well?",
+   "answer": "kept animals from grazing in riparian areas",
+   "references": [
+    "wolves often kept animals from grazing in riparian areas, which protected beavers from having their food sources encroached upon"
+   ],
+   "read_as": 47,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5725c918271a42140099d1b1",
+   "question": "Before 2013 the foundation gave how how much to planned parenthood",
+   "answer": "$71 million",
+   "references": [
+    "Up to 2013, the Bill & Melinda Gates Foundation provided $71 million to Planned Parenthood"
+   ],
+   "read_as": 48,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57265bdaf1498d1400e8dd1e",
+   "question": "Were the Spanish able to police the backwoods settlements ",
+   "answer": "never able to effectively",
+   "references": [
+    "Spanish were never able to effectively police the border region and the backwoods settlers"
+   ],
+   "read_as": 49,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572abb93be1ee31400cb81e7",
+   "question": "Why was Brooke being investigated?",
+   "answer": "misstatements",
+   "references": [
+    "\"misstatements\" in his first divorce trial"
+   ],
+   "read_as": 50,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5728e6092ca10214002daa5d",
+   "question": "Why are groups hesitant to work with government officials ?",
+   "answer": "ethical quandary",
+   "references": [
+    "ethical quandary of how to work with the government without bolstering or appeasing it."
+   ],
+   "read_as": 51,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:570ce79dfed7b91900d45ab5",
+   "question": "How do you avoid injuries?",
+   "answer": "proper technique",
+   "references": [
+    "proper technique must be used by the gymnast"
+   ],
+   "read_as": 52,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:570cf137b3d812140066d361",
+   "question": "How is the gastric phase stimulated to start?",
+   "answer": "distension of the stomach",
+   "references": [
+    "by distension of the stomach, presence of food in stomach and decrease in pH"
+   ],
+   "read_as": 53,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:56d092a1234ae51400d9c3a7",
+   "question": "How is the energy stored by pumped-storage hydroelectricity recovered?",
+   "answer": "releasing the water",
+   "references": [
+    "by releasing the water, with the pump becoming a hydroelectric power generator"
+   ],
+   "read_as": 54,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726893c5951b619008f7628",
+   "question": "How did The Sun feel about the American bombing of Libya in 1986?",
+   "answer": "strongly supported",
+   "references": [
+    "strongly supported the April 1986 bombing"
+   ],
+   "read_as": 55,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572ebdfdc246551400ce45d7",
+   "question": "How does this help the system?",
+   "answer": "prevents empty calls",
+   "references": [
+    "the system knows every user call and can cancel the first call if the passenger decides to travel to another destination to prevent empty calls"
+   ],
+   "read_as": 56,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5730501a396df91900096053",
+   "question": "How could aircraft engage bombers when fitted with a turret?",
+   "answer": "from beneath",
+   "references": [
+    "engage the unsuspecting German bomber from beneath"
+   ],
+   "read_as": 57,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5732bba1d6dcfa19001e8a93",
+   "question": "Why is transnational policing so unaccountable?",
+   "answer": "secretive",
+   "references": [
+    "this is a secretive area and one not open to civil society involvement"
+   ],
+   "read_as": 58,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726e65f5951b619008f81d4",
+   "question": "Were the results of the 2010 elections accepted by the United Nations?",
+   "answer": "condemned the elections as fraudulent",
+   "references": [
+    "the United Nations (UN) and a number of Western countries condemned the elections as fraudulent."
+   ],
+   "read_as": 59,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5728d9604b864d1900164f7e",
+   "question": "Why were these neighborhoods created?",
+   "answer": "\"ville nouvelle\"",
+   "references": [
+    "Delouvrier's 1961 \"ville nouvelle\" political initiative"
+   ],
+   "read_as": 60,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572ea3ab03f9891900756893",
+   "question": "How is public notice given regarding a listing?",
+   "answer": "through legal notices in newspapers",
+   "references": [
+    "through legal notices in newspapers, and communicated to state and county agencies within the species' area"
+   ],
+   "read_as": 61,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572ed315cb0c0d14000f15e6",
+   "question": "How did the Prussians slow the advance of the Russians?",
+   "answer": "raiding",
+   "references": [
+    "the Prussian army launched several successful raids against them"
+   ],
+   "read_as": 62,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572eda9dcb0c0d14000f1600",
+   "question": "Does New Mexico have an official language?",
+   "answer": "no",
+   "references": [
+    "the state has no official language."
+   ],
+   "read_as": 63,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572ea780dfa6aa1500f8d25d",
+   "question": "Were the British successful in stopping the building of Fort Duquesne?",
+   "answer": "unsuccessful",
+   "references": [
+    "British attempts to halt this fort construction were unsuccessful"
+   ],
+   "read_as": 64,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5733de6d4776f419006613c1",
+   "question": "How did Tajikistan change their economy?",
+   "answer": "by purely market-based means",
+   "references": [
+    "by purely market-based means, simply by exporting its main commodity of comparative advantage — cheap labor"
+   ],
+   "read_as": 65,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5725cb95271a42140099d1ec",
+   "question": "One way to increase college graduation by the foundation is ",
+   "answer": "getting them through college faster",
+   "references": [
+    "One of the ways the foundation has sought to increase the number of college graduates is to get them through college faster"
+   ],
+   "read_as": 66,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:56f990bd9b226e1400dd15a6",
+   "question": "How often do the TA troops regularly train?",
+   "answer": "weekly",
+   "references": [
+    "weekly evenings and monthly weekends"
+   ],
+   "read_as": 67,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5730ef7ca5e9cc1400cdbb0e",
+   "question": "How to birds produce offspring?",
+   "answer": "lay eggs",
+   "references": [
+    "by laying eggs which are fertilized through sexual reproduction"
+   ],
+   "read_as": 68,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:573358b94776f41900660867",
+   "question": "Why is it hard to find the origin of the word Tajik?",
+   "answer": "embroiled in twentieth-century political disputes",
+   "references": [
+    "because the term is \"embroiled in twentieth-century political disputes about whether Turkic or Iranian peoples were the original inhabitants of Central Asia.\""
+   ],
+   "read_as": 69,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57283bd62ca10214002da134",
+   "question": "Does hinduism only believe in a single god?",
+   "answer": "monotheistic",
+   "references": [
+    "ranging from monotheistic to polytheistic to atheistic"
+   ],
+   "read_as": 70,
+   "verdict": "wrong"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:571a275210f8ca1400304f09",
+   "question": "Why may some memory retrieval processes fail?",
+   "answer": "due to the type of information",
+   "references": [
+    "the type of information, and other attempts to remember stored information may be more demanding for various reasons."
+   ],
+   "read_as": 71,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57324734e99e3014001e662e",
+   "question": "How often does minority leader speak with president when party controls white house?",
+   "answer": "regularly",
+   "references": [
+    "minority leader confers regularly with the President and his aides about issues before Congress"
+   ],
+   "read_as": 72,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5727d7e3ff5b5019007d96b8",
+   "question": "Why were some political commentaries attempting to attach natural selection to human races?",
+   "answer": "to justify European imperialism",
+   "references": [
+    "to provide scientific evidence for the superiority of Caucasians over non white races and justify European imperialism"
+   ],
+   "read_as": 73,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5727849df1498d1400e8fa89",
+   "question": "Has the game ever fail to sell out? ",
+   "answer": "2013",
+   "references": [
+    "the 2013 fixture between Millwall and Wigan led to the unprecedented step of placing 6,000 tickets on sale to neutral fans after the game failed to sell out."
+   ],
+   "read_as": 74,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572798dddd62a815002ea18b",
+   "question": "How is a digimon reborn?",
+   "answer": "a Digi-Egg",
+   "references": [
+    "The data then recomposes itself as a Digi-Egg, which will hatch when rubbed gently"
+   ],
+   "read_as": 75,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726b28edd62a815002e8d3c",
+   "question": "How does meteoric iron come to earth?",
+   "answer": "from outer space",
+   "references": [
+    "occasionally fall down on Earth from outer space"
+   ],
+   "read_as": 76,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726e581f1498d1400e8ef29",
+   "question": "how are the shopping center corridors treated ",
+   "answer": "like streets",
+   "references": [
+    "The corridors are treated as public places like streets, and the route between the station and the city centre is open all night"
+   ],
+   "read_as": 77,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57333fbad058e614000b57d6",
+   "question": "How did Whitehead define the \"fallacy of misplaced concreteness\"?",
+   "answer": "materialists have mistaken the abstract for the concrete",
+   "references": [
+    "By assuming that enduring objects are the most real and fundamental things in the universe, materialists have mistaken the abstract for the concrete"
+   ],
+   "read_as": 78,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57101dc2b654c5140001f80b",
+   "question": "Was his classification scheme meant for males or females?",
+   "answer": "males",
+   "references": [
+    "meant only to describe males"
+   ],
+   "read_as": 79,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57265f5df1498d1400e8dd93",
+   "question": "How often are illegal pinning methods seen by the referee?",
+   "answer": "rarely",
+   "references": [
+    "Such pins as these are rarely seen by the referee"
+   ],
+   "read_as": 80,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726e77d5951b619008f81f5",
+   "question": "Cultural life in Utrecht is second to ",
+   "answer": "Amsterdam",
+   "references": [
+    "Utrecht city has an active cultural life, and in the Netherlands is second only to Amsterdam"
+   ],
+   "read_as": 81,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572a8034f75d5e190021fb07",
+   "question": "How is this treatment given?",
+   "answer": "by mouth",
+   "references": [
+    "This is usually by mouth – oral rehydration therapy – or, in severe cases, intravenously"
+   ],
+   "read_as": 82,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726d6dedd62a815002e9200",
+   "question": "Why would carnivourous plants be difficult to classify into a food pyramid?",
+   "answer": "producing their own food",
+   "references": [
+    "producing their own food but also digesting anything that they may trap"
+   ],
+   "read_as": 83,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:571a39aa4faf5e1900b8a92f",
+   "question": "Can researchers study an infants or young childs memories?",
+   "answer": "Researchers have adapted and developed a number of measures",
+   "references": [
+    ", researchers have adapted and developed a number of measures for assessing both infants’ recognition memory and their recall memory."
+   ],
+   "read_as": 84,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57279e583acd2414000de7fa",
+   "question": "Can a reader be certain of the validity of information found in a clear-text edition?",
+   "answer": "a greater sense of certainty",
+   "references": [
+    "suggesting a greater sense of certainty about the established text than it deserves"
+   ],
+   "read_as": 85,
+   "verdict": "wrong"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5732584f0fdd8d15006c69fd",
+   "question": "Why has the supposed size of the 'South Bronx' grown?",
+   "answer": "poverty",
+   "references": [
+    "The name has been used to represent poverty in the Bronx and applied to progressively more northern places"
+   ],
+   "read_as": 86,
+   "verdict": "arguable"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572ecf2fc246551400ce46c6",
+   "question": "Why was Frederick's defeat of Daun so costly?",
+   "answer": "heavy casualties",
+   "references": [
+    "he suffered very heavy casualties, and the Austrians retreated in good order."
+   ],
+   "read_as": 87,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5727be744b864d1900163c4e",
+   "question": "How did Darwin expect species to change and evolve?",
+   "answer": "slowly",
+   "references": [
+    "slowly, but not at the same rate"
+   ],
+   "read_as": 88,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:573092c08ab72b1400f9c5a7",
+   "question": "This language is the official dialect of worship for the traditional sect for church worshipers of Greece ?",
+   "answer": "Koine Greek",
+   "references": [
+    "Koine Greek, which remains the liturgical language of the Greek Orthodox Church"
+   ],
+   "read_as": 89,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57323373b9d445190005e8b6",
+   "question": "How similar is Western Armenian to Eastern Armenian dialect?",
+   "answer": "considerable differences",
+   "references": [
+    "considerable differences with Eastern Armenian, but speakers of either of the two variations can usually understand each other"
+   ],
+   "read_as": 90,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:573338734776f419006607a4",
+   "question": "How did whitehead define \"experience\"?",
+   "answer": "experience",
+   "references": [
+    "He used the term \"experience\" very broadly, so that even inanimate processes such as electron collisions are said to manifest some degree of experience"
+   ],
+   "read_as": 91,
+   "verdict": "wrong"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5728fb0daf94a219006a9eb7",
+   "question": "How did Jan Joosten van Lodensteijn die?",
+   "answer": "drowned",
+   "references": [
+    "drowned after his ship ran aground"
+   ],
+   "read_as": 92,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572956463f37b31900478287",
+   "question": "How did the opinion regarding Kerry change, after being delared the winner of the debate?",
+   "answer": "strengthened",
+   "references": [
+    "strengthening what had come to be seen as a weak and troubled campaign"
+   ],
+   "read_as": 93,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:571a9c0e10f8ca14003051ac",
+   "question": "Were there any laws against marriage between whites and Asians in the US?",
+   "answer": "until the 1950s",
+   "references": [
+    "White legislators passed laws prohibiting marriage between European and Asian Americans until the 1950s."
+   ],
+   "read_as": 94,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5728ac5d2ca10214002da58c",
+   "question": "Is there a test to determine asthma in an individual?",
+   "answer": "no",
+   "references": [
+    "There is currently no precise test"
+   ],
+   "read_as": 95,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:57307d192461fd1900a9ce5c",
+   "question": "Was there anything good that could be found from the divergence into exchange ?",
+   "answer": "cultural exchanges",
+   "references": [
+    "included cultural exchanges and enriched both cultures."
+   ],
+   "read_as": 96,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:570bfabb6b8089140040fb01",
+   "question": "Why was paper tape better than magnetic tape?",
+   "answer": "less costly",
+   "references": [
+    "less costly and in some ways less fragile"
+   ],
+   "read_as": 97,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572976ac3f37b3190047844a",
+   "question": "Was the Planck constant the only option for redefining the kilogram?",
+   "answer": "not the only one",
+   "references": [
+    "The Planck constant is a leading contender to form the basis of the new definition, although not the only one"
+   ],
+   "read_as": 98,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572febe6b2c2fd14005685e7",
+   "question": "How does this compare an average Premier League team?",
+   "answer": "£55 million",
+   "references": [
+    "the average Premier League team receives £55 million"
+   ],
+   "read_as": 99,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:5726dbef5951b619008f8038",
+   "question": "percentage of population that's dutch ",
+   "answer": "69%",
+   "references": [
+    "About 69% of the population is of Dutch ancestry"
+   ],
+   "read_as": 100,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572e9c8bdfa6aa1500f8d1fb",
+   "question": "Was there a war between the Mexicans and the Texans?",
+   "answer": "a war of independence",
+   "references": [
+    "Texans, fought a war of independence from the central government of Mexico"
+   ],
+   "read_as": 101,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572836213acd2414000df70a",
+   "question": "How do the cells of Lophotrochozoa eggs arrange themselves?",
+   "answer": "a spiral pattern",
+   "references": [
+    "after the 4-cell stage, descendants of these 4 cells form a spiral pattern"
+   ],
+   "read_as": 102,
+   "verdict": "right"
+  },
+  {
+   "rule": "clause",
+   "store": "squad_explain_fresh",
+   "qid": "squad_explain_fresh:572e85b403f989190075671d",
+   "question": "How did Gaddafi feel about the British officers?",
+   "answer": "Racially insulted",
+   "references": [
+    "claiming British Army officers racially insulted him"
+   ],
+   "read_as": 103,
+   "verdict": "right"
+  }
+ ]
+}

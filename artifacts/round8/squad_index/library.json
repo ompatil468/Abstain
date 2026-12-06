@@ -1,0 +1,16 @@
+{
+ "format": 1,
+ "k1": 1.2,
+ "b": 0.75,
+ "shards": [
+  {
+   "name": "s-00000",
+   "passages": 20958,
+   "length": 1731791,
+   "postings": 1373888
+  }
+ ],
+ "passages": 20958,
+ "length": 1731791,
+ "postings": 1373888
+}

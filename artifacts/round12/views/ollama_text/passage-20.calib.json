@@ -1,0 +1,24 @@
+{
+  "threshold": 0.9592153832231793,
+  "alpha": 0.2,
+  "delta": 0.05,
+  "risk_ucb": 0.1129586146354083,
+  "empirical_risk": 0.09933333333333333,
+  "coverage": 1.0,
+  "answered": 1500,
+  "errors": 149,
+  "n_calibration": 1500,
+  "method": "fallback",
+  "feasible": true,
+  "scorer": "fused",
+  "scorer_sha256": "c7d4c30cd88a9c2f7aaece08084f3db604628a17a3aa352c5e9e369d9c7ef80e",
+  "scorer_file": "passage-20.scorer.npz",
+  "backend": "ollama_text",
+  "k": 10,
+  "temperature": 1.0,
+  "answer_key": {
+    "questions": 1500,
+    "accepted_per_question": 1.686,
+    "more_than_one": 0.534
+  }
+}

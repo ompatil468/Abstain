@@ -1,0 +1,20 @@
+{
+  "certificate": "confirm_trivia_lookup_fresh_score_from_second_half_alpha0.05.calib.json",
+  "grader": "short_answer",
+  "scorer": "fused",
+  "threshold": 0.23104546318325309,
+  "alpha": 0.05,
+  "n_calibration": 2500,
+  "store": "trivia_lookup_train_first_half",
+  "n": 500,
+  "base_error": 0.338,
+  "answered": 218,
+  "errors": 9,
+  "coverage": 0.436,
+  "risk": 0.04128440366972477,
+  "risk_upper_95": 0.07093530191071765,
+  "p_value_risk_above_alpha": 0.7657954126104334,
+  "verdict": "held",
+  "wrong_blocked": 0.9467455621301775,
+  "right_kept": 0.6314199395770392
+}

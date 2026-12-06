@@ -1,0 +1,133 @@
+{
+  "squad_lookup_train": {
+    "questions": 1000,
+    "wrong": 0.368,
+    "signals_used_by_fold": [
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ]
+    ],
+    "auroc": {
+      "fused": 0.897280888827738,
+      "with_meaning": 0.8989577600440285
+    },
+    "hindsight": {
+      "0.05": {
+        "fused": 0.267,
+        "with_meaning": 0.242
+      },
+      "0.10": {
+        "fused": 0.514,
+        "with_meaning": 0.533
+      }
+    },
+    "auroc_gain": 0.0016768712162904542
+  },
+  "sciq_lookup_train": {
+    "questions": 800,
+    "wrong": 0.21625,
+    "signals_used_by_fold": [
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ]
+    ],
+    "auroc": {
+      "fused": 0.9083902609914171,
+      "with_meaning": 0.9070258410081957
+    },
+    "hindsight": {
+      "0.05": {
+        "fused": 0.675,
+        "with_meaning": 0.68125
+      },
+      "0.10": {
+        "fused": 0.82875,
+        "with_meaning": 0.825
+      }
+    },
+    "auroc_gain": -0.0013644199832213433
+  },
+  "trivia_lookup_train": {
+    "questions": 1000,
+    "wrong": 0.326,
+    "signals_used_by_fold": [
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ],
+      [
+        "lookup_meaning",
+        "lookup_meaning_rival"
+      ]
+    ],
+    "auroc": {
+      "fused": 0.9071107389270175,
+      "with_meaning": 0.906646520179862
+    },
+    "hindsight": {
+      "0.05": {
+        "fused": 0.47,
+        "with_meaning": 0.477
+      },
+      "0.10": {
+        "fused": 0.64,
+        "with_meaning": 0.633
+      }
+    },
+    "auroc_gain": -0.00046421874715552036
+  },
+  "verdict": {
+    "gains": [
+      0.0016768712162904542,
+      -0.0013644199832213433,
+      -0.00046421874715552036
+    ],
+    "joins_the_fused_score": false
+  }
+}

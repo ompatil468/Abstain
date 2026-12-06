@@ -1,0 +1,116 @@
+{
+  "cascade": {
+    "squad_open_fresh": {
+      "checked": [
+        "0.02",
+        "0.03",
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": [
+        "0.02"
+      ]
+    },
+    "sciq_open_fresh": {
+      "checked": [
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": [
+        "0.05"
+      ]
+    },
+    "squad_lookup_fresh": {
+      "checked": [
+        "0.03",
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": [
+        "0.05"
+      ]
+    },
+    "sciq_lookup_fresh": {
+      "checked": [
+        "0.03",
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": [
+        "0.05"
+      ]
+    },
+    "trivia_lookup_fresh": {
+      "checked": [
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": []
+    }
+  },
+  "fused_cheap": {
+    "squad_open_fresh": {
+      "checked": [
+        "0.02",
+        "0.03",
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": [
+        "0.02",
+        "0.03",
+        "0.05"
+      ]
+    },
+    "sciq_open_fresh": {
+      "checked": [
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": [
+        "0.05"
+      ]
+    },
+    "squad_lookup_fresh": {
+      "checked": [
+        "0.03",
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": [
+        "0.03",
+        "0.05"
+      ]
+    },
+    "sciq_lookup_fresh": {
+      "checked": [
+        "0.03",
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": [
+        "0.03",
+        "0.05"
+      ]
+    },
+    "trivia_lookup_fresh": {
+      "checked": [
+        "0.05",
+        "0.10",
+        "0.20"
+      ],
+      "failed": [
+        "0.05"
+      ]
+    }
+  }
+}

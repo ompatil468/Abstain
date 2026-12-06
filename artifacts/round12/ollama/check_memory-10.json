@@ -1,0 +1,33 @@
+{
+  "certificate": "memory-10.calib.json",
+  "grader": "short_answer",
+  "scorer": "fused",
+  "threshold": 0.09089092524400241,
+  "alpha": 0.1,
+  "n_calibration": 1500,
+  "store": "memory.test",
+  "n": 1000,
+  "base_error": 0.637,
+  "answered": 129,
+  "errors": 8,
+  "coverage": 0.129,
+  "risk": 0.06201550387596899,
+  "risk_upper_95": 0.10911278700198744,
+  "p_value_risk_above_alpha": 0.9517884603024613,
+  "verdict": "held",
+  "wrong_blocked": 0.9874411302982732,
+  "right_kept": 0.3333333333333333,
+  "answer_key": {
+    "certificate": {
+      "questions": 1500,
+      "accepted_per_question": 15.365,
+      "more_than_one": 0.955
+    },
+    "store": {
+      "questions": 1000,
+      "accepted_per_question": 15.512,
+      "more_than_one": 0.953
+    },
+    "differs": false
+  }
+}

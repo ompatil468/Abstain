@@ -1,0 +1,25 @@
+abstain
+Copyright 2026 The abstain authors
+
+The code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+That licence does not cover what the code was measured on. No dataset and no model weights are
+part of this repository or of the package: `abstain setup` and the scripts in bench/ fetch them
+from their publishers. Files under artifacts/ and site/ do quote some of their text (questions,
+accepted answers, passages, and what models replied to them), and that text stays under the terms
+of its source:
+
+  SQuAD v1.1          Rajpurkar et al., 2016                          CC BY-SA 4.0
+  Natural Questions   Kwiatkowski et al., 2019 (the NQ-Open subset)   CC BY-SA 3.0
+  Wikipedia           the English Wikipedia's contributors            CC BY-SA 4.0
+  TriviaQA            Joshi et al., 2017                              Apache 2.0
+  SciQ                Welbl et al., 2017                              CC BY-NC 3.0, non-commercial use only
+
+The models it was measured on are under their own licences, which their publishers state:
+
+  Qwen2.5-1.5B-Instruct                     Alibaba Cloud
+  Qwen2.5-3B-Instruct                       Alibaba Cloud, Qwen Research License (non-commercial)
+  DeBERTa-v3-base-mnli-fever-anli           Moritz Laurer
+
+A model attached with `abstain setup`, and whatever it replies, are under the terms of that model
+and its provider. Check those terms before calibrating against a hosted service.

@@ -1,0 +1,20 @@
+{
+  "threshold": 0.23104546318325309,
+  "alpha": 0.05,
+  "delta": 0.05,
+  "risk_ucb": 0.04963814076031306,
+  "empirical_risk": 0.03721374045801527,
+  "coverage": 0.4192,
+  "answered": 1048,
+  "errors": 39,
+  "n_calibration": 2500,
+  "method": "fallback",
+  "feasible": true,
+  "scorer": "fused",
+  "scorer_sha256": "0fe9e872d7931393204705e092a4f55e65ae619f0349df52058fc4d466aa6ad5",
+  "scorer_file": "confirm_trivia_lookup_fresh_score_from_second_half_alpha0.05.scorer.npz",
+  "backend": "models\\Qwen2.5-1.5B-Instruct",
+  "k": 10,
+  "temperature": 1.0,
+  "passage": "looked_up"
+}

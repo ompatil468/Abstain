@@ -1,0 +1,76 @@
+{
+  "scorer": "fused",
+  "alpha": 0.02,
+  "splits": 50,
+  "split": {
+    "probe_frac": 0.0,
+    "cal_frac": 0.9
+  },
+  "read_labels": 49,
+  "marginal_certified_rate": 1.0,
+  "overall": {
+    "marginal_coverage": 0.6186630036630036,
+    "marginal_risk": 0.01660795168595873,
+    "grouped_coverage": 0.5998717948717949,
+    "grouped_risk": 0.013494947027753184
+  },
+  "groups": [
+    {
+      "group": "general_passage",
+      "n": 7029,
+      "calibrated_as": "given",
+      "marginal_coverage": 0.5759430887396196,
+      "marginal_risk": 0.012154913636139953,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.6209505994388232,
+      "grouped_risk": 0.014468939705144004
+    },
+    {
+      "group": "science_lookup",
+      "n": 3002,
+      "calibrated_as": "looked_up",
+      "marginal_coverage": 0.6676288936627283,
+      "marginal_risk": 0.027048768225238815,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.4826799140708915,
+      "grouped_risk": 0.009179415855354658
+    },
+    {
+      "group": "science_passage",
+      "n": 883,
+      "calibrated_as": "given",
+      "marginal_coverage": 0.7946166025786021,
+      "marginal_risk": 0.012809564474807857,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.82650983940285,
+      "grouped_risk": 0.016146688560481664
+    }
+  ],
+  "policy_groups": [
+    {
+      "group": "given",
+      "n": 7912,
+      "members": [
+        "general_passage",
+        "science_passage"
+      ],
+      "marginal_coverage": 0.6002921619987911,
+      "marginal_risk": 0.012251405555089369,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.6438394116461817,
+      "grouped_risk": 0.01470875875288503
+    },
+    {
+      "group": "looked_up",
+      "n": 3002,
+      "members": [
+        "science_lookup"
+      ],
+      "marginal_coverage": 0.6676288936627283,
+      "marginal_risk": 0.027048768225238815,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.4826799140708915,
+      "grouped_risk": 0.009179415855354658
+    }
+  ]
+}

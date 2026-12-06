@@ -1,0 +1,42 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-3%",
+  "beats": [
+    {
+      "id": "s1",
+      "text": "Ask a language model a question it can't answer, and it won't tell you. It will guess, in exactly the same confident voice."
+    },
+    {
+      "id": "s2",
+      "text": "I asked a model to rate every one of its own answers. It gave itself 100 out of 100 on 65% of the answers it got wrong."
+    },
+    {
+      "id": "s3",
+      "text": "So abstain stops asking the model how sure it is, and measures it instead. Ask the same question ten times. If the answers agree, that is a good sign. If they scatter, it is a warning."
+    },
+    {
+      "id": "s4",
+      "text": "Here, the passage never says who commanded the mission. Ten samples, four different answers, one of them an astronaut who does not exist. Refused."
+    },
+    {
+      "id": "s5",
+      "text": "The refusal line isn't a guess. It is calibrated on three thousand questions with known answers, so the error rate among answered questions is provably under a target."
+    },
+    {
+      "id": "s6",
+      "text": "On those three thousand reading questions, the model alone was wrong 9% of the time. With abstain: under 4%, while still answering 78% of questions. The first version of this project managed 21%. Across 50 random splits of the data, not one certificate was contradicted."
+    },
+    {
+      "id": "s7",
+      "text": "What changed? Agreement has a blind spot: a model that makes the same mistake ten times. So this version also has a second model read the passage, asks the model to check itself, and reads its hidden state. Half of the improvement came from that. The other half came from fixing mistakes in my own measurement."
+    },
+    {
+      "id": "s8",
+      "text": "And it still breaks. Move the same certificate to questions it was not calibrated on, and a 5% promise becomes 29%. That is in the write-up too."
+    },
+    {
+      "id": "s9",
+      "text": "abstain. A model that knows when to stay quiet. Built and measured on a 4 gigabyte laptop."
+    }
+  ]
+}

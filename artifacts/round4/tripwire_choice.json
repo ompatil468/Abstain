@@ -1,0 +1,92 @@
+{
+  "rule": "no false alarm on the unshifted stream in at least 49 of 50 partitions; then fewest wrong answers let through after the shift; ties to the larger block",
+  "data": "version 2's retired passage questions followed by its science questions, version 2's score",
+  "candidates": [
+    {
+      "block": 50,
+      "p_alarm": 0.001,
+      "false_alarm_partitions": 1,
+      "admissible": true,
+      "caught": 49,
+      "wrong_let_through_after_the_change": 8.74,
+      "without_the_tripwire": 150.5,
+      "delay": {
+        "median": 50.0,
+        "mean": 60.204081632653065,
+        "max": 150
+      }
+    },
+    {
+      "block": 50,
+      "p_alarm": 0.0001,
+      "false_alarm_partitions": 0,
+      "admissible": true,
+      "caught": 50,
+      "wrong_let_through_after_the_change": 14.48,
+      "without_the_tripwire": 150.5,
+      "delay": {
+        "median": 50.0,
+        "mean": 91.0,
+        "max": 300
+      }
+    },
+    {
+      "block": 100,
+      "p_alarm": 0.001,
+      "false_alarm_partitions": 2,
+      "admissible": false,
+      "caught": 48,
+      "wrong_let_through_after_the_change": 14.96,
+      "without_the_tripwire": 150.5,
+      "delay": {
+        "median": 100.0,
+        "mean": 100.0,
+        "max": 100
+      }
+    },
+    {
+      "block": 100,
+      "p_alarm": 0.0001,
+      "false_alarm_partitions": 1,
+      "admissible": true,
+      "caught": 49,
+      "wrong_let_through_after_the_change": 15.58,
+      "without_the_tripwire": 150.5,
+      "delay": {
+        "median": 100.0,
+        "mean": 104.08163265306122,
+        "max": 200
+      }
+    },
+    {
+      "block": 200,
+      "p_alarm": 0.001,
+      "false_alarm_partitions": 0,
+      "admissible": true,
+      "caught": 50,
+      "wrong_let_through_after_the_change": 30.26,
+      "without_the_tripwire": 150.5,
+      "delay": {
+        "median": 200.0,
+        "mean": 200.0,
+        "max": 200
+      }
+    },
+    {
+      "block": 200,
+      "p_alarm": 0.0001,
+      "false_alarm_partitions": 0,
+      "admissible": true,
+      "caught": 50,
+      "wrong_let_through_after_the_change": 30.26,
+      "without_the_tripwire": 150.5,
+      "delay": {
+        "median": 200.0,
+        "mean": 200.0,
+        "max": 200
+      }
+    }
+  ],
+  "block": 50,
+  "p_alarm": 0.001
+}

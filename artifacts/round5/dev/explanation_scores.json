@@ -1,0 +1,89 @@
+{
+  "general": {
+    "auroc": 0.8388263643650974,
+    "rows": {
+      "0.05": {
+        "certified_rate": 0.0,
+        "certified_coverage": 0.0,
+        "test_risk": NaN,
+        "oracle_coverage": 0.18206666666666668
+      },
+      "0.075": {
+        "certified_rate": 0.02,
+        "certified_coverage": 0.0021,
+        "test_risk": 0.07936507936507936,
+        "oracle_coverage": 0.29706666666666665
+      },
+      "0.1": {
+        "certified_rate": 0.52,
+        "certified_coverage": 0.122,
+        "test_risk": 0.07758547764642552,
+        "oracle_coverage": 0.4101000000000001
+      },
+      "0.15": {
+        "certified_rate": 1.0,
+        "certified_coverage": 0.48603333333333326,
+        "test_risk": 0.11868874236775692,
+        "oracle_coverage": 0.6276333333333334
+      }
+    }
+  },
+  "specialist": {
+    "auroc": 0.8409037356148246,
+    "rows": {
+      "0.05": {
+        "certified_rate": 0.02,
+        "certified_coverage": 0.0019333333333333333,
+        "test_risk": 0.05172413793103448,
+        "oracle_coverage": 0.20116666666666666
+      },
+      "0.075": {
+        "certified_rate": 0.16,
+        "certified_coverage": 0.0141,
+        "test_risk": 0.045534425636199485,
+        "oracle_coverage": 0.32769999999999994
+      },
+      "0.1": {
+        "certified_rate": 0.84,
+        "certified_coverage": 0.17586666666666667,
+        "test_risk": 0.0598405592222741,
+        "oracle_coverage": 0.4274000000000001
+      },
+      "0.15": {
+        "certified_rate": 1.0,
+        "certified_coverage": 0.4745333333333333,
+        "test_risk": 0.11767653781336834,
+        "oracle_coverage": 0.593
+      }
+    }
+  },
+  "both": {
+    "auroc": 0.8484124944694337,
+    "rows": {
+      "0.05": {
+        "certified_rate": 0.02,
+        "certified_coverage": 0.0025333333333333336,
+        "test_risk": 0.09210526315789473,
+        "oracle_coverage": 0.21316666666666667
+      },
+      "0.075": {
+        "certified_rate": 0.02,
+        "certified_coverage": 0.005933333333333334,
+        "test_risk": 0.11235955056179775,
+        "oracle_coverage": 0.33779999999999993
+      },
+      "0.1": {
+        "certified_rate": 0.8,
+        "certified_coverage": 0.19640000000000002,
+        "test_risk": 0.06626148555257824,
+        "oracle_coverage": 0.4336
+      },
+      "0.15": {
+        "certified_rate": 1.0,
+        "certified_coverage": 0.505,
+        "test_risk": 0.12031242560994636,
+        "oracle_coverage": 0.6243666666666666
+      }
+    }
+  }
+}

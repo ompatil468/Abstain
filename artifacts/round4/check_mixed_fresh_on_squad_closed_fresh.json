@@ -1,0 +1,19 @@
+{
+  "certificate": "mixed_fresh.calib.json",
+  "scorer": "fused",
+  "threshold": 0.3442701132140161,
+  "alpha": 0.05,
+  "n_calibration": 10914,
+  "store": "squad_closed_fresh",
+  "n": 2000,
+  "base_error": 0.874,
+  "answered": 19,
+  "errors": 6,
+  "coverage": 0.0095,
+  "risk": 0.3157894736842105,
+  "risk_upper_95": 0.5299671212219476,
+  "p_value_risk_above_alpha": 0.00024068987676022382,
+  "verdict": "REFUTED",
+  "wrong_blocked": 0.9965675057208238,
+  "right_kept": 0.051587301587301584
+}

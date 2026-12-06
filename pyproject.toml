@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abstain"
+version = "0.2.0"
+description = "Attach to any language model: it answers, or it refuses, with a statistical promise about what it answers"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+keywords = ["llm", "selective prediction", "conformal", "abstention", "hallucination"]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+]
+
+[project.optional-dependencies]
+local = ["torch>=2.2", "transformers>=4.40", "datasets>=2.18", "accelerate>=0.29"]
+# attaching to a model behind an API: the public question sets, and the Claude SDK. No GPU, no torch.
+connect = ["datasets>=2.18"]
+claude = ["anthropic", "datasets>=2.18"]
+# searching a library on disk (English Wikipedia, round 8) and reranking by meaning
+search = ["pyarrow>=14", "sentence-transformers>=2.6"]
+plots = ["matplotlib>=3.8"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+abstain = "abstain.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+abstain = ["certificates/*.calib.json", "certificates/*.scorer.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

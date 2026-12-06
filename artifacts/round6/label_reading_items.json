@@ -1,0 +1,3099 @@
+{
+ "store": "explain_both_draws.jsonl",
+ "grader": "clause",
+ "share": 0.4,
+ "region": 2096,
+ "graded_wrong_in_region": 134,
+ "graded_right_sampled": 100,
+ "seed": 0,
+ "items": [
+  {
+   "qid": "squad_explain_fresh:5706ac4e75f01819005e7d0c",
+   "graded_right": false,
+   "score": 0.2974,
+   "question": "Why do males in polygynous species return before the females?",
+   "reference": [
+    "sexual dimorphism"
+   ],
+   "answer": "tend to return earlier to the breeding sites than their females",
+   "passage": [
+    "In polygynous species with considerable sexual dimorphism, males tend to return earlier to the breeding sites than their females."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57344d20acc1501500babdd4",
+   "graded_right": true,
+   "score": 0.3141,
+   "question": "Why did the regals recruit low-ranking local tribes when hunting?",
+   "reference": [
+    "because of their traditional knowledge of the environment and hunting techniques"
+   ],
+   "answer": "because of their traditional knowledge of the environment and hunting techniques",
+   "passage": [
+    "Often, they recruited the normally low-ranking local tribes because of their traditional knowledge of the environment and hunting techniques."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56dedeeac65bf219000b3d8b",
+   "graded_right": true,
+   "score": 0.1936,
+   "question": "Name the title of the work by Jayaraashi Bhatta.",
+   "reference": [
+    "Tattvopaplavasimha (\"The upsetting of all principles\")"
+   ],
+   "answer": "Tattvopaplavasimha",
+   "passage": [
+    "Later Indian materialist Jayaraashi Bhatta (6th century) in his work Tattvopaplavasimha (\"The upsetting of all principles\") refuted the Nyaya Sutra epistemology."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5726f906f1498d1400e8f174",
+   "graded_right": false,
+   "score": 0.414,
+   "question": "Name one actor that Madonna was inspired by?",
+   "reference": [
+    "Marilyn Monroe"
+   ],
+   "answer": "Carole Lombard",
+   "passage": [
+    "During her childhood, Madonna was inspired by actors, later saying, \"I loved Carole Lombard and Judy Holliday and Marilyn Monroe."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572e87afdfa6aa1500f8d0c6",
+   "graded_right": false,
+   "score": 0.4249,
+   "question": "How close to the line of scrimmage can defensive players approach before a play is run?",
+   "reference": [
+    "one yard"
+   ],
+   "answer": "a yard or more back from the line of scrimmage",
+   "passage": [
+    "For a scrimmage to be valid the team in possession of the football must have seven players, excluding the quarterback, within one yard of the line of scrimmage.",
+    "The defending team must stay a yard or more back from the line of scrimmage."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56f93d7d9b226e1400dd12b9",
+   "graded_right": true,
+   "score": 0.1016,
+   "question": "Does traffuc on 27th Street run one-way or two-ways?",
+   "reference": [
+    "one-way"
+   ],
+   "answer": "one-way",
+   "passage": [
+    "27th Street is a one-way street runs from Second Avenue to the West Side Highway with an interruption between Eighth Avenue and Tenth Avenue."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5730154204bcaa1900d7714d",
+   "graded_right": true,
+   "score": 0.3849,
+   "question": "Georgian architecture is characterized by?",
+   "reference": [
+    "its proportion and balance"
+   ],
+   "answer": "proportion and balance",
+   "passage": [
+    "Georgian architecture is characterized by its proportion and balance; simple mathematical ratios were used to determine the height of a window in relation to its width or the shape of a room as a double cube."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57313428e6313a140071cd17",
+   "graded_right": true,
+   "score": 0.438,
+   "question": "Why were outbreaks of measles and smallpox able to so easily decimate the Taínos' population?",
+   "reference": [
+    "no immunity to European diseases"
+   ],
+   "answer": "no immunity to European diseases",
+   "passage": [
+    "They had no immunity to European diseases, so outbreaks of measles and smallpox ravaged their population."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57261a80ec44d21400f3d8ea",
+   "graded_right": true,
+   "score": 0.3627,
+   "question": "How are the rooms in the Belgian Suite connected?",
+   "reference": [
+    "by narrow corridors"
+   ],
+   "answer": "narrow corridors",
+   "passage": [
+    "The rooms of the suite are linked by narrow corridors, one of them is given extra height and perspective by saucer domes designed by Nash in the style of Soane."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572847713acd2414000df865",
+   "graded_right": false,
+   "score": 0.3968,
+   "question": "Will the same size scratch cause more problems for a DVD or LaserDisc?",
+   "reference": [
+    "DVD"
+   ],
+   "answer": "a 1 in (3 cm) scratch on a DVD will probably cause more problems than a 1 in (3 cm) scratch on a LaserDisc",
+   "passage": [
+    "Damaged spots on a LaserDisc can be played through or skipped over, while a DVD will often become unplayable past the damage.",
+    "Some newer DVD players feature a repair+skip algorithm, which alleviates this problem by continuing to play the disc, filling in unreadable areas of the picture with blank space or a frozen frame of the last readable image and sound.",
+    "LaserDisc players, when working in full analog, recover from such errors faster than DVD players."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572807b6ff5b5019007d9b54",
+   "graded_right": false,
+   "score": 0.1237,
+   "question": "How did the Arab world react to news of the nationalization of the Suez Canal?",
+   "reference": [
+    "support"
+   ],
+   "answer": "thousands entered the streets",
+   "passage": [
+    "The nationalization announcement was greeted very emotionally by the audience and, throughout the Arab world, thousands entered the streets shouting slogans of support."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:570c9204fed7b91900d459f1",
+   "graded_right": true,
+   "score": 0.4543,
+   "question": "How amny FIFA World Player of the Year have members of FC Barcelona won?",
+   "reference": [
+    "7"
+   ],
+   "answer": "7",
+   "passage": [
+    "Barcelona's players have won a record number of Ballon d'Or awards (11), as well as a record number of FIFA World Player of the Year awards (7)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57266a39dd62a815002e842b",
+   "graded_right": false,
+   "score": 0.1802,
+   "question": "Name one child from the union of Tony and Joan?",
+   "reference": [
+    "Mario"
+   ],
+   "answer": "Jennifer",
+   "passage": [
+    "In 1966, Tony married the family's housekeeper Joan Gustafson; they had two children, Jennifer (born 1967) and Mario (born 1968)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570c38b26b8089140040fc41",
+   "graded_right": false,
+   "score": 0.4348,
+   "question": "How did Melbourne grow as major port for exporting the agricultural products?",
+   "reference": [
+    "gold mining"
+   ],
+   "answer": "as the major port for exporting the agricultural products of Victoria, especially wool",
+   "passage": [
+    "With the gold rush largely over by 1860, Melbourne continued to grow on the back of continuing gold mining, as the major port for exporting the agricultural products of Victoria, especially wool, and a developing manufacturing sector protected by high tariffs."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570a66e66d058f1900182e15",
+   "graded_right": false,
+   "score": 0.4196,
+   "question": "How does grain become malted?",
+   "reference": [
+    "by soaking it in water"
+   ],
+   "answer": "soaking it in water, allowing it to begin germination, and then drying the partially germinated grain in a kiln",
+   "passage": [
+    "Grain is malted by soaking it in water, allowing it to begin germination, and then drying the partially germinated grain in a kiln."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57282b433acd2414000df609",
+   "graded_right": false,
+   "score": 0.2702,
+   "question": "How did two of Nasser's top aids respond to the new measures?",
+   "reference": [
+    "submit their resignations in protest"
+   ],
+   "answer": "resigned",
+   "passage": [
+    "Nasser's tilt toward a Soviet-style system led his aides Boghdadi and Hussein el-Shafei to submit their resignations in protest."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56e165e5e3433e1400422e8c",
+   "graded_right": false,
+   "score": 0.4583,
+   "question": "How related is Sardinian to Catalan?",
+   "reference": [
+    "75%"
+   ],
+   "answer": "73%",
+   "passage": [
+    "According to Ethnologue, the lexical similarity between Catalan and other Romance languages is: 87% with Italian; 85% with Portuguese; 80% with Spanish; 76% with Ladin; 75% with Sardinian; and 73% with Romanian."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572829183acd2414000df5e3",
+   "graded_right": false,
+   "score": 0.473,
+   "question": "How did Amer respond to Nasser's attempts to marginalize him?",
+   "reference": [
+    "directly confronting Nasser"
+   ],
+   "answer": "secretly rallying his loyalist officers",
+   "passage": [
+    "Amer responded by directly confronting Nasser for the first time and secretly rallying his loyalist officers."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57333dc4d058e614000b57ae",
+   "graded_right": true,
+   "score": 0.4196,
+   "question": "How has \"Process and Reality\" been described? ",
+   "reference": [
+    "\"arguably the most impressive single metaphysical text of the twentieth century,\""
+   ],
+   "answer": "arguably the most impressive single metaphysical text of the twentieth century",
+   "passage": [
+    "Though Process and Reality has been called \"arguably the most impressive single metaphysical text of the twentieth century,\" it has been little-read and little-understood, partly because it demands – as Isabelle Stengers puts it – \"that its readers accept the adventure of the questions that will separate them from every consensus.\" Whitehead questioned western philosophy's most dearly held assumptions about how the universe works, but in doing so he managed"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572970db6aef051400154ec4",
+   "graded_right": true,
+   "score": 0.1925,
+   "question": "How was the Planck constant calculated in the early 20th century?",
+   "reference": [
+    "the Planck constant could be determined by examining the spectrum of a black-body radiator or the kinetic energy of photoelectrons"
+   ],
+   "answer": "by examining the spectrum of a black-body radiator or the kinetic energy of photoelectrons",
+   "passage": [
+    "In principle, the Planck constant could be determined by examining the spectrum of a black-body radiator or the kinetic energy of photoelectrons, and this is how its value was first calculated in the early twentieth century."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5730338eb2c2fd1400568a64",
+   "graded_right": false,
+   "score": 0.3036,
+   "question": "Why are average trip distances so lengthy in San Diego?",
+   "reference": [
+    "the city's hilly, canyon-like terrain"
+   ],
+   "answer": "strict low-density zoning laws",
+   "passage": [
+    "At the same time, the city's hilly, canyon-like terrain and significantly long average trip distances—brought about by strict low-density zoning laws—somewhat restrict cycling for utilitarian purposes."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57290ceeaf94a219006a9fd8",
+   "graded_right": true,
+   "score": 0.4309,
+   "question": "Why are variations distributed along clines?",
+   "reference": [
+    "isolation by distance"
+   ],
+   "answer": "due to isolation by distance",
+   "passage": [
+    "In part this is due to isolation by distance."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56d3f1872ccc5a1400d82f75",
+   "graded_right": true,
+   "score": 0.1095,
+   "question": "How do the citizens of Monroeville quote lines of the book?",
+   "reference": [
+    "like Scripture"
+   ],
+   "answer": "people quote lines from it like Scripture",
+   "passage": [
+    "According to a National Geographic article, the novel is so revered in Monroeville that people quote lines from it like Scripture; yet Harper Lee herself refused to attend any performances, because \"she abhors anything that trades on the book's fame\"."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57267ab2dd62a815002e868c",
+   "graded_right": true,
+   "score": 0.1064,
+   "question": "The shared milieu inhabited by all Marvel heroes and villains is known as?",
+   "reference": [
+    "the Marvel Universe"
+   ],
+   "answer": "the Marvel Universe",
+   "passage": [
+    "In addition to Spider-Man and the Fantastic Four, Marvel began publishing further superhero titles featuring such heroes and antiheroes as the Hulk, Thor, Ant-Man, Iron Man, the X-Men, Daredevil, the Inhumans, Black Panther, Doctor Strange, Captain Marvel and the Silver Surfer, and such memorable antagonists as Doctor Doom, Magneto, Galactus, Loki, the Green Goblin, and Doctor Octopus, all existing in a shared reality known as the Marvel Universe, with locations"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5726144d271a42140099d441",
+   "graded_right": false,
+   "score": 0.1863,
+   "question": "How was the earliest clothing kept on the body?",
+   "reference": [
+    "tied around"
+   ],
+   "answer": "draped, wrapped, or tied",
+   "passage": [
+    "According to archaeologists and anthropologists, the earliest clothing likely consisted of fur, leather, leaves, or grass that were draped, wrapped, or tied around the body."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5726b346dd62a815002e8d4d",
+   "graded_right": true,
+   "score": 0.3577,
+   "question": "The county's first football team is ",
+   "reference": [
+    "Yeovil Town won promotion to Division Three as Football Conference champions"
+   ],
+   "answer": "Yeovil Town",
+   "passage": [
+    "The county gained its first Football League club in 2003, when Yeovil Town won promotion to Division Three as Football Conference champions."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570df0740b85d914000d7c17",
+   "graded_right": true,
+   "score": 0.2572,
+   "question": "Do adolescents or children understand puns, proverbs, metaphors, and analogies most effectively?",
+   "reference": [
+    "adolescents"
+   ],
+   "answer": "adolescents",
+   "passage": [
+    "For example, adolescents find it easier than children to comprehend the sorts of higher-order abstract logic inherent in puns, proverbs, metaphors, and analogies."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5726dd42f1498d1400e8edc9",
+   "graded_right": false,
+   "score": 0.3706,
+   "question": "Why did the Germans distrust the soviet agenda?",
+   "reference": [
+    "Stalin's invasions were a severe irritant"
+   ],
+   "answer": "intent to accomplish these was not communicated to the Germans beforehand",
+   "passage": [
+    "Stalin's invasions were a severe irritant to Berlin, as the intent to accomplish these was not communicated to the Germans beforehand, and prompted concern that Stalin was seeking to form an anti-German bloc."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5727d399ff5b5019007d9637",
+   "graded_right": false,
+   "score": 0.4475,
+   "question": "How is sound encoded on a commercial disc?",
+   "reference": [
+    "by fine variations"
+   ],
+   "answer": "fine variations in the edges of the groove that cause a stylus (needle) placed in it to vibrate at acoustic frequencies when the disc is rotated at the",
+   "passage": [
+    "The sound is encoded by fine variations in the edges of the groove that cause a stylus (needle) placed in it to vibrate at acoustic frequencies when the disc is rotated at the correct speed."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5727a90d3acd2414000de90e",
+   "graded_right": false,
+   "score": 0.3988,
+   "question": "Why did Dominic sell his books?",
+   "reference": [
+    "to help his neighbors"
+   ],
+   "answer": "a dreadful famine",
+   "passage": [
+    "During his studies in Palencia, Spain, he experienced a dreadful famine, prompting Dominic to sell all of his beloved books and other equipment to help his neighbors."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572e91f8c246551400ce4362",
+   "graded_right": true,
+   "score": 0.2618,
+   "question": "Why did Feynman give up alcohol?",
+   "reference": [
+    "he did not want to do anything that could damage his brain"
+   ],
+   "answer": "he did not want to do anything that could damage his brain",
+   "passage": [
+    "Feynman gave up alcohol when he began to show vague, early signs of alcoholism, as he did not want to do anything that could damage his brain—the same reason given in \"O Americano, Outra Vez\" for his reluctance to experiment with LSD."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5726d859dd62a815002e924e",
+   "graded_right": true,
+   "score": 0.3447,
+   "question": "How did the Russians communicate to the Germans in regards to bombing civilians trying to flee cities?",
+   "reference": [
+    "signals broadcast by the Soviet radio"
+   ],
+   "answer": "by allowing them to use signals broadcast by the Soviet radio station at Minsk",
+   "passage": [
+    "The Soviet Union assisted German air forces by allowing them to use signals broadcast by the Soviet radio station at Minsk allegedly \"for urgent aeronautical experiments\"."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572ebb0fc246551400ce45b2",
+   "graded_right": false,
+   "score": 0.3451,
+   "question": "Was Gaddafi's education free?",
+   "reference": [
+    "Education in Libya was not free, but his father thought it would greatly benefit his son despite the financial strain."
+   ],
+   "answer": "not free",
+   "passage": [
+    "Education in Libya was not free, but his father thought it would greatly benefit his son despite the financial strain."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57266200708984140094c44b",
+   "graded_right": true,
+   "score": 0.4517,
+   "question": "Why is Thurnigia's landscape shaped by human influence?",
+   "reference": [
+    "Due to many centuries of intensive settlement"
+   ],
+   "answer": "Due to many centuries of intensive settlement",
+   "passage": [
+    "Due to many centuries of intensive settlement, most of the area is shaped by human influence."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56e8368700c9c71400d7765d",
+   "graded_right": true,
+   "score": 0.3977,
+   "question": "Why did Ukrainians collaborate with the Axis?",
+   "reference": [
+    "to gain independence"
+   ],
+   "answer": "to gain independence",
+   "passage": [
+    "After World War II, due to Ukrainian collaborationism with the Axis powers in an attempt to gain independence, Moscow changed its policy towards repression of the Ukrainian language."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572f394ba23a5019007fc4f0",
+   "graded_right": false,
+   "score": 0.1206,
+   "question": "Europe did not feel the need to posses territory in Africa until?",
+   "reference": [
+    "1880s"
+   ],
+   "answer": "the late nineteenth century",
+   "passage": [
+    "European countries established a few coastal colonies in Africa by the mid-nineteenth century, which included Cape Colony (Great Britain), Angola (Portugal), and Algeria (France), but until the late nineteenth century Europe largely traded with free African states without feeling the need for territorial possession.",
+    "Until the 1880s most of Africa remained unchartered, with western maps from the period generally showing blank spaces for the continent’s interior."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570cfb78b3d812140066d379",
+   "graded_right": true,
+   "score": 0.251,
+   "question": "How did Apple's profit margin on the lower cost Mac's compare to the profit margin onearlier models?",
+   "reference": [
+    "considerably lower"
+   ],
+   "answer": "considerably lower",
+   "passage": [
+    "All three machines sold well, although Apple's profit margin on them was considerably lower than that on earlier models."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:570d9a31df2f5219002ed010",
+   "graded_right": false,
+   "score": 0.3259,
+   "question": "How did the Predictor display the information needed?",
+   "reference": [
+    "as a pointer mounted on the gun"
+   ],
+   "answer": "as a pointer",
+   "passage": [
+    "Operators kept it pointed at the target, and the Predictor then calculated the proper aim point automatically and displayed it as a pointer mounted on the gun."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5730a824396df91900096252",
+   "graded_right": false,
+   "score": 0.4563,
+   "question": "How did the Sumerians refer to their land?",
+   "reference": [
+    "\"place of the noble lords\""
+   ],
+   "answer": "ki-en-gi(-r)",
+   "passage": [
+    "The Sumerians referred to themselves as ùĝ saĝ gíg-ga (cuneiform: 𒌦 𒊕 𒈪 𒂵), phonetically /uŋ saŋ giga/, literally meaning \"the black-headed people\", and to their land as ki-en-gi(-r) ('place' + 'lords' + 'noble'), meaning \"place of the noble lords\"."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572807ba4b864d190016428c",
+   "graded_right": true,
+   "score": 0.1076,
+   "question": "How often is The Northwestern Interdisciplinary Law Review published?",
+   "reference": [
+    "annually"
+   ],
+   "answer": "annually",
+   "passage": [
+    "The Northwestern Interdisciplinary Law Review is a scholarly legal publication published annually by an editorial board of Northwestern University undergraduates."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:570aba3b4103511400d59972",
+   "graded_right": false,
+   "score": 0.1815,
+   "question": "How large will the two Queen Elizabeth ships be?",
+   "reference": [
+    "the largest warships ever built for the Royal Navy"
+   ],
+   "answer": "70,600 tonnes",
+   "passage": [
+    "They will be able to operate up to 40 aircraft in peace time with a tailored group of up to 50, and will have a displacement of 70,600 tonnes.",
+    "The two ships will be the largest warships ever built for the Royal Navy."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5727c82c3acd2414000dec42",
+   "graded_right": false,
+   "score": 0.4165,
+   "question": "Why did James T. Costa think that On the Origin of Species was more likely to draw interest than a larger book that Darwin had been working on?",
+   "reference": [
+    "because the book was an abstract produced in haste in response to Wallace's essay"
+   ],
+   "answer": "more approachable than the big book on natural selection Darwin had been working on, which would have been encumbered by scholarly footnotes and much more technical detail",
+   "passage": [
+    "Costa said that because the book was an abstract produced in haste in response to Wallace's essay, it was more approachable than the big book on natural selection Darwin had been working on, which would have been encumbered by scholarly footnotes and much more technical detail."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5736056e012e2f140011a140",
+   "graded_right": true,
+   "score": 0.3176,
+   "question": "In Victorian times a popular social activity was?",
+   "reference": [
+    "fox hunting"
+   ],
+   "answer": "fox hunting",
+   "passage": [
+    "Unarmed fox hunting on horseback with hounds is the type of hunting most closely associated with the United Kingdom; in fact, \"hunting\" without qualification implies fox hunting.",
+    "Originally a form of vermin control to protect livestock, fox hunting became a popular social activity for newly wealthy upper classes in Victorian times and a traditional rural activity for riders and foot followers alike.",
+    "Similar to fox hunting in many ways is the chasing of hares with hounds."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572826852ca10214002d9f38",
+   "graded_right": true,
+   "score": 0.4274,
+   "question": "Was firmware update 3.21 optional or mandatory if users wanted to continue accessing the PS Network?",
+   "reference": [
+    "mandatory"
+   ],
+   "answer": "mandatory",
+   "passage": [
+    "The firmware update 3.21 was mandatory for access to the PlayStation Network."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570d6dfefed7b91900d460c3",
+   "graded_right": false,
+   "score": 0.4478,
+   "question": "How was a barrage balloon tethered to the ground?",
+   "reference": [
+    "steel cable"
+   ],
+   "answer": "a simple blimp",
+   "passage": [
+    "The balloon, a simple blimp tethered to the ground, worked in two ways.",
+    "Firstly, it and the steel cable were a danger to any aircraft that tried to fly among them."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5726baf35951b619008f7c2b",
+   "graded_right": true,
+   "score": 0.1538,
+   "question": "Bath school of pharmacy founded in ",
+   "reference": [
+    "Bath School of Pharmacy (founded 1907"
+   ],
+   "answer": "1907",
+   "passage": [
+    "The University of Bath gained its Royal Charter in 1966, although its origins go back to the Bristol Trade School (founded 1856) and Bath School of Pharmacy (founded 1907)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572878562ca10214002da39b",
+   "graded_right": false,
+   "score": 0.451,
+   "question": "Why did Blair side with Bush?",
+   "reference": [
+    "the Iraq War"
+   ],
+   "answer": "controversially allied himself with US President George W. Bush",
+   "passage": [
+    "A perceived turning point was when Blair controversially allied himself with US President George W.",
+    "Bush in supporting the Iraq War, which caused him to lose much of his political support.",
+    "The Iraq War was deeply unpopular in most western countries, with Western governments divided in their support and under pressure from worldwide popular protests."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570e1feb0b85d914000d7ce2",
+   "graded_right": false,
+   "score": 0.0763,
+   "question": "How did Reporters Without Borders rank the media environment of Eritrea compared to totalitarian North Korea?",
+   "reference": [
+    "just below"
+   ],
+   "answer": "at the very bottom",
+   "passage": [
+    "In its 2014 Press Freedom Index, Reporters Without Borders ranked the media environment in Eritrea at the very bottom of a list of 178 countries, just below totalitarian North Korea."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56f8a9139b226e1400dd0d80",
+   "graded_right": true,
+   "score": 0.1082,
+   "question": "How are Alpine plants grouped?",
+   "reference": [
+    "by habitat and soil type"
+   ],
+   "answer": "grouped by habitat and soil type",
+   "passage": [
+    "Alpine plants are grouped by habitat and soil type which can be limestone or non-calcerous."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5729d0391d046914007795fd",
+   "graded_right": false,
+   "score": 0.2846,
+   "question": "IBM began supporting this in 1998.",
+   "reference": [
+    "Linux"
+   ],
+   "answer": "1998",
+   "passage": [
+    "IBM has been a leading proponent of the Open Source Initiative, and began supporting Linux in 1998.",
+    "The company invests billions of dollars in services and software based on Linux through the IBM Linux Technology Center, which includes over 300 Linux kernel developers."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5726b8ab708984140094cf0b",
+   "graded_right": false,
+   "score": 0.4142,
+   "question": "How did the case against Tulisa fare?",
+   "reference": [
+    "collapsed"
+   ],
+   "answer": "Tulisa was cleared of supplying Class A drugs",
+   "passage": [
+    "At her subsequent trial, the case against Tulisa collapsed at Southwark Crown Court in July 2014, with the judge commenting that there were \"strong grounds\" to believe that Mahmood had lied at a pre-trial hearing and tried to manipulate evidence against the co-defendant Tulisa.",
+    "Tulisa was cleared of supplying Class A drugs."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56e74ffe37bdd419002c3e54",
+   "graded_right": true,
+   "score": 0.1889,
+   "question": "In Australia, were rural or urban areas generally more strongly opposed to DST?",
+   "reference": [
+    "rural"
+   ],
+   "answer": "rural areas",
+   "passage": [
+    "In 1992, after a three-year trial of daylight saving in Queensland, Australia, a referendum on daylight saving was held and defeated with a 54.5% 'no' vote – with regional and rural areas strongly opposed, while those in the metropolitan south-east were in favor.",
+    "After a three-year trial, more than 55% of Western Australians voted against DST in 2009, with rural areas strongly opposed."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56e08a18231d4119001ac293",
+   "graded_right": false,
+   "score": 0.2182,
+   "question": "Is H2 reactive in standard conditions?",
+   "reference": [
+    "not"
+   ],
+   "answer": "not very reactive",
+   "passage": [
+    "While H2 is not very reactive under standard conditions, it does form compounds with most elements."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5730427fb2c2fd1400568b0f",
+   "graded_right": false,
+   "score": 0.361,
+   "question": "How often do the national rugby teams play for the Triple Crown?",
+   "reference": [
+    "each year"
+   ],
+   "answer": "every four years",
+   "passage": [
+    "The British and Irish Lions is a team chosen from each national team and undertakes tours of the southern hemisphere rugby playing nations every four years.",
+    "These national rugby teams play each other each year for the Triple Crown as part of the Six Nations Championship."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572c101b2babe914003c298a",
+   "graded_right": true,
+   "score": 0.363,
+   "question": "How does Alvin Plantinga describe faith?",
+   "reference": [
+    "\"properly basic\""
+   ],
+   "answer": "faith is \"properly basic\"",
+   "passage": [
+    "The theist response has been either to contend, as does Alvin Plantinga, that faith is \"properly basic\", or to take, as does Richard Swinburne, the evidentialist position."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5731d33d0fdd8d15006c658c",
+   "graded_right": false,
+   "score": 0.4714,
+   "question": "Is the Suez Canal natural?",
+   "reference": [
+    "artificial sea-level waterway"
+   ],
+   "answer": "artificial",
+   "passage": [
+    "The Suez Canal is an artificial sea-level waterway in Egypt considered the most important centre of the maritime transport in the Middle East, connecting the Mediterranean Sea and the Red Sea."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:570e5fa90b85d914000d7e79",
+   "graded_right": true,
+   "score": 0.2882,
+   "question": "Has there been a recent increase or decrease in international students studying in Melbourne?",
+   "reference": [
+    "rapid increase"
+   ],
+   "answer": "a rapid increase",
+   "passage": [
+    "There has also been a rapid increase in the number of International students studying in the city."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57070f769e06ca38007e935f",
+   "graded_right": false,
+   "score": 0.3094,
+   "question": "How does one determine ethnicity in Brazil?",
+   "reference": [
+    "based on various combinations of hair color, hair texture, eye color, and skin color"
+   ],
+   "answer": "appearance",
+   "passage": [
+    "Between an individual of unmixed West African descent and a very light mulatto individual, more than a dozen racial categories were acknowledged, based on various combinations of hair color, hair texture, eye color, and skin color.",
+    "In Brazil, people are classified by appearance, not heredity."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57096228ed30961900e84042",
+   "graded_right": false,
+   "score": 0.2815,
+   "question": "Has the demand increased inside or outside the country?",
+   "reference": [
+    "within and outside the country"
+   ],
+   "answer": "increased",
+   "passage": [
+    "But now the demand for handicrafts has increased within and outside the country."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56f8bea09b226e1400dd0f0c",
+   "graded_right": false,
+   "score": 0.3149,
+   "question": "How is the genetic code read?",
+   "reference": [
+    "via interactions with specialized RNA molecules called transfer RNA (tRNA)"
+   ],
+   "answer": "three nucleotides at a time, in units called codons",
+   "passage": [
+    "The genetic code is read three nucleotides at a time, in units called codons, via interactions with specialized RNA molecules called transfer RNA (tRNA)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56d97560dc89441400fdb4ae",
+   "graded_right": true,
+   "score": 0.3533,
+   "question": "Why is Chan suing the Hong Kong government?",
+   "reference": [
+    "her human rights were breached."
+   ],
+   "answer": "her human rights were breached",
+   "passage": [
+    "Several onlookers heckled Chan, shouting \"What kind of Chinese are you?\" and \"What a shame!\" In the end, she and some of the protesters were taken away against their will by the authorities via a police vehicle \"for their own protection.\" Chan is currently[when?] suing the Hong Kong government, claiming her human rights were breached."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572fca2d04bcaa1900d76d3a",
+   "graded_right": true,
+   "score": 0.4136,
+   "question": "Did Japan and Germany work closely together prior to 1944?",
+   "reference": [
+    "little coordination"
+   ],
+   "answer": "little coordination",
+   "passage": [
+    "In practice, there was little coordination between Japan and Germany until 1944, by which time the U.S."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57269e12f1498d1400e8e510",
+   "graded_right": false,
+   "score": 0.4046,
+   "question": "Why did a small group of people remain on Norfolk Island, after others had already left?",
+   "reference": [
+    "to slaughter stock and destroy all buildings"
+   ],
+   "answer": "so that there would be no inducement for anyone, especially from other European powers, to visit and lay claim to the place",
+   "passage": [
+    "A small party remained to slaughter stock and destroy all buildings, so that there would be no inducement for anyone, especially from other European powers, to visit and lay claim to the place."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572f3766b2c2fd1400567f8e",
+   "graded_right": false,
+   "score": 0.272,
+   "question": "How did the claims on the areas in Africa benefit the European powers?",
+   "reference": [
+    "colony’s commercial interests without having to fear rival European competition."
+   ],
+   "answer": "benefited from their colony’s commercial interests",
+   "passage": [
+    "The European nation that held the claim developed and benefited from their colony’s commercial interests without having to fear rival European competition."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5728abac3acd2414000dfc8f",
+   "graded_right": false,
+   "score": 0.368,
+   "question": "Is there a universal definition of astham?",
+   "reference": [
+    "there is not one universal agreed upon definition"
+   ],
+   "answer": "not one",
+   "passage": [
+    "While asthma is a well recognized condition, there is not one universal agreed upon definition."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57325981e99e3014001e66e2",
+   "graded_right": true,
+   "score": 0.1548,
+   "question": "How old was Truman in 1948?",
+   "reference": [
+    "64"
+   ],
+   "answer": "64",
+   "passage": [
+    "Eisenhower was the last president born in the 19th century, and at age 62, was the oldest man elected President since James Buchanan in 1856 (President Truman stood at 64 in 1948 as the incumbent president at the time of his election four years earlier)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572825df2ca10214002d9f09",
+   "graded_right": true,
+   "score": 0.2409,
+   "question": "How did Syria and Jordan see Israel's plans?",
+   "reference": [
+    "act of war"
+   ],
+   "answer": "an act of war",
+   "passage": [
+    "In January 1964, Nasser called for an Arab League summit in Cairo to establish a unified Arab response against Israel's plans to divert the Jordan River's waters for economic purposes, which Syria and Jordan deemed an act of war."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57319432e6313a140071d0ce",
+   "graded_right": true,
+   "score": 0.0734,
+   "question": "Why did Mustafa A.G. Abushagur not become prime minister?",
+   "reference": [
+    "failed to gain congressional approval"
+   ],
+   "answer": "failed to gain congressional approval",
+   "passage": [
+    "Abushagur as Prime Minister; when Abushagar failed to gain congressional approval, the GNC instead elected Ali Zeidan to the position."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572a816d111d821400f38b7b",
+   "graded_right": false,
+   "score": 0.2716,
+   "question": "Why are sodas and high sugar fruit juices not recommended?",
+   "reference": [
+    "A too rich solution in the gut draws water from the rest of the body, just as if the person were to drink sea water"
+   ],
+   "answer": "may increase dehydration",
+   "passage": [
+    "Drinks especially high in simple sugars, such as soft drinks and fruit juices, are not recommended in children under 5 years of age as they may increase dehydration.",
+    "A too rich solution in the gut draws water from the rest of the body, just as if the person were to drink sea water."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5735fcb96c16ec1900b928ca",
+   "graded_right": false,
+   "score": 0.4341,
+   "question": "How is the the decree of the Council of Trent is worded?",
+   "reference": [
+    "mildly"
+   ],
+   "answer": "Let clerics abstain from illicit hunting and hawking",
+   "passage": [
+    "venat.) says, \"We forbid to all servants of God hunting and expeditions through the woods with hounds; and we also forbid them to keep hawks or falcons.\" The Fourth Council of the Lateran, held under Pope Innocent III, decreed (canon xv): \"We interdict hunting or hawking to all clerics.\" The decree of the Council of Trent is worded more mildly: \"Let clerics abstain from illicit hunting and hawking\" (Sess."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56f8d4209b226e1400dd10af",
+   "graded_right": false,
+   "score": 0.2872,
+   "question": "Why are villages considering becoming car free zones?",
+   "reference": [
+    "reasons of sustainability"
+   ],
+   "answer": "sustainability of the fragile Alpine terrain",
+   "passage": [
+    "Other villages in the Alps are considering becoming car free zones or limiting the number of cars for reasons of sustainability of the fragile Alpine terrain."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57101dc2b654c5140001f80b",
+   "graded_right": false,
+   "score": 0.1671,
+   "question": "Was his classification scheme meant for males or females?",
+   "reference": [
+    "meant only to describe males"
+   ],
+   "answer": "males",
+   "passage": [
+    "The classification scheme, which was meant only to describe males, separated them into three basic categories: dionings, urnings and uranodionings."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57265dd0708984140094c3b6",
+   "graded_right": false,
+   "score": 0.3182,
+   "question": "Proximity and the ending of life is called? ",
+   "reference": [
+    "true predation"
+   ],
+   "answer": "certain death",
+   "passage": [
+    "Two factors are considered here: How close the predator and prey are (in the latter two cases the term prey may be replaced with host) and whether or not the prey are directly murdered by the predator is considered, with true predation and parasitoidism involving certain death."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57279d1edd62a815002ea20f",
+   "graded_right": false,
+   "score": 0.3811,
+   "question": "How does the Swiss economy rank worldwide by purchasing power parity?",
+   "reference": [
+    "thirty-sixth largest"
+   ],
+   "answer": "8th",
+   "passage": [
+    "It has the world's nineteenth largest economy by nominal GDP and the thirty-sixth largest by purchasing power parity.",
+    "If adjusted for purchasing power parity, Switzerland ranks 8th in the world in terms of GDP per capita, according to the World Bank and IMF (ranked 15th according to the CIA Worldfactbook)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57080f77efce8f15003a7d9b",
+   "graded_right": false,
+   "score": 0.3513,
+   "question": "Usually, how has each Imam been related to the previous Imam?",
+   "reference": [
+    "son"
+   ],
+   "answer": "the son of the previous Imam",
+   "passage": [
+    "Each Imam was the son of the previous Imam except for Hussayn ibn 'Alī, who was the brother of Hassan ibn 'Alī.The belief in this succession to Muḥammad stems from various Quranic verses which include: 75:36, 13:7, 35:24, 2:30, 2:124, 36:26, 7:142, 42:23.[citation needed] They support their discussion by citing Genesis 17:19–20 and Sunni hadith:Sahih Muslim, Hadith number 4478, English translation by Abdul Hamid Siddiqui.[original research?]"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5733b7f74776f4190066112f",
+   "graded_right": false,
+   "score": 0.2001,
+   "question": "How often is Catholic mass held at Notre Dame in a week?",
+   "reference": [
+    "over 100 times"
+   ],
+   "answer": "100 times per week",
+   "passage": [
+    "Collectively, Catholic Mass is celebrated over 100 times per week on campus, and a large campus ministry program provides for the faith needs of the community."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57303157b2c2fd1400568a39",
+   "graded_right": false,
+   "score": 0.4014,
+   "question": "Why would a transmitter have additional adjustments?",
+   "reference": [
+    "\"tweak\" the match"
+   ],
+   "answer": "to cancel a certain amount of reactance",
+   "passage": [
+    "The intended impedance is normally resistive but a transmitter (and some receivers) may have additional adjustments to cancel a certain amount of reactance in order to \"tweak\" the match."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57295e7c6aef051400154d8c",
+   "graded_right": true,
+   "score": 0.3238,
+   "question": "Incomplete metamorphosis insects are called?",
+   "reference": [
+    "Hemimetabolous"
+   ],
+   "answer": "hemimetabolous",
+   "passage": [
+    "Hemimetabolous insects, those with incomplete metamorphosis, change gradually by undergoing a series of molts."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5728a145ff5b5019007da358",
+   "graded_right": false,
+   "score": 0.4199,
+   "question": "How is BYU's collegiate ballroom dance program rated worldwide?",
+   "reference": [
+    "the largest"
+   ],
+   "answer": "one of the best formation ballroom dance teams in the world",
+   "passage": [
+    "The BYU Ballroom Dance Company is known as one of the best formation ballroom dance teams in the world, having won the U.S.",
+    "The NDCA National DanceSport championships have been held at BYU for several years, and BYU holds dozens of ballroom dance classes each semester and is consequently the largest collegiate ballroom dance program in the world.",
+    "BYU boasts one of the largest dance departments in the nation."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56d629291c85041400946f4a",
+   "graded_right": false,
+   "score": 0.281,
+   "question": "How old are the oldest findings of dogs in North America?",
+   "reference": [
+    "9,400 years"
+   ],
+   "answer": "about 9, 400 years ago",
+   "passage": [
+    "Emigrants from Siberia that walked across the Bering land bridge into North America may have had dogs in their company, and one writer suggests that the use of sled dogs may have been critical to the success of the waves that entered North America roughly 12,000 years ago, although the earliest archaeological evidence of dog-like canids in North America dates from about 9,400 years ago.:104 Dogs were an important part"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572ed315cb0c0d14000f15e9",
+   "graded_right": false,
+   "score": 0.3298,
+   "question": "identify a major Prussian loss to the Austrians.",
+   "reference": [
+    "the Austrians captured Schweidnitz."
+   ],
+   "answer": "Schweidnitz",
+   "passage": [
+    "The Russians under Zakhar Chernyshev and Pyotr Rumyantsev stormed Kolberg in Pomerania, while the Austrians captured Schweidnitz."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572cb2d3750c471900ed4cd7",
+   "graded_right": false,
+   "score": 0.4186,
+   "question": "Why were decisions not reported or recoded correctly?",
+   "reference": [
+    "reporters often simply rewrote or failed to publish decisions which they disliked"
+   ],
+   "answer": "not consistently, accurately, and faithfully reported",
+   "passage": [
+    "Judicial decisions were not consistently, accurately, and faithfully reported on both sides of the Atlantic (reporters often simply rewrote or failed to publish decisions which they disliked), and the United Kingdom lacked a coherent court hierarchy prior to the end of the 19th century."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56f9357a9e9bad19000a080c",
+   "graded_right": true,
+   "score": 0.4542,
+   "question": "Does traffic on 17th Street generally run one way or two ways?",
+   "reference": [
+    "one way"
+   ],
+   "answer": "one way",
+   "passage": [
+    "On 17th Street (40°44′08″N 73°59′12″W﻿ / ﻿40.735532°N 73.986575°W﻿ / 40.735532; -73.986575), traffic runs one way along the street, from east to west excepting the stretch between Broadway and Park Avenue South, where traffic runs in both directions."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572eb68dcb0c0d14000f14a4",
+   "graded_right": false,
+   "score": 0.419,
+   "question": "How did Frederick II of Prussia respond to news of British and French clashes in North America?",
+   "reference": [
+    "he led Prussian troops across the border of Saxony"
+   ],
+   "answer": "formed an alliance with Great Britain",
+   "passage": [
+    "Frederick II of Prussia had received reports of the clashes in North America and had formed an alliance with Great Britain.",
+    "On 29 August 1756, he led Prussian troops across the border of Saxony, one of the small German states in league with Austria."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570da669df2f5219002ed0ba",
+   "graded_right": false,
+   "score": 0.0824,
+   "question": "How are batteries typically grouped?",
+   "reference": [
+    "into battalions"
+   ],
+   "answer": "battalions or equivalent",
+   "passage": [
+    "Batteries are usually grouped into battalions or equivalent."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570ac2e34103511400d599a4",
+   "graded_right": true,
+   "score": 0.4534,
+   "question": "Why did the Chinese PLA Navy need 4-5 years for Liaoning to reach full capacity?",
+   "reference": [
+    "this is the first aircraft carrier in their possession"
+   ],
+   "answer": "mainly due to training and coordination which will take significant amount of time for Chinese PLA Navy to complete as this is the first aircraft carrier in their possession",
+   "passage": [
+    "On 26 December 2012, the People's Daily reported that it will take four to five years for Liaoning to reach full capacity, mainly due to training and coordination which will take significant amount of time for Chinese PLA Navy to complete as this is the first aircraft carrier in their possession."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5732c3521d5d2e14009ff8a4",
+   "graded_right": true,
+   "score": 0.0964,
+   "question": "Why did Wilson rotate officers between communities?",
+   "reference": [
+    "to reduce their vulnerability to corruption"
+   ],
+   "answer": "to reduce their vulnerability to corruption",
+   "passage": [
+    "Wilson included rotating officers from community to community to reduce their vulnerability to corruption, establishing of a non-partisan police board to help govern the police force, a strict merit system for promotions within the department, and an aggressive recruiting drive with higher police salaries to attract professionally qualified officers."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570e6d560b85d914000d7ed4",
+   "graded_right": true,
+   "score": 0.2043,
+   "question": "Why was the Port Phillip Channel Deppening Project subject to controversy and strict regulations?",
+   "reference": [
+    "fears that beaches and marine wildlife could be affected"
+   ],
+   "answer": "fears that beaches and marine wildlife could be affected by the disturbance of heavy metals and other industrial sediments",
+   "passage": [
+    "It was subject to controversy and strict regulations among fears that beaches and marine wildlife could be affected by the disturbance of heavy metals and other industrial sediments."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572825042ca10214002d9eea",
+   "graded_right": false,
+   "score": 0.4338,
+   "question": "How do earthworms help the soil they live in?",
+   "reference": [
+    "aeration and enriching"
+   ],
+   "answer": "enriching of soil",
+   "passage": [
+    "Earthworms are Oligochaetes that support terrestrial food chains both as prey and in some regions are important in aeration and enriching of soil."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5735bd01dc94161900571f84",
+   "graded_right": false,
+   "score": 0.4668,
+   "question": "How far is Boudhanath from Kathmandu in miles?",
+   "reference": [
+    "7"
+   ],
+   "answer": "11 km (7 mi)",
+   "passage": [
+    "Located about 11 km (7 mi) from the center and northeastern outskirts of Kathmandu, the stupa's massive mandala makes it one of the largest spherical stupas in Nepal.",
+    "Boudhanath became a UNESCO World Heritage Site in 1979."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572f8f36a23a5019007fc753",
+   "graded_right": false,
+   "score": 0.249,
+   "question": "How could conscription into military service be avoided?",
+   "reference": [
+    "one paid a commutable tax"
+   ],
+   "answer": "by paying a commutable tax",
+   "passage": [
+    "During the Eastern Han, conscription could be avoided if one paid a commutable tax."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5726ecdd5951b619008f8281",
+   "graded_right": false,
+   "score": 0.3388,
+   "question": "Did all of the political prisoners obtain freedom due to the election in Burma of 2012 ? ",
+   "reference": [
+    "some other political prisoners have not been released"
+   ],
+   "answer": "uncertainties exist",
+   "passage": [
+    "Following announcement of the by-elections, the Freedom House organisation raised concerns about \"reports of fraud and harassment in the lead up to elections, including the March 23 deportation of Somsri Hananuntasuk, executive director of the Asian Network for Free Elections (ANFREL), a regional network of civil society organisations promoting democratization.\" However, uncertainties exist as some other political prisoners have not been released and clashes between Burmese troops and local insurgent"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5724fb430ba9f01400d97c00",
+   "graded_right": true,
+   "score": 0.1247,
+   "question": "How old was Victoria's Uncle, King Willaim on his death? ",
+   "reference": [
+    "71"
+   ],
+   "answer": "71",
+   "passage": [
+    "On 20 June 1837, William IV died at the age of 71, and Victoria became Queen of the United Kingdom."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57281785ff5b5019007d9d06",
+   "graded_right": true,
+   "score": 0.238,
+   "question": "How is the climate in St. John's?",
+   "reference": [
+    "humid"
+   ],
+   "answer": "humid continental",
+   "passage": [
+    "John's has a humid continental climate (Köppen Dfb), with lower seasonal variation than normal for the latitude, which is due to Gulf Stream moderation."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572fb096a23a5019007fc8a3",
+   "graded_right": true,
+   "score": 0.2742,
+   "question": "Why gram-negative cell bacteria is more toxic than gram-positive bacteria?",
+   "reference": [
+    "polysaccharides and lipid A"
+   ],
+   "answer": "Lipopolysaccharides, also called endotoxins, are composed of polysaccharides and lipid A that is responsible for much of the",
+   "passage": [
+    "Lipopolysaccharides, also called endotoxins, are composed of polysaccharides and lipid A that is responsible for much of the toxicity of gram-negative bacteria."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572784155951b619008f8c07",
+   "graded_right": true,
+   "score": 0.4062,
+   "question": "How does Eton College rate expense-wise with the other HMC boarding schools in the UK?",
+   "reference": [
+    "sixth most expensive"
+   ],
+   "answer": "the sixth most expensive",
+   "passage": [
+    "Charging up to £11,478 per term (there are three terms per academic year) in 2014/15, Eton is the sixth most expensive HMC boarding school in the UK."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57100ee5a58dae1900cd6839",
+   "graded_right": false,
+   "score": 0.4395,
+   "question": "Along with anti-death penalty advocacy, why has there been a shortage in drugs for lethal injections in the United States?",
+   "reference": [
+    "low production volume"
+   ],
+   "answer": "anti-death penalty advocacy",
+   "passage": [
+    "In the 2010s, American jurisdictions have experienced a shortage of lethal injection drugs, due to anti-death penalty advocacy and low production volume."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572e8c2fcb0c0d14000f1282",
+   "graded_right": false,
+   "score": 0.2208,
+   "question": "Why couldn't Petrovich persuade Austria to invade Prussia?",
+   "reference": [
+    "he could not persuade Austrian statesman Wenzel Anton von Kaunitz to commit to offensive designs against Prussia"
+   ],
+   "answer": "Prussia was able to rely on French support",
+   "passage": [
+    "Aleksey Petrovich, Graf (count) Bestuzhev-Ryumin, grand chancellor of Russia under Empress Elizabeth, was hostile to both France and Prussia, but he could not persuade Austrian statesman Wenzel Anton von Kaunitz to commit to offensive designs against Prussia so long as Prussia was able to rely on French support."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57325cf7e17f3d14004228f3",
+   "graded_right": false,
+   "score": 0.3883,
+   "question": "Why was the Board of Estimate found unconstitutional?",
+   "reference": [
+    "Brooklyn, the most populous borough, had no greater effective representation on the Board than Staten Island, the least populous borough"
+   ],
+   "answer": "a violation of the Fourteenth Amendment's Equal Protection Clause",
+   "passage": [
+    "In 1989 the Supreme Court of the United States declared the Board of Estimate unconstitutional on the grounds that Brooklyn, the most populous borough, had no greater effective representation on the Board than Staten Island, the least populous borough, a violation of the Fourteenth Amendment's Equal Protection Clause pursuant to the high court's 1964 \"one man, one vote\" decision."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572717315951b619008f85bd",
+   "graded_right": false,
+   "score": 0.4666,
+   "question": "How is the complex impedance with dielectric represented mathematically?",
+   "reference": [
+    "Z(ω)"
+   ],
+   "answer": "Z(ω) is the complex impedance with the dielectric present",
+   "passage": [
+    "where a single prime denotes the real part and a double prime the imaginary part, Z(ω) is the complex impedance with the dielectric present, Ccmplx(ω) is the so-called complex capacitance with the dielectric present, and C0 is the capacitance without the dielectric."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56d1ca30e7d4791d009021a9",
+   "graded_right": true,
+   "score": 0.187,
+   "question": "How old was Chopin when he left Poland?",
+   "reference": [
+    "20"
+   ],
+   "answer": "20",
+   "passage": [
+    "A child prodigy, he completed his musical education and composed his earlier works in Warsaw before leaving Poland at the age of 20, less than a month before the outbreak of the November 1830 Uprising."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56dfbd5e231d4119001abd58",
+   "graded_right": false,
+   "score": 0.3572,
+   "question": "how do isps provide internet access?",
+   "reference": [
+    "a range of technologies to connect users to their network"
+   ],
+   "answer": "employing a range of technologies",
+   "passage": [
+    "ISPs provide Internet access, employing a range of technologies to connect users to their network."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5726731d708984140094c681",
+   "graded_right": true,
+   "score": 0.2346,
+   "question": "How did Panama's department stores originally begin? ",
+   "reference": [
+    "as textile retailers"
+   ],
+   "answer": "textile retailers",
+   "passage": [
+    "Panama's first department stores such as Bazaar Francés, La Dalia and La Villa de Paris started as textile retailers at the turn of the nineteenth century."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57266ac25951b619008f7214",
+   "graded_right": false,
+   "score": 0.4058,
+   "question": "Predator and prey interactions that involve specialization result in a balance called?",
+   "reference": [
+    "equilibrium"
+   ],
+   "answer": "evolutionary arms race",
+   "passage": [
+    "This is called an evolutionary arms race and tends to keep the populations of both species in equilibrium."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572635ccec44d21400f3dc42",
+   "graded_right": false,
+   "score": 0.2924,
+   "question": "Why did Victoria's family disapprove of Abdul Karim?",
+   "reference": [
+    "spying for the Muslim Patriotic League, and biasing the Queen against the Hindus"
+   ],
+   "answer": "racial prejudice",
+   "passage": [
+    "Her family and retainers were appalled, and accused Abdul Karim of spying for the Muslim Patriotic League, and biasing the Queen against the Hindus.",
+    "Equerry Frederick Ponsonby (the son of Sir Henry) discovered that the Munshi had lied about his parentage, and reported to Lord Elgin, Viceroy of India, \"the Munshi occupies very much the same position as John Brown used to do.\" Victoria dismissed their complaints as racial prejudice."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5727de8b4b864d1900163ee7",
+   "graded_right": false,
+   "score": 0.4614,
+   "question": "Why did the Cork Tramway Company stop operations?",
+   "reference": [
+    "Cork Corporation refused permission to extend the line"
+   ],
+   "answer": "because of objections from cab operators to the type of tracks which – although they were laid to the Irish national railway gauge of 5 ft 3in – protr",
+   "passage": [
+    "However, the company ceased trading in 1875 after Cork Corporation refused permission to extend the line, mainly because of objections from cab operators to the type of tracks which – although they were laid to the Irish national railway gauge of 5 ft 3in – protruded from the road surface.[citation needed]"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570da297df2f5219002ed085",
+   "graded_right": true,
+   "score": 0.4393,
+   "question": "Does having unprotected sex, multiple sexual partners, and poor communication increase or decrease individual and social risk?",
+   "reference": [
+    "increase"
+   ],
+   "answer": "increase",
+   "passage": [
+    "withdrawal), having multiple sexual partners, and poor communication are some aspects of sexual behavior that increase individual and/or social risk."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572ed18acb0c0d14000f15dc",
+   "graded_right": false,
+   "score": 0.3033,
+   "question": "Identify a new country that joined the war in 1762?",
+   "reference": [
+    "Spain"
+   ],
+   "answer": "Portugal",
+   "passage": [
+    "Britain declared war against Spain on 4 January 1762; Spain reacted by issuing their own declaration of war against Britain on 18 January.",
+    "Portugal followed by joining the war on Britain's side.",
+    "Spain, aided by the French, launched an invasion of Portugal and succeeded in capturing Almeida."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5730267504bcaa1900d77243",
+   "graded_right": false,
+   "score": 0.4008,
+   "question": "Were there more Democrats or Republicans in 2007?",
+   "reference": [
+    "Democrats outnumbered Republicans by about 7 to 6"
+   ],
+   "answer": "Democrats",
+   "passage": [
+    "Elections are held on a non-partisan basis per California state law; nevertheless, most officeholders do identify themselves as either Democrats or Republicans.",
+    "In 2007, registered Democrats outnumbered Republicans by about 7 to 6 in the city, and Democrats currently (as of 2015[update]) hold a 5-4 majority in the city council."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572791e0f1498d1400e8fc6a",
+   "graded_right": true,
+   "score": 0.1901,
+   "question": "How are the King and Queen of J'ouvert chosen?",
+   "reference": [
+    "based on their witty political/social messages"
+   ],
+   "answer": "based on their witty political/social messages",
+   "passage": [
+    "A King and Queen of J'ouvert are chosen, based on their witty political/social messages."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56df76b85ca0a614008f9abd",
+   "graded_right": false,
+   "score": 0.3659,
+   "question": "Why did agricultural societies push into hunter-gatherer areas?",
+   "reference": [
+    "agricultural societies increased"
+   ],
+   "answer": "agriculture-driven expansion",
+   "passage": [
+    "As the number and size of agricultural societies increased, they expanded into lands traditionally used by hunter-gatherers.",
+    "This process of agriculture-driven expansion led to the development of the first forms of government in agricultural centers, such as the Fertile Crescent, Ancient India, Ancient China, Olmec, Sub-Saharan Africa and Norte Chico."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572b9576be1ee31400cb8458",
+   "graded_right": false,
+   "score": 0.4668,
+   "question": "Yale University also contains a historical site within it campus, the name of it?",
+   "reference": [
+    "Hillhouse Avenue"
+   ],
+   "answer": "Connecticut Hall",
+   "passage": [
+    "The Old Campus of Yale University is located next to the Green, and includes Connecticut Hall, Yale's oldest building and a National Historic Landmark.",
+    "The Hillhouse Avenue area, which is listed on the National Register of Historic Places and is also a part of Yale's campus, has been called a walkable museum, due to its 19th-century mansions and street scape; Charles Dickens is said to have called Hillhouse Avenue \"the most beautiful street in America\" when visiting the city in 1868."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572a66dfd562191400bc86c1",
+   "graded_right": false,
+   "score": 0.32,
+   "question": "Why do developing countries not wash their hands as much as other countries?",
+   "reference": [
+    "access to soap and water is limited"
+   ],
+   "answer": "poverty",
+   "passage": [
+    "Hand washing in developing countries, however, is compromised by poverty as acknowledged by the CDC: \"Handwashing is integral to disease prevention in all parts of the world; however, access to soap and water is limited in a number of less developed countries."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56cf48feaab44d1400b88f36",
+   "graded_right": false,
+   "score": 0.3272,
+   "question": "Are the Ewell's considered rich or poor?",
+   "reference": [
+    "poor"
+   ],
+   "answer": "lower-class",
+   "passage": [
+    "Scholars argue that Lee's approach to class and race was more complex \"than ascribing racial prejudice primarily to 'poor white trash' ...",
+    "Dubose; the lower-class Ewells, and the Cunninghams who are equally poor but behave in vastly different ways; the wealthy but ostracized Mr."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572e92b1cb0c0d14000f12dc",
+   "graded_right": false,
+   "score": 0.1577,
+   "question": "How was the first listing limited in what species were listed?",
+   "reference": [
+    "It included only vertebrates"
+   ],
+   "answer": "limited to vertebrates",
+   "passage": [
+    "It included only vertebrates because the Department of Interior's definition of \"fish and wildlife\" was limited to vertebrates."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5730eacaaca1c71400fe5b7a",
+   "graded_right": true,
+   "score": 0.0868,
+   "question": "Why did the USAF plan to take a reduction-in-force?",
+   "reference": [
+    "budget constraints"
+   ],
+   "answer": "budget constraints",
+   "passage": [
+    "Because of budget constraints, the USAF planned to reduce the service's size from 360,000 active duty personnel to 316,000."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5726f4315951b619008f8352",
+   "graded_right": true,
+   "score": 0.2027,
+   "question": "How does man first perceive features of an object?",
+   "reference": [
+    "external senses"
+   ],
+   "answer": "by perceiving features of the object by our external senses",
+   "passage": [
+    "In sense perception, the perceiver senses the form of the object; first, by perceiving features of the object by our external senses."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5731c1260fdd8d15006c6505",
+   "graded_right": false,
+   "score": 0.2901,
+   "question": "whats another word for cell membrane?",
+   "reference": [
+    "polymyxins"
+   ],
+   "answer": "cell membrane",
+   "passage": [
+    "Those that target the bacterial cell wall (penicillins and cephalosporins) or the cell membrane (polymyxins), or interfere with essential bacterial enzymes (rifamycins, lipiarmycins, quinolones, and sulfonamides) have bactericidal activities."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5728247c4b864d1900164574",
+   "graded_right": true,
+   "score": 0.4544,
+   "question": "How do annelids normally reproduce?",
+   "reference": [
+    "sexual reproduction"
+   ],
+   "answer": "sexual reproduction",
+   "passage": [
+    "Although many species can reproduce asexually and use similar mechanisms to regenerate after severe injuries, sexual reproduction is the normal method in species whose reproduction has been studied."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572fd2e7947a6a140053cd0f",
+   "graded_right": false,
+   "score": 0.3757,
+   "question": "Why did Japan attack America?",
+   "reference": [
+    "allow Japan free rein in Asia"
+   ],
+   "answer": "the Japanese had gambled that the United States, when faced with such a sudden and massive blow, would agree to a negotiated settlement and allow Japan free rein in",
+   "passage": [
+    "was not officially at war anywhere in the world, which means that the people killed or property destroyed at Pearl Harbor by the Japanese attack had a non-combatant status.[nb 11] The Japanese had gambled that the United States, when faced with such a sudden and massive blow, would agree to a negotiated settlement and allow Japan free rein in Asia."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5733445dd058e614000b5808",
+   "graded_right": true,
+   "score": 0.3127,
+   "question": "Why was the Kingdom of Asturias divided?",
+   "reference": [
+    "dynastic divisions of inheritance among the kings offspring"
+   ],
+   "answer": "dynastic divisions of inheritance",
+   "passage": [
+    "Later the Kingdom of Asturias was divided into a number of Christian Kingdoms in Northern Spain due to dynastic divisions of inheritance among the kings offspring."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572962eb1d04691400779380",
+   "graded_right": false,
+   "score": 0.2266,
+   "question": "How were the terms for \"green\" derived in the Germanic, Romance, Slavic, and Greek languages?",
+   "reference": [
+    "independently"
+   ],
+   "answer": "from words for fresh, sprouting vegetation",
+   "passage": [
+    "Thus, the languages mentioned above (Germanic, Romance, Slavic, Greek) have old terms for \"green\" which are derived from words for fresh, sprouting vegetation.",
+    "However, comparative linguistics makes clear that these terms were coined independently, over the past few millennia, and there is no identifiable single Proto-Indo-European or word for \"green\"."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5728ec424b864d19001650a3",
+   "graded_right": true,
+   "score": 0.3555,
+   "question": "How is production in the category tallied ?",
+   "reference": [
+    "by weight"
+   ],
+   "answer": "by weight",
+   "passage": [
+    "Rice accounts for 97% of total food grain production by weight."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570e6e990dc6ce190020505a",
+   "graded_right": true,
+   "score": 0.3952,
+   "question": "Did the 1969 Melbourne Transportation Plan change Melbourne into a more car-dominated or tram-dominated environment?",
+   "reference": [
+    "car-dominated"
+   ],
+   "answer": "car-dominated",
+   "passage": [
+    "Major road projects including the remodelling of St Kilda Junction, the widening of Hoddle Street and then the extensive 1969 Melbourne Transportation Plan changed the face of the city into a car-dominated environment."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57303379b2c2fd1400568a5c",
+   "graded_right": false,
+   "score": 0.4254,
+   "question": "How do devices with Windows 8 Enterprise attain apps outside of the Windows Store?",
+   "reference": [
+    "sideload apps"
+   ],
+   "answer": "special product keys are obtained through volume licensing",
+   "passage": [
+    "A method to sideload apps from outside Windows Store is available to devices running Windows 8 Enterprise and joined to a domain; Windows 8 Pro and Windows RT devices that are not part of a domain can also sideload apps, but only after special product keys are obtained through volume licensing."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57061add52bb8914006898b1",
+   "graded_right": false,
+   "score": 0.1774,
+   "question": "During Prohibition how high was Nucky Johnson's income?",
+   "reference": [
+    "as much as $500,000 annually"
+   ],
+   "answer": "$500,000",
+   "passage": [
+    "Nucky Johnson's income, which reached as much as $500,000 annually, came from the kickbacks he took on illegal liquor, gambling and prostitution operating in the city, as well as from kickbacks on construction projects."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57338a51d058e614000b5cf4",
+   "graded_right": false,
+   "score": 0.3691,
+   "question": "For whos glory did Father O'Hara believed that the Notre Dame football team played?",
+   "reference": [
+    "God"
+   ],
+   "answer": "God and of his Blessed Mother",
+   "passage": [
+    "He wrote, \"Notre Dame football is a spiritual service because it is played for the honor and glory of God and of his Blessed Mother.",
+    "Paul said: 'Whether you eat or drink, or whatsoever else you do, do all for the glory of God,' he included football.\""
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570e291c0dc6ce1900204e11",
+   "graded_right": false,
+   "score": 0.4263,
+   "question": "How was Sanskrit originally used?",
+   "reference": [
+    "ritual"
+   ],
+   "answer": "as a particularly refined or perfected manner of speaking",
+   "passage": [
+    "Sanskrit linguist Madhav Deshpande says that when the term \"Sanskrit\" arose it was not thought of as a specific language set apart from other languages, but rather as a particularly refined or perfected manner of speaking.",
+    "Knowledge of Sanskrit was a marker of social class and educational attainment in ancient India, and the language was taught mainly to members of the higher castes through the close analysis of Vyākaraṇins such as Pāṇini and Patanjali, who exhorted proper Sanskrit at all times, especially during ritual."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570c55dab3d812140066d13d",
+   "graded_right": true,
+   "score": 0.215,
+   "question": "How was John's financial situation?",
+   "reference": [
+    "tenuous"
+   ],
+   "answer": "tenuous",
+   "passage": [
+    "John's financial situation was tenuous: once factors such as the comparative military costs of materiel and soldiers were taken into account, Philip enjoyed a considerable, although not overwhelming, advantage of resources over John.[nb 6]"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57342f81d058e614000b6abb",
+   "graded_right": true,
+   "score": 0.1945,
+   "question": "How are severe infections of the brain usually treated?",
+   "reference": [
+    "with intravenous antibiotics"
+   ],
+   "answer": "intravenous antibiotics",
+   "passage": [
+    "Severe infections of the brain are usually treated with intravenous antibiotics."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570a82f14103511400d597d2",
+   "graded_right": false,
+   "score": 0.309,
+   "question": "How was the Everton FC's crest redesign received by fans?",
+   "reference": [
+    "poorly"
+   ],
+   "answer": "91% negative response",
+   "passage": [
+    "that evoked the redesign as the number of colours has been reduced and the radial effect have been removed, making the kit more cost efficient to reproduce.[citation needed] The redesign was poorly received by supporters, with a poll on an Everton fan site registering a 91% negative response to the crest."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57268bee5951b619008f7651",
+   "graded_right": false,
+   "score": 0.4612,
+   "question": "Why was South Korea important to the US?",
+   "reference": [
+    "US policy toward Japan"
+   ],
+   "answer": "proximity to Japan",
+   "passage": [
+    "While there was no United States policy that dealt with South Korea directly as a national interest, its proximity to Japan increased the importance of South Korea.",
+    "is that the American response to the North Korean attack stemmed from considerations of US policy toward Japan.\""
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57301519b2c2fd1400568828",
+   "graded_right": true,
+   "score": 0.2216,
+   "question": "About how thick would a PCB layer be if it contained three oz. of copper?",
+   "reference": [
+    "0.0042 inches"
+   ],
+   "answer": "0.0042 inches",
+   "passage": [
+    "The printed circuit board industry defines heavy copper as layers exceeding three ounces of copper, or approximately 0.0042 inches (4.2 mils, 105 μm) thick."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5727d0282ca10214002d972a",
+   "graded_right": true,
+   "score": 0.4249,
+   "question": "How large is the Tallgrass Prairie Preserve?",
+   "reference": [
+    "39,000 acres"
+   ],
+   "answer": "39,000 acres",
+   "passage": [
+    "With 39,000 acres (158 km2), the Tallgrass Prairie Preserve in north-central Oklahoma is the largest protected area of tallgrass prairie in the world and is part of an ecosystem that encompasses only 10 percent of its former land area, once covering 14 states."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57310f4ae6313a140071cbcb",
+   "graded_right": false,
+   "score": 0.2995,
+   "question": "Why was United Stated excluded from League of Nations Council?",
+   "reference": [
+    "against the ratification of the Treaty of Versailles, thus preventing American participation in the League"
+   ],
+   "answer": "the US Senate voted on 19 March 1920 against the ratification of the Treaty of Versailles",
+   "passage": [
+    "However, the Council began with only four permanent members—the United Kingdom, France, Italy, and Japan—because the United States, meant to be the fifth permanent member, left because the US Senate voted on 19 March 1920 against the ratification of the Treaty of Versailles, thus preventing American participation in the League."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572672d9708984140094c66e",
+   "graded_right": false,
+   "score": 0.1444,
+   "question": "How strong was the powerful earthquake that hit Mexico City in 1985?",
+   "reference": [
+    "8.1 on the Richter scale"
+   ],
+   "answer": "magnitude 8.1",
+   "passage": [
+    "On Thursday, September 19, 1985, at 7:19 am local time, Mexico City was struck by an earthquake of magnitude 8.1 on the Richter scale."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56d8e071dc89441400fdb379",
+   "graded_right": true,
+   "score": 0.1665,
+   "question": "Rather than being carried by an athlete, how did the torch end its route in Paris?",
+   "reference": [
+    "by bus"
+   ],
+   "answer": "by bus",
+   "passage": [
+    "A scheduled ceremony at the town hall was cancelled at the request of the Chinese authorities, and, also at the request of Chinese authorities, the torch finished the relay by bus instead of being carried by athletes."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57068e2575f01819005e7bfd",
+   "graded_right": true,
+   "score": 0.3716,
+   "question": "How do species that move short distances know when to migrate?",
+   "reference": [
+    "response to local weather conditions"
+   ],
+   "answer": "local weather conditions",
+   "passage": [
+    "Species that move short distances, however, may not need such a timing mechanism, instead moving in response to local weather conditions."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570de8a70b85d914000d7bb2",
+   "graded_right": false,
+   "score": 0.4109,
+   "question": "Why do researchers believe the social event reporting by adolescents (rather than sexual activity) is important?",
+   "reference": [
+    "focus on the more positive aspects of adolescents"
+   ],
+   "answer": "the more positive aspects of adolescents and their social and romantic interactions rather than focusing on sexual behavior and its consequences",
+   "passage": [
+    "The researchers state that these results are important because the results focus on the more positive aspects of adolescents and their social and romantic interactions rather than focusing on sexual behavior and its consequences."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56f8275aaef2371900625e47",
+   "graded_right": true,
+   "score": 0.1603,
+   "question": "How old was Pelagija Belousava when Tito met her?",
+   "reference": [
+    "thirteen"
+   ],
+   "answer": "13",
+   "passage": [
+    "There he met Pelagija Belousova who was then thirteen; he married her a year later, and she moved with him to Yugoslavia."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5731cad1e99e3014001e6285",
+   "graded_right": true,
+   "score": 0.1476,
+   "question": "How were the water scenes in Jaws filmed?",
+   "reference": [
+    "from the low-angle perspective of someone swimming"
+   ],
+   "answer": "from the low-angle perspective of someone swimming",
+   "passage": [
+    "If one views each of his films, one will see this shot utilized by the director, notably the water scenes in Jaws are filmed from the low-angle perspective of someone swimming."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:571117b1b654c5140001fb29",
+   "graded_right": false,
+   "score": 0.2349,
+   "question": "How were the disks purchased?",
+   "reference": [
+    "buyers could select a title and have it written to the disk"
+   ],
+   "answer": "from kiosks in malls and other public places",
+   "passage": [
+    "The disks were originally obtained from kiosks in malls and other public places where buyers could select a title and have it written to the disk."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57097cb6200fba1400368077",
+   "graded_right": true,
+   "score": 0.1622,
+   "question": " The percept at 200 Hz is commonly referred to as?",
+   "reference": [
+    "the missing fundamental"
+   ],
+   "answer": "the missing fundamental",
+   "passage": [
+    "In a situation like this, the percept at 200 Hz is commonly referred to as the missing fundamental, which is often the greatest common divisor of the frequencies present."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5727d6363acd2414000dedc3",
+   "graded_right": true,
+   "score": 0.1261,
+   "question": "How strong is the rule of law in most Asian countries?",
+   "reference": [
+    "weak or nonexistent"
+   ],
+   "answer": "weak or nonexistent",
+   "passage": [
+    "According to Awzar Thi, a member of the Asian Human Rights Commission, the rule of law in Thailand, Cambodia, and most of Asia is weak or nonexistent:"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570deb1f0b85d914000d7bdd",
+   "graded_right": false,
+   "score": 0.1551,
+   "question": "Is teenage alcohol drug use at al all-time high or low?",
+   "reference": [
+    "low"
+   ],
+   "answer": "at an all-time low",
+   "passage": [
+    "Teenage alcohol drug use is currently at an all-time low."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570dcb0c0dc6ce1900204cbe",
+   "graded_right": false,
+   "score": 0.1984,
+   "question": "From the late 1990s to mid 2000s, was drug use in teens on the rise or decline?",
+   "reference": [
+    "decline"
+   ],
+   "answer": "On the rise",
+   "passage": [
+    "Following a steady decline, beginning in the late 1990s up through the mid-2000s, illicit drug use among adolescents has been on the rise in the U.S."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56f6f92b3d8e2e1400e37302",
+   "graded_right": true,
+   "score": 0.3735,
+   "question": "How are different forms of agreements treated under international law compared to treaties?",
+   "reference": [
+    "equally"
+   ],
+   "answer": "all of these forms of agreements are, under international law, equally considered treaties and the rules are the same",
+   "passage": [
+    "Regardless of terminology, all of these forms of agreements are, under international law, equally considered treaties and the rules are the same."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56db1df1e7c41114004b4d81",
+   "graded_right": true,
+   "score": 0.4074,
+   "question": "Why did the banner say that was unveiled during the temporary halt?",
+   "reference": [
+    "Respect for Human Rights in China"
+   ],
+   "answer": "Respect for Human Rights in China",
+   "passage": [
+    "All political parties in Parliament—UMP, Socialists, New Centre, Communists, Democratic Movement (centre) and Greens—jointly requested a pause in the National Assembly's session, which was granted, so that MPs could step outside and unfurl a banner which read \"Respect for Human Rights in China\"."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5727de03ff5b5019007d9717",
+   "graded_right": false,
+   "score": 0.1693,
+   "question": "Why did American Baptist congregations split?",
+   "reference": [
+    "over slavery and missions"
+   ],
+   "answer": "slavery",
+   "passage": [
+    "In May 1845, the Baptist congregations in the United States split over slavery and missions."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57280ddbff5b5019007d9bdf",
+   "graded_right": true,
+   "score": 0.1248,
+   "question": "How did Boganda die?",
+   "reference": [
+    "a plane crash"
+   ],
+   "answer": "plane crash",
+   "passage": [
+    "After Boganda's death in a plane crash on 29 March 1959, his cousin, David Dacko, took control of MESAN and became the country's first president after the CAR had formally received independence from France."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:573074888ab72b1400f9c4fa",
+   "graded_right": false,
+   "score": 0.2754,
+   "question": "How man votes did Parti 51 attract in 1989?",
+   "reference": [
+    "just 3,846 votes"
+   ],
+   "answer": "3,846",
+   "passage": [
+    "The party attracted just 3,846 votes across the province, 0.11% of the total votes cast."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572786a8708984140094dff7",
+   "graded_right": false,
+   "score": 0.2198,
+   "question": "How old was Tikhonov when he stopped being Chairman?",
+   "reference": [
+    "79-year-old"
+   ],
+   "answer": "79",
+   "passage": [
+    "On September 27, Nikolai Ryzhkov replaced 79-year-old Nikolai Tikhonov as Chairman of the Council of Ministers, effectively the Soviet prime minister, and on October 14, Nikolai Talyzin replaced Nikolai Baibakov as chairman of the State Planning Committee (GOSPLAN)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572a2278af94a219006aa838",
+   "graded_right": false,
+   "score": 0.1854,
+   "question": "Why was green chosen for a number of new European political parties in the 1980s?",
+   "reference": [
+    "environmentalism"
+   ],
+   "answer": "association with nature, health, and growth",
+   "passage": [
+    "In the 1980s green became the color of a number of new European political parties organized around an agenda of environmentalism.",
+    "Green was chosen for its association with nature, health, and growth."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:571b40f532177014007ea053",
+   "graded_right": false,
+   "score": 0.4327,
+   "question": "Besides weather resistance, why else is Japan black used in paints?",
+   "reference": [
+    "permanence"
+   ],
+   "answer": "to make the color much darker",
+   "passage": [
+    "Asphalt/bitumen is used to make Japan black, a lacquer known especially for its use on iron and steel, and it is also used in paint and marker inks by some graffiti supply companies to increase the weather resistance and permanence of the paint or ink, and to make the color much darker.[citation needed] Asphalt/bitumen is also used to seal some alkaline batteries during the manufacturing process."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57251b2c0a492a1900435703",
+   "graded_right": true,
+   "score": 0.4509,
+   "question": "How are oaths taken?",
+   "reference": [
+    "on a Volume of Sacred Law"
+   ],
+   "answer": "on a Volume of Sacred Law",
+   "passage": [
+    "In most Lodges the oath or obligation is taken on a Volume of Sacred Law, whichever book of divine revelation is appropriate to the religious beliefs of the individual brother (usually the Bible in the Anglo-American tradition)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57265a655951b619008f7059",
+   "graded_right": false,
+   "score": 0.2888,
+   "question": "Why are tagging rules made?",
+   "reference": [
+    "this is done to give wrestlers a break from the action"
+   ],
+   "answer": "to give wrestlers a break from the action (as these matches tend to go on for long periods of time), and to make the action in the ring easier to",
+   "passage": [
+    "Outside of kayfabe, this is done to give wrestlers a break from the action (as these matches tend to go on for long periods of time), and to make the action in the ring easier to choreograph."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:571a7c6710f8ca14003050a0",
+   "graded_right": false,
+   "score": 0.4138,
+   "question": "Do Haredi Jews tend to have large or small families?",
+   "reference": [
+    "Haredi Jews often have extremely large families"
+   ],
+   "answer": "large",
+   "passage": [
+    "It is noteworthy that these Haredi Jews often have extremely large families."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5728aa533acd2414000dfc63",
+   "graded_right": false,
+   "score": 0.3114,
+   "question": "How do robberies at BYU's Provo compare to the national average?",
+   "reference": [
+    "about 1/10"
+   ],
+   "answer": "1/10 the national average",
+   "passage": [
+    "Murder is rare, and robberies are about 1/10 the national average."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57313d9505b4da19006bcf21",
+   "graded_right": true,
+   "score": 0.3084,
+   "question": "How are Digital-RGB LED strobe signals connected?",
+   "reference": [
+    "in a daisy chain"
+   ],
+   "answer": "in a daisy chain",
+   "passage": [
+    "These are connected in a daisy chain, with the data in of the first LED sourced by a microprocessor, which can control the brightness and color of each LED independently of the others."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5728c9942ca10214002da7d9",
+   "graded_right": false,
+   "score": 0.3466,
+   "question": "How is Paris' climate categorized?",
+   "reference": [
+    "mild and moderately wet"
+   ],
+   "answer": "Cfb",
+   "passage": [
+    "Paris has a typical Western European oceanic climate (Köppen climate classification: Cfb ) which is affected by the North Atlantic Current.",
+    "The overall climate throughout the year is mild and moderately wet."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57070f769e06ca38007e9360",
+   "graded_right": false,
+   "score": 0.1431,
+   "question": "How are people evaluated in Brazil?",
+   "reference": [
+    "like the colors of the spectrum"
+   ],
+   "answer": "appearance",
+   "passage": [
+    "These types grade into each other like the colors of the spectrum, and no one category stands significantly isolated from the rest.",
+    "In Brazil, people are classified by appearance, not heredity."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572fad2cb2c2fd1400568318",
+   "graded_right": false,
+   "score": 0.3225,
+   "question": "How does gas vesicles produced by Cyanobacteria help her to move in water?",
+   "reference": [
+    "move up or down into water layers with different light intensities"
+   ],
+   "answer": "to regulate their buoyancy",
+   "passage": [
+    "Certain bacterial species, such as the photosynthetic Cyanobacteria, produce internal gas vesicles, which they use to regulate their buoyancy – allowing them to move up or down into water layers with different light intensities and nutrient levels."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572a806734ae481900deab59",
+   "graded_right": true,
+   "score": 0.3849,
+   "question": "Why can outdoor activities take place all year in Miami?",
+   "reference": [
+    "tropical weather"
+   ],
+   "answer": "tropical weather",
+   "passage": [
+    "Miami's tropical weather allows for year-round outdoors activities."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57317cc7a5e9cc1400cdbfcb",
+   "graded_right": true,
+   "score": 0.1584,
+   "question": "Why did Libyan Arab Airlines Flight 114 accidentally fly into Israel's airspace?",
+   "reference": [
+    "sandstorm"
+   ],
+   "answer": "during a sandstorm",
+   "passage": [
+    "In February 1973, Israeli forces shot down Libyan Arab Airlines Flight 114, which had strayed from Egyptian airspace into Israeli-held territory during a sandstorm."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572681d6708984140094c86a",
+   "graded_right": true,
+   "score": 0.3927,
+   "question": "in wat year did  ireland join with great britian offically?",
+   "reference": [
+    "1800"
+   ],
+   "answer": "1800",
+   "passage": [
+    "After the Acts of Union 1800 that joined Ireland with Great Britain to form the United Kingdom, the canton of the East India Company flag was altered accordingly to include a Saint Patrick's Saltire replicating the updated Union Flag representing the United Kingdom of Great Britain and Ireland."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57097cb6200fba1400368075",
+   "graded_right": true,
+   "score": 0.424,
+   "question": "The pitch of complex tones can be?",
+   "reference": [
+    "ambiguous"
+   ],
+   "answer": "ambiguous",
+   "passage": [
+    "The pitch of complex tones can be ambiguous, meaning that two or more different pitches can be perceived, depending upon the observer."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57278f1edd62a815002ea059",
+   "graded_right": false,
+   "score": 0.4629,
+   "question": "How can two different plants acquire the same traits?",
+   "reference": [
+    "arisen independently"
+   ],
+   "answer": "convergent evolution",
+   "passage": [
+    "Judging relationships based on shared characters requires care, since plants may resemble one another through convergent evolution in which characters have arisen independently."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5731becde17f3d140042237e",
+   "graded_right": false,
+   "score": 0.2316,
+   "question": "Why did youtube want to ensure only contractees music was played?",
+   "reference": [
+    "to launch the enhanced music experience"
+   ],
+   "answer": "to ensure that all content on the platform is governed by its new contractual terms",
+   "passage": [
+    "In a statement to the Financial Times in June 2014, Robert Kyncl confirmed that YouTube would block the content of labels who do not negotiate deals to be included in the paid service \"to ensure that all content on the platform is governed by its new contractual terms.\" Stating that 90% of labels had reached deals, he went on to say that \"while we wish that we had [a] 100%"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:570b28ab6b8089140040f7a5",
+   "graded_right": true,
+   "score": 0.2198,
+   "question": "Why is calculating the days of the Gregorian calendar not simple?",
+   "reference": [
+    "irregularities"
+   ],
+   "answer": "irregularities in the Gregorian system",
+   "passage": [
+    "Calculating the day of the week is not very simple, because of the irregularities in the Gregorian system."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570c3599ec8fbc190045bdb7",
+   "graded_right": false,
+   "score": 0.3797,
+   "question": "How did the FBI respond to requests to release information beyond the initial press release?",
+   "reference": [
+    "The FBI refused"
+   ],
+   "answer": "citing security and agent privacy issues",
+   "passage": [
+    "The FBI refused to release information beyond the official press release, citing security and agent privacy issues."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5726a4e05951b619008f78d0",
+   "graded_right": false,
+   "score": 0.2049,
+   "question": "A five-part alloy is known as?",
+   "reference": [
+    "ternary alloy"
+   ],
+   "answer": "quinary",
+   "passage": [
+    "If there are three types of atoms forming the mixture, such as iron, nickel and chromium, then it is called a ternary alloy.",
+    "An alloy with four constituents is a quaternary alloy, while a five-part alloy is termed a quinary alloy.",
+    "In this respect, all of the various forms of an alloy containing only two constituents, like iron and carbon, is called a binary system, while all of the alloy combinations possible with a ternary alloy, such as alloys of iron, carbon and chromium, is called a ternary system."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56e0f770231d4119001ac501",
+   "graded_right": false,
+   "score": 0.404,
+   "question": "How did US President Kennedy die?",
+   "reference": [
+    "assassination"
+   ],
+   "answer": "November 22, 1963",
+   "passage": [
+    "On October 2, 1997, it was reported that Khrushchev's son Sergei claimed Khrushchev was poised to accept Kennedy's proposal at the time of Kennedy's assassination on November 22, 1963."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:571ade8e32177014007e9f67",
+   "graded_right": true,
+   "score": 0.2809,
+   "question": "How was Kevadon distributed to doctors?",
+   "reference": [
+    "under the guise of investigational use"
+   ],
+   "answer": "under the guise of investigational use",
+   "passage": [
+    "Though the drug was never approved in the USA, the firm distributed Kevadon to over 1,000 physicians there under the guise of investigational use."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56fb88a0b28b3419009f1e05",
+   "graded_right": true,
+   "score": 0.1281,
+   "question": "Instead of work, how did most Western European peasants pay their landlords in this period?",
+   "reference": [
+    "cash rents"
+   ],
+   "answer": "cash rents",
+   "passage": [
+    "Most peasants in Western Europe managed to change the work they had previously owed to their landlords into cash rents."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5731903ce6313a140071d0a4",
+   "graded_right": false,
+   "score": 0.4644,
+   "question": "How were larger mosaics usually constructed?",
+   "reference": [
+    "face-down to a backing paper"
+   ],
+   "answer": "The indirect method",
+   "passage": [
+    "The indirect method of applying tesserae is often used for very large projects, projects with repetitive elements or for areas needing site specific shapes.",
+    "Tiles are applied face-down to a backing paper using an adhesive, and later transferred onto walls, floors or craft projects."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572ea780dfa6aa1500f8d25d",
+   "graded_right": false,
+   "score": 0.4458,
+   "question": "Were the British successful in stopping the building of Fort Duquesne?",
+   "reference": [
+    "British attempts to halt this fort construction were unsuccessful"
+   ],
+   "answer": "unsuccessful",
+   "passage": [
+    "Peaceful British attempts to halt this fort construction were unsuccessful, and the French proceeded to build the fort they named Fort Duquesne."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:573357944776f4190066085a",
+   "graded_right": true,
+   "score": 0.3122,
+   "question": "Did the King's confidence in de Melo increase or decrease?",
+   "reference": [
+    "increased"
+   ],
+   "answer": "increase",
+   "passage": [
+    "As the King's confidence in de Melo increased, the King entrusted him with more control of the state."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572fe23504bcaa1900d76e45",
+   "graded_right": true,
+   "score": 0.2528,
+   "question": "How does gut flora prevent growth of pathogenic bacteria?",
+   "reference": [
+    "through competitive exclusion"
+   ],
+   "answer": "through competitive exclusion",
+   "passage": [
+    "The presence of this gut flora also inhibits the growth of potentially pathogenic bacteria (usually through competitive exclusion) and these beneficial bacteria are consequently sold as probiotic dietary supplements."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57340a0dd058e614000b6851",
+   "graded_right": false,
+   "score": 0.4256,
+   "question": "How high is the Beartooth Plateau?",
+   "reference": [
+    "over 10,000 feet"
+   ],
+   "answer": "12,799 feet (3,901 m) high",
+   "passage": [
+    "The Beartooth Plateau is the largest continuous land mass over 10,000 feet (3,000 m) high in the continental United States.",
+    "It contains the highest point in the state, Granite Peak, 12,799 feet (3,901 m) high."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56df47ad8bc80c19004e49ee",
+   "graded_right": true,
+   "score": 0.3524,
+   "question": "Besides  agriculture, how do gatherers add to their food supply?",
+   "reference": [
+    "keeping animals"
+   ],
+   "answer": "keeping animals",
+   "passage": [
+    "Only a few contemporary societies are classified as hunter-gatherers, and many supplement their foraging activity with horticulture and/or keeping animals."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57279345dd62a815002ea0e6",
+   "graded_right": true,
+   "score": 0.2869,
+   "question": "After the initial batch of TCM Vault Collection DVDs are printed, how are they made afterwards?",
+   "reference": [
+    "on-demand"
+   ],
+   "answer": "made-on-demand (MOD)",
+   "passage": [
+    "The initial batch of DVDs are printed in limited quantities and subsequent batches are made-on-demand (MOD)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5726215989a1e219009ac2c9",
+   "graded_right": false,
+   "score": 0.31,
+   "question": "How did 19th century scholars view the Hellenistic period?",
+   "reference": [
+    "a mirror"
+   ],
+   "answer": "a cultural decline from the brilliance of classical Greece",
+   "passage": [
+    "The focus on the Hellenistic period over the course of the 19th century by scholars and historians has led to an issue common to the study of historical periods; historians see the period of focus as a mirror of the period in which they are living.",
+    "Many 19th century scholars contended that the Hellenistic period represented a cultural decline from the brilliance of classical Greece."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:571a8a4e10f8ca14003050f9",
+   "graded_right": false,
+   "score": 0.3214,
+   "question": "Are Jews of mixed backgrounds more or less common today?",
+   "reference": [
+    "Jews of mixed background are increasingly common"
+   ],
+   "answer": "increasingly common",
+   "passage": [
+    "Jews of mixed background are increasingly common, partly because of intermarriage between Ashkenazi and non-Ashkenazi, and partly because many do not see such historic markers as relevant to their life experiences as Jews."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5726addcdd62a815002e8cbe",
+   "graded_right": false,
+   "score": 0.4736,
+   "question": "Why did the city not grow during the Civil War?",
+   "reference": [
+    "a state economy based on agriculture,"
+   ],
+   "answer": "due to the economic problems of the post-war period and Reconstruction",
+   "passage": [
+    "The city was spared significant destruction during the War, but due to the economic problems of the post-war period and Reconstruction, with a state economy based on agriculture, it grew little over the next several decades."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5728aa533acd2414000dfc62",
+   "graded_right": false,
+   "score": 0.3476,
+   "question": "How does BYU feel about being rated the #1 stone cold sober school?",
+   "reference": [
+    "proud"
+   ],
+   "answer": "pride",
+   "passage": [
+    "Hinckley had commented on with pride.",
+    "BYU has used this and other honors awarded to the school to advertise itself to prospective students, showing that BYU is proud of the rating."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57287f88ff5b5019007da27c",
+   "graded_right": true,
+   "score": 0.4155,
+   "question": "Why does South London have such a high number of railways?",
+   "reference": [
+    "it has fewer Underground lines."
+   ],
+   "answer": "fewer Underground lines",
+   "passage": [
+    "South London, particularly, has a high concentration of railways as it has fewer Underground lines."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572fb0a5b2c2fd140056835c",
+   "graded_right": true,
+   "score": 0.3947,
+   "question": "Why did the psychiatric clinics close?",
+   "reference": [
+    "lack of need"
+   ],
+   "answer": "lack of need",
+   "passage": [
+    "Ingersoll added that, according to Anna Freud and Edward Glover, London civilians surprisingly did not suffer from widespread shell shock, unlike the soldiers in the Dunkirk evacuation.:114,117–118 The psychoanalysts were correct, and the special network of psychiatric clinics opened to receive mental casualties of the attacks closed due to lack of need."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5726e65f5951b619008f81d4",
+   "graded_right": false,
+   "score": 0.4168,
+   "question": "Were the results of the 2010 elections accepted by the United Nations?",
+   "reference": [
+    "the United Nations (UN) and a number of Western countries condemned the elections as fraudulent."
+   ],
+   "answer": "condemned the elections as fraudulent",
+   "passage": [
+    "Observer accounts of the 2010 election describe the event as mostly peaceful; however, allegations of polling station irregularities were raised, and the United Nations (UN) and a number of Western countries condemned the elections as fraudulent."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:570e5e200dc6ce1900204fb8",
+   "graded_right": true,
+   "score": 0.4444,
+   "question": "Why did the oversea nominations discontinue?",
+   "reference": [
+    "established their own Orders"
+   ],
+   "answer": "established their own Orders",
+   "passage": [
+    "These overseas nominations have been discontinued in realms that have established their own Orders—such as the Order of Australia, the Order of Canada, and the New Zealand Order of Merit—but members of the Order are still appointed in the British Overseas Territories."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56d9de64dc89441400fdb876",
+   "graded_right": true,
+   "score": 0.2947,
+   "question": "How are dogs viewed in Asian countries?",
+   "reference": [
+    "as kind protectors"
+   ],
+   "answer": "kind protectors",
+   "passage": [
+    "In Asian countries such as China, Korea, and Japan, dogs are viewed as kind protectors."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57345209acc1501500babdf3",
+   "graded_right": true,
+   "score": 0.2913,
+   "question": "How often does Friday Cheers take place on Brown's Island?",
+   "reference": [
+    "weekly"
+   ],
+   "answer": "weekly",
+   "passage": [
+    "Brown's Island is a smaller island and a popular venue of a large number of free outdoor concerts and festivals in the spring and summer, such as the weekly Friday Cheers concert series or the James River Beer and Seafood Festival."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57096cd6ed30961900e840e8",
+   "graded_right": false,
+   "score": 0.2013,
+   "question": "Name a compond that can mobilize sold copper?",
+   "reference": [
+    "Chromobacterium violaceum"
+   ],
+   "answer": "cyanide compound",
+   "passage": [
+    "Chromobacterium violaceum and Pseudomonas fluorescens can both mobilize solid copper, as a cyanide compound."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5731ab71e17f3d14004222d8",
+   "graded_right": false,
+   "score": 0.1599,
+   "question": "How is Y-DNA passed along?",
+   "reference": [
+    "patrilineal line"
+   ],
+   "answer": "from father to son",
+   "passage": [
+    "\"Y-DNA\" is passed solely along the patrilineal line, from father to son, while \"mtDNA\" is passed down the matrilineal line, from mother to offspring of both sexes."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5723d1300dadf01500fa1f3e",
+   "graded_right": false,
+   "score": 0.2802,
+   "question": "How did the schoolboys stop Maclean?",
+   "reference": [
+    "struck him with their umbrellas"
+   ],
+   "answer": "with their umbrellas",
+   "passage": [
+    "Two schoolboys from Eton College struck him with their umbrellas, until he was hustled away by a policeman."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572ab1b4f75d5e190021fc46",
+   "graded_right": false,
+   "score": 0.2597,
+   "question": "Why were the protesters arrested?",
+   "reference": [
+    "tried to camp on the village green"
+   ],
+   "answer": "for trespassing",
+   "passage": [
+    "The march was planned as a multi-day event from Concord to Boston, and while in Lexington, participants tried to camp on the village green.",
+    "At 2:30 a.m., local and state police arrested 441 demonstrators, including Kerry, for trespassing."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572673ef5951b619008f7312",
+   "graded_right": true,
+   "score": 0.0961,
+   "question": "Why can American tort law not be easily summarized?",
+   "reference": [
+    "because of its immense size and diversity"
+   ],
+   "answer": "its immense size and diversity",
+   "passage": [
+    "Thus, because of its immense size and diversity, American tort law cannot be easily summarized."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57312cffa5e9cc1400cdbcc3",
+   "graded_right": true,
+   "score": 0.0999,
+   "question": "How big was the population of the Aztec cit of Tenochtitlan?",
+   "reference": [
+    "200,000"
+   ],
+   "answer": "200,000",
+   "passage": [
+    "For instance, the Aztecs built one of the largest cities in the world, Tenochtitlan, the ancient site of Mexico City, with an estimated population of 200,000."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572f7934947a6a140053c99a",
+   "graded_right": false,
+   "score": 0.2063,
+   "question": "How did the army get to the new anchorage location?",
+   "reference": [
+    "the army proceeded overland."
+   ],
+   "answer": "overland",
+   "passage": [
+    "Cast, while the army proceeded overland."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57288af83acd2414000dfac1",
+   "graded_right": false,
+   "score": 0.1981,
+   "question": "How did the early Muslims view the possibility of conquering India? ",
+   "reference": [
+    "difficult"
+   ],
+   "answer": "one of the very early ambitions of the Muslims",
+   "passage": [
+    "The early Islamic literature indicates that the conquest of India was one of the very early ambitions of the Muslims, though it was recognized as a particularly difficult one."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572aafa3111d821400f38cbb",
+   "graded_right": false,
+   "score": 0.4607,
+   "question": "Why did Kerry participate in the protest?",
+   "reference": [
+    "for peace and justice, and to try and make this country wake up once and for all"
+   ],
+   "answer": "to dramatize their opposition to the war",
+   "passage": [
+    "The day after this testimony, Kerry participated in a demonstration with thousands of other veterans in which he and other Vietnam War veterans threw their medals and service ribbons over a fence erected at the front steps of the United States Capitol building to dramatize their opposition to the war.",
+    "As Kerry threw his decorations over the fence, his statement was: \"I'm not doing this for any violent reasons, but for peace and justice, and to try and make this country wake up once and for all.\""
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57295d68af94a219006aa323",
+   "graded_right": false,
+   "score": 0.3354,
+   "question": "Why was the first settlement named Paleapolis?",
+   "reference": [
+    "in order to distinguish it from a second settlement built during the 5th century BC, called Neapolis"
+   ],
+   "answer": "Ancient Greek world for \"old city\"",
+   "passage": [
+    "The first settlement is defined as Paleapolis (Παλεάπολις), the Ancient Greek world for \"old city\", in order to distinguish it from a second settlement built during the 5th century BC, called Neapolis (Νεάπολις), \"new city\"."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5733f8154776f419006615ed",
+   "graded_right": true,
+   "score": 0.4471,
+   "question": "How large is Punjab compared to the other three provinces?",
+   "reference": [
+    "second largest"
+   ],
+   "answer": "second largest",
+   "passage": [
+    "Punjab is Pakistan's second largest province in terms of land area at 205,344 km2 (79,284 sq mi), after Balochistan, and is located at the north western edge of the geologic Indian plate in South Asia."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57266ea5dd62a815002e849a",
+   "graded_right": true,
+   "score": 0.1739,
+   "question": "Dead animals that died as a result of natural causes or non-fatal injuries are called?",
+   "reference": [
+    "carrion"
+   ],
+   "answer": "carrion",
+   "passage": [
+    "Scavenging of carrion provides a significant part of the diet of some of the most fearsome predators."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570d965afed7b91900d4624f",
+   "graded_right": false,
+   "score": 0.1589,
+   "question": "Did they crash into the eastern or wester part of the Pentagon.",
+   "reference": [
+    "west"
+   ],
+   "answer": "western side",
+   "passage": [
+    "On September 11, 2001, 53 Army civilians (47 employees and six contractors) and 22 soldiers were among the 125 victims killed in the Pentagon in a terrorist attack when American Airlines Flight 77 commandeered by five Al-Qaeda hijackers slammed into the western side of the building, as part of the September 11 attacks."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57096e1c200fba1400367fd4",
+   "graded_right": true,
+   "score": 0.3382,
+   "question": "No single house is without?",
+   "reference": [
+    "a toilet"
+   ],
+   "answer": "a toilet",
+   "passage": [
+    "However, the state has achieved 100% hygiene and practically no single house is without a toilet."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5726338138643c19005ad2eb",
+   "graded_right": false,
+   "score": 0.2983,
+   "question": "How do many U.S. states handle wrestling?",
+   "reference": [
+    "many U.S. states still regulate professional wrestling as they do other professional competitive sports"
+   ],
+   "answer": "through the New York State Athletic Commission (SAC)",
+   "passage": [
+    "For example, New York State still regulates \"professional wrestling\" through the New York State Athletic Commission (SAC)."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:5727b97a4b864d1900163b86",
+   "graded_right": false,
+   "score": 0.2982,
+   "question": "How far east of Chengdu is CETDZ?",
+   "reference": [
+    "8.5 mi"
+   ],
+   "answer": "13.6 km",
+   "passage": [
+    "Chengdu Economic and Technological Development Zone (CETDZ) lies 13.6 km (8.5 mi) east of Chengdu, the capital city of Sichuan Province and the hub of transportation and communication in southwest China."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5728171d3acd2414000df44b",
+   "graded_right": true,
+   "score": 0.2835,
+   "question": "Why was Albert the heir presumptive to the throne?",
+   "reference": [
+    "Edward was unmarried and had no children"
+   ],
+   "answer": "unmarried and had no children",
+   "passage": [
+    "As Edward was unmarried and had no children, Albert was the heir presumptive to the throne."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572f6b14a23a5019007fc5f5",
+   "graded_right": false,
+   "score": 0.3223,
+   "question": "How fast can Ultra Speed+ CDs write?",
+   "reference": [
+    "32x"
+   ],
+   "answer": "32x write speed",
+   "passage": [
+    "Higher speed CD-RW discs, Ultra Speed (16x to 24x write speed) and Ultra Speed+ (32x write speed) are now available."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57062e7e52bb89140068993f",
+   "graded_right": true,
+   "score": 0.1828,
+   "question": "How did people come into possession of MP3s?",
+   "reference": [
+    "ripped from CDs"
+   ],
+   "answer": "ripped from CDs",
+   "passage": [
+    "The small size of MP3 files enabled widespread peer-to-peer file sharing of music ripped from CDs, which would have previously been nearly impossible."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56f8752baef23719006260b8",
+   "graded_right": false,
+   "score": 0.3752,
+   "question": "How far does the Alps range stretch?",
+   "reference": [
+    "the Mediterranean Sea north above the Po basin, extending through France from Grenoble, eastward through mid and southern Switzerland"
+   ],
+   "answer": "800 km",
+   "passage": [
+    "The Alps are a crescent shaped geographic feature of central Europe that ranges in a 800 km (500 mi) arc from east to west and is 200 km (120 mi) in width.",
+    "The range stretches from the Mediterranean Sea north above the Po basin, extending through France from Grenoble, eastward through mid and southern Switzerland."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57282fa44b864d1900164695",
+   "graded_right": false,
+   "score": 0.4158,
+   "question": "How did Amer react to being confronted about planning a coup?",
+   "reference": [
+    "suicide"
+   ],
+   "answer": "denied",
+   "passage": [
+    "Nasser confronted Amer about the coup plot, which he denied before being arrested by Mohieddin.",
+    "Amer committed suicide on 14 September."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570e83490b85d914000d7f6f",
+   "graded_right": true,
+   "score": 0.1429,
+   "question": "Has Melbourne's air quality improved or declined since the 1980s?",
+   "reference": [
+    "improved significantly"
+   ],
+   "answer": "improved significantly",
+   "passage": [
+    "Melbourne's air quality is generally good and has improved significantly since the 1980s."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:572eb63603f989190075697f",
+   "graded_right": true,
+   "score": 0.4501,
+   "question": "Why is this exemption provision often considered a nonfactor?",
+   "reference": [
+    "few consultations result in jeopardy opinions"
+   ],
+   "answer": "so few consultations result in jeopardy opinions, and those that do almost always result in the identification of reasonable and prudent alternatives to avoid jeopardy",
+   "passage": [
+    "A major reason, of course, is that so few consultations result in jeopardy opinions, and those that do almost always result in the identification of reasonable and prudent alternatives to avoid jeopardy.\""
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:573154ae05b4da19006bd04a",
+   "graded_right": false,
+   "score": 0.2115,
+   "question": "How did Mark Anthony's love die?",
+   "reference": [
+    "suicide"
+   ],
+   "answer": "from a self-inflicted stab wound",
+   "passage": [
+    "The last ruler from the Ptolemaic line was Cleopatra VII, who committed suicide following the burial of her lover Mark Antony who had died in her arms (from a self-inflicted stab wound), after Octavian had captured Alexandria and her mercenary forces had fled."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5719cf3610f8ca1400304e72",
+   "graded_right": false,
+   "score": 0.4376,
+   "question": "How did Seattle celebrate its economic rise in 1962?",
+   "reference": [
+    "1962 World's Fair"
+   ],
+   "answer": "The Century 21 Exposition",
+   "passage": [
+    "Seattle celebrated its restored prosperity and made a bid for world recognition with the Century 21 Exposition, the 1962 World's Fair."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:570b5245ec8fbc190045b980",
+   "graded_right": false,
+   "score": 0.3589,
+   "question": "How did the United States initially deal with this problem?",
+   "reference": [
+    "The U.S. paid protection money until 1801"
+   ],
+   "answer": "paying protection money",
+   "passage": [
+    "paid protection money until 1801, when President Thomas Jefferson refused to pay and sent in the Navy to challenge the Barbary States, the First Barbary War followed."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57280c4bff5b5019007d9bb3",
+   "graded_right": true,
+   "score": 0.3007,
+   "question": "Why didn't LaserDisk gain popularity in North America?",
+   "reference": [
+    "high costs for the players and video titles themselves and the inability to record TV programming"
+   ],
+   "answer": "high costs for the players and video titles themselves and the inability to record TV programming",
+   "passage": [
+    "Although the format was capable of offering higher-quality video and audio than its consumer rivals, the VHS and Betamax videocassette systems, LaserDisc never managed to gain widespread use in North America, largely due to high costs for the players and video titles themselves and the inability to record TV programming."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:571ae05d9499d21900609b84",
+   "graded_right": true,
+   "score": 0.395,
+   "question": "Were the people glad to have him home?",
+   "reference": [
+    "enthusiastic demonstrations"
+   ],
+   "answer": "enthusiastic demonstrations",
+   "passage": [
+    "After the death of the replacement bishop Gregory in 345, Constans used his influence to allow Athanasius to return to Alexandria in October 345, amidst the enthusiastic demonstrations of the populace."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57274c69f1498d1400e8f5f0",
+   "graded_right": true,
+   "score": 0.2669,
+   "question": "Why would Italian Americans want to get themselves designated as members of a preferred group?",
+   "reference": [
+    "to take advantage of group preference policies"
+   ],
+   "answer": "to take advantage of group preference policies",
+   "passage": [
+    "Libertarian economist Thomas Sowell wrote in his book, Affirmative Action Around the World: An Empirical Study, that affirmative action policies encourage non-preferred groups to designate themselves as members of preferred groups [i.e., primary beneficiaries of affirmative action] to take advantage of group preference policies."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5734203ed058e614000b6984",
+   "graded_right": true,
+   "score": 0.4049,
+   "question": "How can some viruses main a persistent infection?",
+   "reference": [
+    "by infecting different cells of the body"
+   ],
+   "answer": "infecting different cells of the body",
+   "passage": [
+    "There are some viruses that can maintain a persistent infection by infecting different cells of the body."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56e7af6400c9c71400d774e2",
+   "graded_right": false,
+   "score": 0.3075,
+   "question": "Does Nanjing have a long or short tradition of culture?",
+   "reference": [
+    "a long cultural tradition"
+   ],
+   "answer": "long",
+   "passage": [
+    "Today, with a long cultural tradition and strong support from local educational institutions, Nanjing is commonly viewed as a “city of culture” and one of the more pleasant cities to live in China."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:570e6b5f0b85d914000d7ec2",
+   "graded_right": true,
+   "score": 0.229,
+   "question": "Is Melbourne known for changeable or steady weather patterns?",
+   "reference": [
+    "changeable"
+   ],
+   "answer": "changeable",
+   "passage": [
+    "Melbourne has a temperate oceanic climate (Köppen climate classification Cfb) and is well known for its changeable weather conditions."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57314fb0497a881900248daf",
+   "graded_right": true,
+   "score": 0.0542,
+   "question": "How early did the relationship begin between the Pecheneg and the Rus?",
+   "reference": [
+    "9th century"
+   ],
+   "answer": "From the 9th century",
+   "passage": [
+    "From the 9th century, the Pecheneg nomads began an uneasy relationship with Kievan Rus′."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56bfaa11a10cfb1400551218",
+   "graded_right": false,
+   "score": 0.3871,
+   "question": "How did Beyonce deal with the miscarriage of her child?",
+   "reference": [
+    "wrote music"
+   ],
+   "answer": "suffered a miscarriage in 2010 or 2011, describing it as \"the saddest thing\" she had ever endured",
+   "passage": [
+    "Beyoncé suffered a miscarriage in 2010 or 2011, describing it as \"the saddest thing\" she had ever endured.",
+    "She returned to the studio and wrote music in order to cope with the loss."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:56d443ef2ccc5a1400d830dd",
+   "graded_right": true,
+   "score": 0.1661,
+   "question": "How old was Beyoncé when she won a school talent show?",
+   "reference": [
+    "seven"
+   ],
+   "answer": "seven",
+   "passage": [
+    "Beyoncé's interest in music and performing continued after winning a school talent show at age seven, singing John Lennon's \"Imagine\" to beat 15/16-year-olds."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57336c1cd058e614000b5ac2",
+   "graded_right": false,
+   "score": 0.238,
+   "question": "How does the determination between Patois and Creole French usually determined?",
+   "reference": [
+    "racially"
+   ],
+   "answer": "geographically",
+   "passage": [
+    "Unlike other populations in the Caribbean, language preference between the Créole and Patois is geographically, and not racially, determined.[page needed]"
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5726f69df1498d1400e8f11a",
+   "graded_right": true,
+   "score": 0.1101,
+   "question": "Why were naval skirmishes not really seen in the Korean War?",
+   "reference": [
+    "neither Korea had a significant navy"
+   ],
+   "answer": "neither Korea had a significant navy",
+   "passage": [
+    "Because neither Korea had a significant navy, the Korean War featured few naval battles."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:572862bf4b864d190016496a",
+   "graded_right": false,
+   "score": 0.3599,
+   "question": "Was a law enacted in 1991 allowing corporations to sell land holdings or was it repealed?",
+   "reference": [
+    "repealed before they could take effect"
+   ],
+   "answer": "repealed",
+   "passage": [
+    "Provisions of ANCSA allowing the corporations' land holdings to be sold on the open market starting in 1991 were repealed before they could take effect."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:57303211b2c2fd1400568a41",
+   "graded_right": true,
+   "score": 0.2701,
+   "question": "Why did the King of England have issues with parliment in the 17th century?",
+   "reference": [
+    "his policy of tolerance towards Catholicism"
+   ],
+   "answer": "over his policy of tolerance towards Catholicism",
+   "passage": [
+    "A prime issue was, inter alia, over his policy of tolerance towards Catholicism."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:56e1657ee3433e1400422e80",
+   "graded_right": false,
+   "score": 0.367,
+   "question": "In square kilometers, how large was the lot Universal sold to MCA?",
+   "reference": [
+    "1.5"
+   ],
+   "answer": "360",
+   "passage": [
+    "After a period of complete shutdown, a moribund Universal agreed to sell its 360-acre (1.5 km²) studio lot to MCA in 1958, for $11 million, renamed Revue Studios."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh2:571a076110f8ca1400304edf",
+   "graded_right": false,
+   "score": 0.2235,
+   "question": "How does the Port of Seattle container capability rank as compared to others in the US?",
+   "reference": [
+    "8th largest port"
+   ],
+   "answer": "8th",
+   "passage": [
+    "The Port of Seattle, which also operates Seattle–Tacoma International Airport, is a major gateway for trade with Asia and cruises to Alaska, and is the 8th largest port in the United States in terms of container capacity."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:57277938dd62a815002e9dde",
+   "graded_right": false,
+   "score": 0.4631,
+   "question": "Does everyone agree with the content of the letter?",
+   "reference": [
+    "others place less value in the letter"
+   ],
+   "answer": "Some scholars see little doubt that the reference to the execution of the \"king of the Jews\" is about the crucifixion of Jesus, while others place less",
+   "passage": [
+    "Some scholars see little doubt that the reference to the execution of the \"king of the Jews\" is about the crucifixion of Jesus, while others place less value in the letter, given the possible ambiguity in the reference."
+   ]
+  },
+  {
+   "qid": "squad_explain_fresh:5727de8b4b864d1900163ee8",
+   "graded_right": false,
+   "score": 0.4696,
+   "question": "Why did the cab operators not like the tracks?",
+   "reference": [
+    "protruded from the road surface"
+   ],
+   "answer": "because of objections from cab operators to the type of tracks which – although they were laid to the Irish national railway gauge of 5 ft 3in – protr",
+   "passage": [
+    "However, the company ceased trading in 1875 after Cork Corporation refused permission to extend the line, mainly because of objections from cab operators to the type of tracks which – although they were laid to the Irish national railway gauge of 5 ft 3in – protruded from the road surface.[citation needed]"
+   ]
+  }
+ ]
+}

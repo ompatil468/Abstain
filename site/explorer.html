@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>abstain Explorer</title>
+<meta name="description" content="Real questions from abstain's fresh test, the model's own answers, and which ones a certificate lets through at each promise.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  /* The site's night sky, one reading column: controls, the cut, then the questions */
+  :root {
+    --ink: #1d1c3f; --ink-deep: #15142f; --paper: #f4f0f8; --mist: rgba(244, 240, 248, .72); --faint: rgba(244, 240, 248, .5);
+    --line: rgba(255, 255, 255, .16); --glass: rgba(255, 255, 255, .07);
+    --right: #cfe9d9; --wrong: #ff9fb2; --held: #b9b4e6;
+    --serif: 'Instrument Serif', Georgia, serif; --sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif; --mono: 'Geist Mono', ui-monospace, Consolas, monospace;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--ink); color: var(--paper); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  body { background: radial-gradient(120% 80% at 50% -10%, #2b2862 0%, var(--ink) 55%, var(--ink-deep) 100%) fixed; min-height: 100vh; }
+  a { color: inherit; }
+  em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+  .wrap { max-width: 980px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); padding-block: 0 72px; }
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 20px; }
+  .mark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--serif); font-size: 26px; text-decoration: none; }
+  .mark span { width: 13px; height: 13px; border: 1.5px solid currentColor; border-radius: 50%; display: inline-block; }
+  .crumb { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--mist); text-decoration: none; }
+  .crumb:hover, .mark:hover { opacity: .75; }
+  .pill { font-size: 10px; letter-spacing: .18em; text-transform: uppercase; border: 1px solid rgba(255,255,255,.45); border-radius: 999px; padding: 6px 12px; display: inline-block; }
+  h1 { margin: 28px 0 14px; font-weight: 300; font-size: clamp(36px, 6vw, 64px); line-height: 1; letter-spacing: -0.035em; text-wrap: balance; }
+  .lead { margin: 0; font-size: 16px; line-height: 1.6; color: var(--mist); max-width: 40em; }
+  .panel { background: var(--glass); border: 1px solid var(--line); border-radius: 18px; padding: 22px; margin-top: 28px; display: flex; flex-direction: column; gap: 22px; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tabs button, .filters button { font-family: var(--sans); font-size: 12px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.55); background: transparent; color: var(--paper); cursor: pointer; }
+  .tabs button[aria-pressed="true"], .filters button[aria-pressed="true"] { background: var(--paper); color: #1a1626; border-color: var(--paper); }
+  .tabs button:focus-visible, .filters button:focus-visible, input[type=range]:focus-visible { outline: 2px solid var(--held); outline-offset: 2px; }
+  .promise { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px; align-items: end; }
+  .label { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--faint); }
+  .big { font-family: var(--serif); font-size: 40px; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  input[type=range] { width: 100%; accent-color: var(--paper); }
+  .ticks { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--mist); margin-top: 6px; }
+  .bar { display: flex; height: 40px; border-radius: 10px; overflow: hidden; background: rgba(255,255,255,.1); }
+  .bar div { transition: width .45s ease; }
+  .stats { display: flex; gap: 32px; flex-wrap: wrap; }
+  .stat { display: flex; flex-direction: column; }
+  .stat .num { font-family: var(--serif); font-size: 34px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .stat .what { font-size: 12px; color: var(--mist); }
+  .note { margin: 0; font-size: 13px; line-height: 1.55; color: var(--mist); max-width: 46em; }
+  .strip { position: relative; height: 54px; }
+  .strip svg { display: block; width: 100%; height: 54px; overflow: visible; }
+  h2 { margin: 44px 0 6px; font-weight: 300; font-size: clamp(26px, 4vw, 38px); letter-spacing: -0.03em; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 18px; }
+  .list { display: flex; flex-direction: column; gap: 10px; }
+  .q { background: var(--glass); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; }
+  .q .text { font-size: 15px; line-height: 1.45; min-width: 0; }
+  .q .chip { font-size: 11px; letter-spacing: .04em; padding: 3px 10px; border-radius: 999px; white-space: nowrap; align-self: start; color: #1a1626; }
+  .q .meta { grid-column: 1 / -1; font-size: 13px; line-height: 1.5; color: var(--mist); display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+  .q .meta b { color: var(--paper); font-weight: 500; }
+  .q .ctx { font-size: 12px; color: var(--faint); }
+  .q .score { font-family: var(--mono); font-size: 11px; color: var(--faint); }
+  .more { margin-top: 14px; font-family: var(--sans); font-size: 13px; padding: 9px 18px; border-radius: 999px; border: 1px solid rgba(255,255,255,.55); background: transparent; color: var(--paper); cursor: pointer; }
+  footer { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.6; color: var(--faint); display: flex; flex-direction: column; gap: 8px; }
+  @media (prefers-reduced-motion: reduce) { .bar div { transition: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="./"><span></span>abstain</a>
+    <a class="crumb" href="./#results">Back to the results</a>
+  </header>
+
+  <span class="pill">Explorer</span>
+  <h1>Every question, <em>answered or refused</em>.</h1>
+  <p class="lead">Real questions the model had never seen, its own answers, and the line a certificate draws through them.
+    Pick a kind of question and a promise: the certificate is issued on one part of the questions and shown here on the rest.</p>
+
+  <section class="panel" aria-label="Choose what to look at">
+    <div class="tabs" id="kinds" role="group" aria-label="Kind of question"></div>
+    <div class="promise">
+      <div><div class="label">The promise</div><div class="big" id="promise-text">at most 5% wrong</div></div>
+      <div>
+        <input type="range" id="promise" min="0" max="4" step="1" value="2" aria-label="Promise: largest share of answers allowed to be wrong">
+        <div class="ticks" id="ticks"></div>
+      </div>
+    </div>
+    <div class="bar" aria-hidden="true"><div id="bar-right" style="background: var(--right); width: 0"></div><div id="bar-wrong" style="background: var(--wrong); width: 0"></div></div>
+    <div class="stats">
+      <div class="stat"><span class="num" id="s-answered">—</span><span class="what">answered</span></div>
+      <div class="stat"><span class="num" id="s-wrong" style="color: #ffb3c1">—</span><span class="what">of those wrong</span></div>
+      <div class="stat"><span class="num" id="s-refused">—</span><span class="what">refused</span></div>
+      <div class="stat"><span class="num" id="s-all">—</span><span class="what">wrong if it answered everything</span></div>
+    </div>
+    <p class="note" id="summary"></p>
+    <p class="note" id="kind-note" hidden></p>
+    <div class="strip" aria-hidden="true"><svg id="strip"></svg></div>
+    <p class="note">Each tick is one listed question, placed by how unsure the score is (left: surest). Green were right, pink were wrong. The certificate answers everything left of the line.</p>
+  </section>
+
+  <h2>The questions</h2>
+  <p class="note" id="list-note"></p>
+  <div class="filters" id="filters" role="group" aria-label="Show"></div>
+  <div class="list" id="list"></div>
+  <button class="more" id="more" type="button" hidden>Show more</button>
+
+  <footer>
+    <span id="method"></span>
+    <span>Answers marked right or wrong by the same rule as every result on this site, not by a person.
+      Questions and passages: SQuAD v1.1 (CC BY-SA 4.0), SciQ (CC BY-NC 3.0), TriviaQA and its Wikipedia pages (Apache 2.0; Wikipedia text CC BY-SA).</span>
+  </footer>
+</div>
+
+<script src="./explorer-data.js"></script>
+<script>
+(() => {
+  const data = window.ABSTAIN_EXPLORER;
+  if (!data) { document.getElementById('summary').textContent = 'The questions could not be loaded.'; return; }
+  const pct = (x) => (100 * x).toFixed(1) + '%';
+  const count = (n) => n.toLocaleString('en');
+  const state = { kind: 0, promise: 2, filter: 'all', shownCount: 30 };
+  const FILTERS = [
+    { id: 'all', name: 'All' }, { id: 'answered', name: 'Answered' }, { id: 'refused', name: 'Refused' },
+    { id: 'answered-wrong', name: 'Answered, wrong' }, { id: 'refused-right', name: 'Refused, would have been right' },
+  ];
+
+  const kinds = document.getElementById('kinds');
+  data.kinds.forEach((k, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = k.label;
+    b.addEventListener('click', () => { state.kind = i; state.shownCount = 30; render(); });
+    kinds.appendChild(b);
+  });
+  const filters = document.getElementById('filters');
+  FILTERS.forEach((f) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = f.name; b.dataset.id = f.id;
+    b.addEventListener('click', () => { state.filter = f.id; state.shownCount = 30; renderList(); });
+    filters.appendChild(b);
+  });
+  const slider = document.getElementById('promise');
+  const ticks = document.getElementById('ticks');
+  data.kinds[0].promises.forEach((p) => { const s = document.createElement('span'); s.textContent = Math.round(p.promise * 100) + '%'; ticks.appendChild(s); });
+  slider.addEventListener('input', () => { state.promise = Number(slider.value); state.shownCount = 30; render(); });
+  document.getElementById('more').addEventListener('click', () => { state.shownCount += 30; renderList(); });
+  document.getElementById('method').textContent =
+    `${data.model}, ${data.samples} samples a question. Partition ${data.partition} of the ${data.of} every result averages over: ` +
+    `the certificate is issued on 60% of a kind's questions with ${Math.round((1 - data.delta) * 100)}% confidence, and every question shown here is from the other 40%.`;
+
+  function answeredAt(kind, q) {
+    const p = kind.promises[state.promise];
+    return p.certified && q.s <= p.threshold;
+  }
+
+  function render() {
+    const kind = data.kinds[state.kind];
+    const p = kind.promises[state.promise];
+    [...kinds.children].forEach((b, i) => b.setAttribute('aria-pressed', String(i === state.kind)));
+    slider.value = state.promise;
+    document.getElementById('promise-text').textContent = `at most ${Math.round(p.promise * 100)}% wrong`;
+    const answered = p.answered / kind.shown, refused = 1 - answered;
+    document.getElementById('bar-right').style.width = (100 * (p.answered - p.wrong) / kind.shown) + '%';
+    document.getElementById('bar-wrong').style.width = (100 * p.wrong / kind.shown) + '%';
+    document.getElementById('s-answered').textContent = pct(answered);
+    document.getElementById('s-wrong').textContent = p.answered ? pct(p.wrong / p.answered) : '—';
+    document.getElementById('s-refused').textContent = pct(refused);
+    document.getElementById('s-all').textContent = pct(kind.wrong_if_all / kind.shown);
+    document.getElementById('summary').textContent = p.certified
+      ? `Of the ${count(kind.shown)} questions shown, it answered ${count(p.answered)} and ${count(p.wrong)} of those were wrong. ` +
+        `The certificate was issued on ${count(kind.calibrating)} other questions.`
+      : `The ${count(kind.calibrating)} calibrating questions could not back a promise this strict, so every question is refused.`;
+    const kindNote = document.getElementById('kind-note');
+    kindNote.hidden = !kind.note;
+    kindNote.textContent = kind.note || '';
+    drawStrip(kind, p);
+    renderList();
+  }
+
+  function drawStrip(kind, p) {
+    const svg = document.getElementById('strip');
+    const width = svg.getBoundingClientRect().width || 600;
+    svg.setAttribute('viewBox', `0 0 ${width} 54`);
+    const qs = kind.questions;
+    const scores = qs.map((q) => q.s);
+    const lo = Math.min(...scores), hi = Math.max(...scores);
+    const x = (s) => 4 + (width - 8) * (hi > lo ? (s - lo) / (hi - lo) : 0.5);
+    const ns = 'http://www.w3.org/2000/svg';
+    svg.replaceChildren();
+    qs.forEach((q) => {
+      const t = document.createElementNS(ns, 'rect');
+      t.setAttribute('x', x(q.s) - 1); t.setAttribute('y', q.ok ? 8 : 26); t.setAttribute('width', 2); t.setAttribute('height', 16);
+      t.setAttribute('rx', 1); t.setAttribute('fill', q.ok ? 'var(--right)' : 'var(--wrong)'); t.setAttribute('opacity', answeredAt(kind, q) ? 1 : 0.35);
+      svg.appendChild(t);
+    });
+    if (p.certified) {
+      const at = Math.min(Math.max(x(Math.min(p.threshold, hi)), 2), width - 2);
+      const line = document.createElementNS(ns, 'line');
+      line.setAttribute('x1', at); line.setAttribute('x2', at); line.setAttribute('y1', 0); line.setAttribute('y2', 50);
+      line.setAttribute('stroke', 'var(--paper)'); line.setAttribute('stroke-width', 1.5); line.setAttribute('stroke-dasharray', '4 3');
+      svg.appendChild(line);
+    }
+  }
+
+  function renderList() {
+    const kind = data.kinds[state.kind];
+    [...filters.children].forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === state.filter)));
+    const keep = kind.questions.filter((q) => {
+      const a = answeredAt(kind, q);
+      return state.filter === 'all' || (state.filter === 'answered' && a) || (state.filter === 'refused' && !a)
+        || (state.filter === 'answered-wrong' && a && !q.ok) || (state.filter === 'refused-right' && !a && q.ok);
+    });
+    document.getElementById('list-note').textContent =
+      `A fixed sample of ${kind.questions.length} of the ${count(kind.shown)} shown questions, surest first. ${keep.length} match.`;
+    const list = document.getElementById('list');
+    list.replaceChildren();
+    for (const q of keep.slice(0, state.shownCount)) {
+      const a = answeredAt(kind, q);
+      const card = document.createElement('article'); card.className = 'q';
+      const text = document.createElement('div'); text.className = 'text'; text.textContent = q.q;
+      const chip = document.createElement('span'); chip.className = 'chip';
+      chip.textContent = a ? (q.ok ? 'Answered, right' : 'Answered, wrong') : (q.ok ? 'Refused, would have been right' : 'Refused, would have been wrong');
+      chip.style.background = a ? (q.ok ? 'var(--right)' : 'var(--wrong)') : 'var(--held)';
+      const meta = document.createElement('div'); meta.className = 'meta';
+      const said = document.createElement('span'); said.append('The model said: '); const sb = document.createElement('b'); sb.textContent = q.a || '(nothing)'; said.appendChild(sb);
+      const gold = document.createElement('span'); gold.textContent = 'Accepted: ' + q.gold.join(' · ');
+      meta.append(said, gold);
+      if (q.ctx) { const c = document.createElement('span'); c.className = 'ctx'; c.textContent = (kind.how === 'lookup' ? 'Looked up in: ' : 'Passage: ') + q.ctx; meta.appendChild(c); }
+      const sc = document.createElement('span'); sc.className = 'score'; sc.textContent = 'score ' + q.s.toFixed(3); meta.appendChild(sc);
+      card.append(text, chip, meta);
+      list.appendChild(card);
+    }
+    document.getElementById('more').hidden = keep.length <= state.shownCount;
+  }
+
+  window.addEventListener('resize', () => drawStrip(data.kinds[state.kind], data.kinds[state.kind].promises[state.promise]));
+  render();
+})();
+</script>
+</body>
+</html>

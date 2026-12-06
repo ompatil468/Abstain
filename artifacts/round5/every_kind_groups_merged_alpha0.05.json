@@ -1,0 +1,82 @@
+{
+  "scorer": "fused",
+  "alpha": 0.05,
+  "splits": 50,
+  "marginal_certified_rate": 1.0,
+  "overall": {
+    "marginal_coverage": 0.7249793861658268,
+    "marginal_risk": 0.04238514371647195,
+    "grouped_coverage": 0.7057535501603298,
+    "grouped_risk": 0.039165033167603495
+  },
+  "groups": [
+    {
+      "group": "general_passage",
+      "n": 5029,
+      "calibrated_as": "given",
+      "marginal_coverage": 0.7285761060454226,
+      "marginal_risk": 0.025792921245795374,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.8280829868931509,
+      "grouped_risk": 0.04024682482626408
+    },
+    {
+      "group": "science_lookup",
+      "n": 3002,
+      "calibrated_as": "looked_up",
+      "marginal_coverage": 0.7648373271966248,
+      "marginal_risk": 0.060089392783167994,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.6268447646205413,
+      "grouped_risk": 0.0355147645650439
+    },
+    {
+      "group": "general_lookup",
+      "n": 2000,
+      "calibrated_as": "looked_up",
+      "marginal_coverage": 0.5850527052005795,
+      "marginal_risk": 0.06758603022799078,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.4176699805165609,
+      "grouped_risk": 0.04042820405478141
+    },
+    {
+      "group": "science_passage",
+      "n": 883,
+      "calibrated_as": "given",
+      "marginal_coverage": 0.8876770214709914,
+      "marginal_risk": 0.030556449018977163,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.9305047967108269,
+      "grouped_risk": 0.040748695918993556
+    }
+  ],
+  "policy_groups": [
+    {
+      "group": "given",
+      "n": 5912,
+      "members": [
+        "general_passage",
+        "science_passage"
+      ],
+      "marginal_coverage": 0.7521280822323096,
+      "marginal_risk": 0.026625157345801113,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.8432446597181718,
+      "grouped_risk": 0.04032880557365546
+    },
+    {
+      "group": "looked_up",
+      "n": 5002,
+      "members": [
+        "general_lookup",
+        "science_lookup"
+      ],
+      "marginal_coverage": 0.6928630713692863,
+      "marginal_risk": 0.06262358018098634,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.5431045689543105,
+      "grouped_risk": 0.037027489827106845
+    }
+  ]
+}

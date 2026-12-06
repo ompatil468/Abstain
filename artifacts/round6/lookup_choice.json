@@ -1,0 +1,25 @@
+{
+  "rule": "one passage unless two contain an accepted answer for 5% more of the training questions; three only if they add a further 5% over two",
+  "training_questions": 1000,
+  "contains_an_accepted_answer": {
+    "1": 0.556,
+    "2": 0.677,
+    "3": 0.743
+  },
+  "mean_words_handed_over": {
+    "1": 86.3,
+    "2": 171.9,
+    "3": 258.4
+  },
+  "best_passage_from_an_own_page": 0.73,
+  "chosen": 3,
+  "corpus": {
+    "pages": 10033,
+    "passages": 438718,
+    "passage_words": 100,
+    "median_words": 89,
+    "longest": 117,
+    "distinct_words": 419602,
+    "build_seconds": 40
+  }
+}

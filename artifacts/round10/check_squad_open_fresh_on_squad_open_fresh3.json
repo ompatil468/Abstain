@@ -1,0 +1,20 @@
+{
+  "certificate": "squad_open_fresh.calib.json",
+  "grader": "short_answer",
+  "scorer": "fused",
+  "threshold": 0.6932589973167694,
+  "alpha": 0.05,
+  "n_calibration": 7029,
+  "store": "squad_open_fresh3",
+  "n": 3000,
+  "base_error": 0.14233333333333334,
+  "answered": 2539,
+  "errors": 193,
+  "coverage": 0.8463333333333334,
+  "risk": 0.07601417881055533,
+  "risk_upper_95": 0.0852304424392183,
+  "p_value_risk_above_alpha": 1.2162021937015836e-08,
+  "verdict": "REFUTED",
+  "wrong_blocked": 0.5480093676814989,
+  "right_kept": 0.9117761368052857
+}

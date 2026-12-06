@@ -1,0 +1,20 @@
+{
+  "articles_file": "train-00000-of-00041.parquet",
+  "passages": 1323839,
+  "shards": 21,
+  "postings": 67187892,
+  "bytes_on_disk": 261382390,
+  "bytes_per_posting": 3.890319851082692,
+  "build_seconds": {
+    "in_memory": 137.22151569999914,
+    "on_disk": 116.13595499999974
+  },
+  "questions": 1000,
+  "different": 0,
+  "of_which_near_ties": 0,
+  "differences": [],
+  "ms_per_question": {
+    "in_memory": 61.21302639996429,
+    "on_disk": 56.284228599975904
+  }
+}

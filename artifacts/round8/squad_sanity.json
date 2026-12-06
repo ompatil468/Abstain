@@ -1,0 +1,36 @@
+{
+  "squad": {
+    "questions": 1000,
+    "share_with_own_in_dump": 0.551,
+    "own_in_dump": {
+      "questions": 551,
+      "has_answer_keyword": 0.2958257713248639,
+      "has_answer_both": 0.32667876588021777,
+      "among_50": 0.6406533575317604,
+      "answer_in_own": 0.8058076225045372
+    },
+    "own_missing": {
+      "questions": 449,
+      "has_answer_keyword": 0.1514476614699332,
+      "has_answer_both": 0.18262806236080179
+    }
+  },
+  "trivia": {
+    "questions": 1000,
+    "share_with_own_in_dump": 0.816,
+    "own_in_dump": {
+      "questions": 816,
+      "has_answer_keyword": 0.7475490196078431,
+      "has_answer_both": 0.7818627450980392,
+      "among_50": 0.8382352941176471,
+      "answer_in_own": 0.9632352941176471
+    },
+    "own_missing": {
+      "questions": 184,
+      "has_answer_keyword": 0.625,
+      "has_answer_both": 0.6902173913043478
+    }
+  },
+  "titles_named": 1993,
+  "titles_found": 1320
+}

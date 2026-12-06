@@ -1,0 +1,31 @@
+{
+  "model": "models/Qwen2.5-3B-Instruct",
+  "quantize": "4bit",
+  "load_seconds": 23.60970425605774,
+  "weights_bytes": 2010079744,
+  "stores": {
+    "squad_open_train": {
+      "generated": 100,
+      "failed": 0,
+      "seconds": 231.85163164138794,
+      "paused_seconds": 126.46881628036499
+    },
+    "sciq_open_train": {
+      "generated": 100,
+      "failed": 0,
+      "seconds": 222.53881239891052,
+      "paused_seconds": 131.49768733978271
+    },
+    "trivia_enwiki_train": {
+      "generated": 100,
+      "failed": 0,
+      "seconds": 258.6361951828003,
+      "paused_seconds": 136.58796906471252
+    }
+  },
+  "peak_temp": 82.0,
+  "pauses": 73,
+  "paused_seconds": 394.55447268486023,
+  "peak_vram_bytes": 2576046592,
+  "oom_retries": 0
+}

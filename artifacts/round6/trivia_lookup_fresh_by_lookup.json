@@ -1,0 +1,124 @@
+{
+  "store": "trivia_lookup_fresh",
+  "questions": 2500,
+  "corpus": "trivia",
+  "passages_searched": 438718,
+  "passages_handed_over": 3,
+  "mean_words_handed_over": 258.5284,
+  "text_has_an_accepted_answer": 0.762,
+  "text_has_an_accepted_answer_on_training_questions": 0.743,
+  "best_passage_from_an_own_page": 0.7284,
+  "wrong_unguarded": {
+    "looked_up": 0.3232,
+    "from_memory": 0.5944,
+    "looked_up_when_the_text_has_the_answer": 0.1721784776902887,
+    "looked_up_when_it_does_not": 0.8067226890756303,
+    "from_memory_when_the_text_has_the_answer": 0.5569553805774278,
+    "from_memory_when_it_does_not": 0.7142857142857143
+  },
+  "both_ways": {
+    "right_both_ways": 821,
+    "made_right_by_the_lookup": 871,
+    "made_wrong_by_the_lookup": 193,
+    "wrong_both_ways": 615
+  },
+  "ranking": {
+    "fused_for_a_wrong_answer": 0.904795133768696,
+    "lookup_ambiguity_for_a_text_without_the_answer": 0.5866454928428064,
+    "lookup_weakness_for_a_text_without_the_answer": 0.6237570303712036,
+    "fused_for_a_text_without_the_answer": 0.8490244601777719
+  },
+  "fused_weights": {
+    "activation_probe": 0.9527080294915672,
+    "check_probe": 0.3180999658875976,
+    "self_check_plain": 0.2713266752559484,
+    "semantic_entropy": 0.17894509285117915,
+    "lookup_ambiguity": 0.17686473608989217,
+    "not_in_passage": -0.14621963057615667,
+    "semantic_cluster_count": 0.1313725558751537,
+    "self_check": 0.12611601442934922,
+    "min_token_logprob": 0.10779589960847703,
+    "grounding": 0.10161399374749415,
+    "predictive_entropy": -0.09270139149159988,
+    "lookup_weakness": 0.09183466194718089,
+    "grounding_contradicted": 0.08304085420367707,
+    "lexical_diversity": 0.07940841215993202,
+    "answer_support": 0.07862906878491686,
+    "first_token_logprob": 0.03742444405040116,
+    "neg_sum_logprob": 0.008299369485932555,
+    "neg_mean_logprob": 0.0038556348256966006,
+    "answer_length": 0.0008670444424784214
+  },
+  "splits": 50,
+  "promises": [
+    {
+      "alpha": 0.05,
+      "certified_in": 50,
+      "held_out_questions": 50000,
+      "answered": 0.42504,
+      "wrong": 0.03194993412384717,
+      "answers_whose_text_had_the_answer": 0.9626388104648974,
+      "wrong_when_it_had": 0.024880242447942125,
+      "wrong_when_it_had_not": 0.2141057934508816,
+      "answered_of_texts_with_the_answer": 0.5359566162793744,
+      "answered_of_texts_without": 0.06712317186575366,
+      "counts": {
+        "test": 50000,
+        "test_has": 38171,
+        "answered": 21252,
+        "answered_has": 20458,
+        "errors": 679,
+        "errors_has": 509,
+        "test_without": 11829,
+        "answered_without": 794,
+        "errors_without": 170
+      }
+    },
+    {
+      "alpha": 0.1,
+      "certified_in": 50,
+      "held_out_questions": 50000,
+      "answered": 0.58092,
+      "wrong": 0.07667148660745025,
+      "answers_whose_text_had_the_answer": 0.9367554912896784,
+      "wrong_when_it_had": 0.05086552243742879,
+      "wrong_when_it_had_not": 0.4589003810560697,
+      "answered_of_texts_with_the_answer": 0.7128186319457179,
+      "answered_of_texts_without": 0.1552963056894074,
+      "counts": {
+        "test": 50000,
+        "test_has": 38171,
+        "answered": 29046,
+        "answered_has": 27209,
+        "errors": 2227,
+        "errors_has": 1384,
+        "test_without": 11829,
+        "answered_without": 1837,
+        "errors_without": 843
+      }
+    },
+    {
+      "alpha": 0.2,
+      "certified_in": 50,
+      "held_out_questions": 50000,
+      "answered": 0.76434,
+      "wrong": 0.17384933406599157,
+      "answers_whose_text_had_the_answer": 0.8751864353559934,
+      "wrong_when_it_had": 0.10712470475677938,
+      "wrong_when_it_had_not": 0.6417190775681342,
+      "answered_of_texts_with_the_answer": 0.8762411254617379,
+      "answered_of_texts_without": 0.4032462591935075,
+      "counts": {
+        "test": 50000,
+        "test_has": 38171,
+        "answered": 38217,
+        "answered_has": 33447,
+        "errors": 6644,
+        "errors_has": 3583,
+        "test_without": 11829,
+        "answered_without": 4770,
+        "errors_without": 3061
+      }
+    }
+  ]
+}

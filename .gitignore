@@ -1,0 +1,33 @@
+# model weights are fetched, not versioned
+models/
+
+# question sets and stored answers are large and reproducible; certificates, figures and reports are kept
+data/
+artifacts/**/*.jsonl
+artifacts/**/*.out
+artifacts/**/*.log
+artifacts/**/*.lock
+artifacts/**/*.pid
+artifacts/**/*.csv
+artifacts/**/*.tmp
+artifacts/**/clusters.*.json
+artifacts/**/grounding.*.json
+artifacts/**/*.setup.json
+artifacts/watchdog*
+artifacts/office*
+artifacts/_old/
+artifacts/_*
+
+# private working files of the author's machine
+office/
+video/
+build/
+site/design-export/
+site/dist/
+site/vendor/
+.wrangler/
+.venv*/
+
+__pycache__/
+*.egg-info/
+.pytest_cache/

@@ -1,0 +1,93 @@
+{
+  "scorer": "fused",
+  "alpha": 0.05,
+  "splits": 50,
+  "marginal_certified_rate": 1.0,
+  "overall": {
+    "marginal_coverage": 0.6808945210585166,
+    "marginal_risk": 0.04356703378511528,
+    "grouped_coverage": 0.658386134923593,
+    "grouped_risk": 0.04022191400832178
+  },
+  "groups": [
+    {
+      "group": "general_passage",
+      "n": 5029,
+      "calibrated_as": "given",
+      "marginal_coverage": 0.7278788541221594,
+      "marginal_risk": 0.025350497590542368,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.8287641967825594,
+      "grouped_risk": 0.04015298659568856
+    },
+    {
+      "group": "science_lookup",
+      "n": 3002,
+      "calibrated_as": "looked_up",
+      "marginal_coverage": 0.7687398198317987,
+      "marginal_risk": 0.058008302343682434,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.6817305454908088,
+      "grouped_risk": 0.04129994880171636
+    },
+    {
+      "group": "quiz_lookup",
+      "n": 2500,
+      "calibrated_as": "looked_up",
+      "marginal_coverage": 0.4767636842735657,
+      "marginal_risk": 0.05166855085207051,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.34185730826047034,
+      "grouped_risk": 0.030014598540145987
+    },
+    {
+      "group": "general_lookup",
+      "n": 2000,
+      "calibrated_as": "looked_up",
+      "marginal_coverage": 0.5941088367448827,
+      "marginal_risk": 0.07004201680672269,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.47014478282576133,
+      "grouped_risk": 0.045396623128384835
+    },
+    {
+      "group": "science_passage",
+      "n": 883,
+      "calibrated_as": "given",
+      "marginal_coverage": 0.8936047517444208,
+      "marginal_risk": 0.0334279814145586,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.937835188282106,
+      "grouped_risk": 0.04261206419479801
+    }
+  ],
+  "policy_groups": [
+    {
+      "group": "looked_up",
+      "n": 7502,
+      "members": [
+        "general_lookup",
+        "quiz_lookup",
+        "science_lookup"
+      ],
+      "marginal_coverage": 0.6249002128791911,
+      "marginal_risk": 0.05944536115398946,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.5120808940926025,
+      "grouped_risk": 0.039791623363126166
+    },
+    {
+      "group": "given",
+      "n": 5912,
+      "members": [
+        "general_passage",
+        "science_passage"
+      ],
+      "marginal_coverage": 0.7522376674012544,
+      "marginal_risk": 0.02676086491115393,
+      "grouped_certified_rate": 1.0,
+      "grouped_coverage": 0.8447957280895066,
+      "grouped_risk": 0.04055423451624878
+    }
+  ]
+}

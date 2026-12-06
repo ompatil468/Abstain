@@ -1,0 +1,42 @@
+{
+  "questions": 300,
+  "1.5b_reproduces_stored_answers": 1.0,
+  "1.5b": {
+    "wrong": 0.18666666666666668,
+    "wrong_by_store": {
+      "squad_open_train": 0.12,
+      "sciq_open_train": 0.08,
+      "trivia_enwiki_train": 0.36
+    },
+    "seconds_per_question": 0.6837446602185567,
+    "peak_temp": 80.0,
+    "peak_vram_gb": 3.1186156272888184,
+    "weights_gb": 2.875392436981201,
+    "oom_retries": 0,
+    "auroc_plain_self_check": 0.8030957259953161,
+    "auroc_mean_logprob": 0.7008196721311475
+  },
+  "3b": {
+    "wrong": 0.19333333333333333,
+    "wrong_by_store": {
+      "squad_open_train": 0.11,
+      "sciq_open_train": 0.1,
+      "trivia_enwiki_train": 0.37
+    },
+    "seconds_per_question": 1.061573888460795,
+    "peak_temp": 82.0,
+    "peak_vram_gb": 2.399130344390869,
+    "weights_gb": 1.872032642364502,
+    "oom_retries": 0,
+    "auroc_plain_self_check": 0.8062125961812482,
+    "auroc_mean_logprob": 0.7274152180108294
+  },
+  "verdict": {
+    "error_gain": -0.006666666666666654,
+    "only_3b_right": 12,
+    "only_1.5b_right": 14,
+    "mcnemar_p": 0.8450189828872681,
+    "slowdown": 1.5525881958938683,
+    "qualifies": false
+  }
+}

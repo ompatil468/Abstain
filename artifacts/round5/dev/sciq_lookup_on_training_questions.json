@@ -1,0 +1,9 @@
+{
+ "questions": 1000,
+ "with_a_support_paragraph": 906,
+ "paragraphs": 12241,
+ "own_paragraph_first": 0.65,
+ "own_paragraph_first_of_those_that_have_one": 0.717439293598234,
+ "returned_paragraph_contains_the_answer": 0.764,
+ "contains_the_answer_when_not_the_own_paragraph": 0.48
+}

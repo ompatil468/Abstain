@@ -1,0 +1,177 @@
+{
+  "kind": "science",
+  "rule": "always give the looked-up answer; where the from-memory answer to the same question agrees with it (the frozen grading rule, each answer as the other's reference), multiply its fused score by the from-memory answer's fused score; otherwise leave its score as it is",
+  "questions": 3002,
+  "stores": {
+    "from_memory": "sciq_fresh",
+    "from_memory_score_fitted_on": "sciq_train",
+    "looked_up": "sciq_lookup_fresh",
+    "looked_up_score_fitted_on": "sciq_lookup_train"
+  },
+  "wrong_unguarded": 0.20919387075283144,
+  "the_two_answers_agree": {
+    "share": 0.4660226515656229,
+    "answers": 1399,
+    "wrong_when_they_agree": 0.056468906361686916,
+    "wrong_when_they_do_not": 0.3424828446662508,
+    "agreeing_and_wrong": 79,
+    "from_memory_answer_wrong_when_they_agree": 0.06790564689063616,
+    "the_text_is_marked_by": "has_answer",
+    "share_when_the_text_is_marked": 0.5320154705629566,
+    "share_when_it_is_not": 0.23851851851851852
+  },
+  "ranking": {
+    "looked_up": 0.9284210851099223,
+    "looked_up_and_trusted_more_where_memory_agrees": 0.9345637989042654
+  },
+  "splits": 50,
+  "method": "fallback",
+  "delta": 0.05,
+  "calibration_share": 0.6,
+  "promises": {
+    "looked_up": [
+      {
+        "alpha": 0.03,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.4948542880932557,
+        "test_risk": 0.016634462881113005,
+        "worst_test_risk": 0.033967391304347824,
+        "oracle_coverage": 0.643880099916736,
+        "answered_of_the_subset": 0.07242401779095627,
+        "wrong_in_the_subset": 0.3142272262026612
+      },
+      {
+        "alpha": 0.05,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.6696253122398003,
+        "test_risk": 0.03404125001713651,
+        "worst_test_risk": 0.04988399071925754,
+        "oracle_coverage": 0.741548709408826,
+        "answered_of_the_subset": 0.17894736842105263,
+        "wrong_in_the_subset": 0.3744821872410936
+      },
+      {
+        "alpha": 0.075,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.7563863447127394,
+        "test_risk": 0.055747846861647236,
+        "worst_test_risk": 0.07955801104972375,
+        "oracle_coverage": 0.8032805995004165,
+        "answered_of_the_subset": 0.2819125277983692,
+        "wrong_in_the_subset": 0.4364975019721273
+      },
+      {
+        "alpha": 0.1,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.8077435470441299,
+        "test_risk": 0.0766262348728133,
+        "worst_test_risk": 0.11650485436893204,
+        "oracle_coverage": 0.8510741049125728,
+        "answered_of_the_subset": 0.3690882134914752,
+        "wrong_in_the_subset": 0.5139586262301667
+      },
+      {
+        "alpha": 0.15,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.884113238967527,
+        "test_risk": 0.12052279920296759,
+        "worst_test_risk": 0.1539855072463768,
+        "oracle_coverage": 0.9258451290591175,
+        "answered_of_the_subset": 0.572646404744255,
+        "wrong_in_the_subset": 0.5967637540453075
+      },
+      {
+        "alpha": 0.2,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.9455953372189841,
+        "test_risk": 0.16530078888884941,
+        "worst_test_risk": 0.20539599651871193,
+        "oracle_coverage": 0.9886761032472939,
+        "answered_of_the_subset": 0.7783543365455893,
+        "wrong_in_the_subset": 0.6776190476190476
+      },
+      {
+        "alpha": 0.3,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.9993838467943381,
+        "test_risk": 0.20633879329296353,
+        "worst_test_risk": 0.23813488759367193,
+        "oracle_coverage": 1.0,
+        "answered_of_the_subset": 0.9972572275759822,
+        "wrong_in_the_subset": 0.7372333308555713
+      }
+    ],
+    "looked_up_and_trusted_more_where_memory_agrees": [
+      {
+        "alpha": 0.03,
+        "certified_rate": 0.84,
+        "certified_coverage": 0.37390507910074944,
+        "test_risk": 0.017665495288183723,
+        "worst_test_risk": 0.037604456824512536,
+        "oracle_coverage": 0.6470274771024145,
+        "answered_of_the_subset": 0.09369903632320237,
+        "wrong_in_the_subset": 0.189873417721519
+      },
+      {
+        "alpha": 0.05,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.6858451290591173,
+        "test_risk": 0.034935083047831814,
+        "worst_test_risk": 0.05432372505543237,
+        "oracle_coverage": 0.7694754371357202,
+        "answered_of_the_subset": 0.23135656041512231,
+        "wrong_in_the_subset": 0.28804870233899393
+      },
+      {
+        "alpha": 0.075,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.7841631973355537,
+        "test_risk": 0.05533427678782282,
+        "worst_test_risk": 0.08169596690796277,
+        "oracle_coverage": 0.8240466278101581,
+        "answered_of_the_subset": 0.33543365455893254,
+        "wrong_in_the_subset": 0.38607734806629834
+      },
+      {
+        "alpha": 0.1,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.8267277268942547,
+        "test_risk": 0.07648706444986755,
+        "worst_test_risk": 0.111,
+        "oracle_coverage": 0.8635970024979186,
+        "answered_of_the_subset": 0.41697553743513716,
+        "wrong_in_the_subset": 0.4693333333333333
+      },
+      {
+        "alpha": 0.15,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.8916736053288926,
+        "test_risk": 0.1211016863047125,
+        "worst_test_risk": 0.1631336405529954,
+        "oracle_coverage": 0.9288925895087428,
+        "answered_of_the_subset": 0.5945144551519644,
+        "wrong_in_the_subset": 0.5855361596009975
+      },
+      {
+        "alpha": 0.2,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.9484429641965029,
+        "test_risk": 0.16547387855028894,
+        "worst_test_risk": 0.20104895104895104,
+        "oracle_coverage": 0.9892589508742714,
+        "answered_of_the_subset": 0.7877687175685694,
+        "wrong_in_the_subset": 0.6739437282393902
+      },
+      {
+        "alpha": 0.3,
+        "certified_rate": 1.0,
+        "certified_coverage": 0.9993838467943381,
+        "test_risk": 0.20633879329296353,
+        "worst_test_risk": 0.23813488759367193,
+        "oracle_coverage": 1.0,
+        "answered_of_the_subset": 0.9972572275759822,
+        "wrong_in_the_subset": 0.7372333308555713
+      }
+    ]
+  }
+}

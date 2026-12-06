@@ -1,0 +1,63 @@
+{
+  "articles": 48,
+  "rows": [
+    {
+      "fresh_questions_from": "half 1 of the articles",
+      "n": 3552,
+      "score": "saw other questions about the article",
+      "fitted_on": 3525,
+      "auroc": 0.8795076530398059,
+      "answered_at_0.02": 0.576439127375088,
+      "answered_at_0.03": 0.6929908515130191,
+      "answered_at_0.05": 0.8347501759324417
+    },
+    {
+      "fresh_questions_from": "half 1 of the articles",
+      "n": 3552,
+      "score": "did not",
+      "fitted_on": 3475,
+      "auroc": 0.8807913225434194,
+      "answered_at_0.02": 0.575411681914145,
+      "answered_at_0.03": 0.7107670654468683,
+      "answered_at_0.05": 0.8317382125263899
+    },
+    {
+      "fresh_questions_from": "half 2 of the articles",
+      "n": 3477,
+      "score": "saw other questions about the article",
+      "fitted_on": 3475,
+      "auroc": 0.8776389210316543,
+      "answered_at_0.02": 0.4745938173975557,
+      "answered_at_0.03": 0.6440258806613948,
+      "answered_at_0.05": 0.8058087706685838
+    },
+    {
+      "fresh_questions_from": "half 2 of the articles",
+      "n": 3477,
+      "score": "did not",
+      "fitted_on": 3525,
+      "auroc": 0.8724501603464807,
+      "answered_at_0.02": 0.4284543493889288,
+      "answered_at_0.03": 0.6551976994967649,
+      "answered_at_0.05": 0.8137742631200576
+    }
+  ],
+  "mean": {
+    "auroc": {
+      "saw": 0.8785732870357301,
+      "did_not": 0.8766207414449501
+    },
+    "answered_at_0.02": {
+      "saw": 0.5255164723863218,
+      "did_not": 0.5019330156515369
+    },
+    "answered_at_0.03": {
+      "saw": 0.6685083660872069,
+      "did_not": 0.6829823824718166
+    },
+    "answered_at_0.05": {
+      "saw": 0.8202794733005128,
+      "did_not": 0.8227562378232238
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "threshold": 0.6786054313270447,
+  "alpha": 0.05,
+  "delta": 0.05,
+  "risk_ucb": 0.04862945537074575,
+  "empirical_risk": 0.0413393964448119,
+  "coverage": 0.8063333333333333,
+  "answered": 2419,
+  "errors": 100,
+  "n_calibration": 3000,
+  "method": "fallback",
+  "feasible": true,
+  "scorer": "fused",
+  "scorer_sha256": "3ed8e4c1ccf4464fa354ef98a0f3927e83934993d90d2d2d21f70d8eef1000ad",
+  "scorer_file": "squad_open.scorer.npz",
+  "backend": "models\\Qwen2.5-1.5B-Instruct",
+  "k": 10,
+  "temperature": 1.0
+}

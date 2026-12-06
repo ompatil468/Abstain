@@ -1,0 +1,66 @@
+[
+  {
+    "certificate": "memory-20.calib.json",
+    "question": "What is the capital of France?",
+    "status": "answered",
+    "text": "Paris",
+    "score": 0.048097400465940396,
+    "threshold": 0.2897479515993768
+  },
+  {
+    "certificate": "memory-20.calib.json",
+    "question": "Who won the 1987 Tour de Suisse?",
+    "status": "refused",
+    "text": null,
+    "score": 0.868178366844805,
+    "threshold": 0.2897479515993768
+  },
+  {
+    "certificate": "passage-10.calib.json",
+    "question": "In what year was the telescope launched?",
+    "status": "answered",
+    "text": "1990",
+    "score": 0.28528217417197,
+    "threshold": 0.8539829398740415
+  },
+  {
+    "certificate": "passage-10.calib.json",
+    "question": "Who first proposed the telescope?",
+    "status": "answered",
+    "text": "Edwin Hubble",
+    "score": 0.6341404251014061,
+    "threshold": 0.8539829398740415
+  },
+  {
+    "certificate": "passage-20.calib.json",
+    "question": "In what year was the telescope launched?",
+    "status": "answered",
+    "text": "1990",
+    "score": 0.28528217417197,
+    "threshold": 0.9829653962078645
+  },
+  {
+    "certificate": "passage-20.calib.json",
+    "question": "Who first proposed the telescope?",
+    "status": "answered",
+    "text": "Edwin Hubble",
+    "score": 0.6341404251014061,
+    "threshold": 0.9829653962078645
+  },
+  {
+    "certificate": "passage-5.calib.json",
+    "question": "In what year was the telescope launched?",
+    "status": "answered",
+    "text": "1990",
+    "score": 0.28528217417197,
+    "threshold": 0.5634050077919185
+  },
+  {
+    "certificate": "passage-5.calib.json",
+    "question": "Who first proposed the telescope?",
+    "status": "refused",
+    "text": null,
+    "score": 0.6341404251014061,
+    "threshold": 0.5634050077919185
+  }
+]

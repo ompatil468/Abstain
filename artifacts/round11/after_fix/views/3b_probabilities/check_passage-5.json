@@ -1,0 +1,33 @@
+{
+  "certificate": "passage-5.calib.json",
+  "grader": "short_answer",
+  "scorer": "fused",
+  "threshold": 0.5984873474361753,
+  "alpha": 0.05,
+  "n_calibration": 1500,
+  "store": "passage.test",
+  "n": 1500,
+  "base_error": 0.09,
+  "answered": 1233,
+  "errors": 43,
+  "coverage": 0.822,
+  "risk": 0.034874290348742905,
+  "risk_upper_95": 0.044742647767801694,
+  "p_value_risk_above_alpha": 0.9956502173940511,
+  "verdict": "held",
+  "wrong_blocked": 0.6814814814814815,
+  "right_kept": 0.8717948717948718,
+  "answer_key": {
+    "certificate": {
+      "questions": 1500,
+      "accepted_per_question": 1.686,
+      "more_than_one": 0.534
+    },
+    "store": {
+      "questions": 1500,
+      "accepted_per_question": 1.698,
+      "more_than_one": 0.535
+    },
+    "differs": false
+  }
+}

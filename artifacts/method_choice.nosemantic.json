@@ -1,0 +1,159 @@
+{
+  "store": "artifacts/squad_open_train.jsonl",
+  "n": 2000,
+  "base_error": 0.1525,
+  "delta": 0.05,
+  "splits": 50,
+  "cal_frac": 0.6,
+  "semantic_signals": false,
+  "rule": "highest mean coverage among searches refuted in at most delta of splits",
+  "rows": [
+    {
+      "alpha": 0.03,
+      "method": "fixed_sequence",
+      "certified_rate": 0.08,
+      "coverage": 0.013999999999999999,
+      "test_risk": 0.026474940938325753,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.03,
+      "method": "multi_start",
+      "certified_rate": 0.08,
+      "coverage": 0.01155,
+      "test_risk": 0.021391740573611824,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.03,
+      "method": "fallback",
+      "certified_rate": 0.08,
+      "coverage": 0.01155,
+      "test_risk": 0.021391740573611824,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.03,
+      "method": "bonferroni",
+      "certified_rate": 0.0,
+      "coverage": 0.0,
+      "test_risk": NaN,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "method": "fixed_sequence",
+      "certified_rate": 0.08,
+      "coverage": 0.021550000000000003,
+      "test_risk": 0.03292462017542867,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "method": "multi_start",
+      "certified_rate": 0.66,
+      "coverage": 0.16150000000000003,
+      "test_risk": 0.03262146127020141,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "method": "fallback",
+      "certified_rate": 0.24,
+      "coverage": 0.07795,
+      "test_risk": 0.042572721512895505,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "method": "bonferroni",
+      "certified_rate": 0.3,
+      "coverage": 0.056350000000000004,
+      "test_risk": 0.027965603788810457,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.075,
+      "method": "fixed_sequence",
+      "certified_rate": 0.38,
+      "coverage": 0.207975,
+      "test_risk": 0.05018935625331816,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.075,
+      "method": "multi_start",
+      "certified_rate": 1.0,
+      "coverage": 0.548525,
+      "test_risk": 0.0489774154296863,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.075,
+      "method": "fallback",
+      "certified_rate": 1.0,
+      "coverage": 0.524775,
+      "test_risk": 0.04769785142268452,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.075,
+      "method": "bonferroni",
+      "certified_rate": 1.0,
+      "coverage": 0.47525,
+      "test_risk": 0.04106959552866449,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "method": "fixed_sequence",
+      "certified_rate": 0.38,
+      "coverage": 0.28647500000000004,
+      "test_risk": 0.0797593150520211,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "method": "multi_start",
+      "certified_rate": 1.0,
+      "coverage": 0.7223,
+      "test_risk": 0.07613050993390023,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "method": "fallback",
+      "certified_rate": 1.0,
+      "coverage": 0.7475250000000001,
+      "test_risk": 0.07902705852556785,
+      "refuted_rate": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "method": "bonferroni",
+      "certified_rate": 1.0,
+      "coverage": 0.6644,
+      "test_risk": 0.06884800420098384,
+      "refuted_rate": 0.0
+    }
+  ],
+  "summary": {
+    "fixed_sequence": {
+      "mean_coverage": 0.1325,
+      "worst_refuted_rate": 0.0
+    },
+    "multi_start": {
+      "mean_coverage": 0.36096875000000006,
+      "worst_refuted_rate": 0.0
+    },
+    "fallback": {
+      "mean_coverage": 0.34045000000000003,
+      "worst_refuted_rate": 0.0
+    },
+    "bonferroni": {
+      "mean_coverage": 0.299,
+      "worst_refuted_rate": 0.0
+    }
+  },
+  "chosen": "multi_start"
+}

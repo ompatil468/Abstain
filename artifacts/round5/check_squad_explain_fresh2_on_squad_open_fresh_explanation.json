@@ -1,0 +1,20 @@
+{
+  "certificate": "squad_explain_fresh2.calib.json",
+  "grader": "short_answer",
+  "scorer": "fused",
+  "threshold": 0.1598191362445729,
+  "alpha": 0.05,
+  "n_calibration": 2240,
+  "store": "squad_open_fresh_explanation",
+  "n": 407,
+  "base_error": 0.20393120393120392,
+  "answered": 27,
+  "errors": 0,
+  "coverage": 0.06633906633906633,
+  "risk": 0.0,
+  "risk_upper_95": 0.10501923017634426,
+  "p_value_risk_above_alpha": 1.0,
+  "verdict": "held",
+  "wrong_blocked": 1.0,
+  "right_kept": 0.08333333333333333
+}

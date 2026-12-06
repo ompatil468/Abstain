@@ -1,0 +1,28 @@
+{
+  "rule": "higher AUROC on the old squad_closed (development questions)",
+  "candidates": {
+    "squad_closed_train": {
+      "stores": [
+        "squad_closed_train"
+      ],
+      "train_size": 1500,
+      "auroc_on_squad_closed": 0.7818978594303051
+    },
+    "squad_closed_train + sciq_train + sciq": {
+      "stores": [
+        "squad_closed_train",
+        "sciq_train",
+        "sciq"
+      ],
+      "train_size": 4000,
+      "auroc_on_squad_closed": 0.8160570818585313
+    }
+  },
+  "chosen": "squad_closed_train + sciq_train + sciq",
+  "train_stores": [
+    "squad_closed_train",
+    "sciq_train",
+    "sciq",
+    "squad_closed"
+  ]
+}

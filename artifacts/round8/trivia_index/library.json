@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "k1": 1.2,
+ "b": 0.75,
+ "shards": [
+  {
+   "name": "s-00000",
+   "passages": 65536,
+   "length": 4072675,
+   "postings": 3395105
+  },
+  {
+   "name": "s-00001",
+   "passages": 65536,
+   "length": 4049948,
+   "postings": 3379534
+  },
+  {
+   "name": "s-00002",
+   "passages": 65536,
+   "length": 4063825,
+   "postings": 3379166
+  },
+  {
+   "name": "s-00003",
+   "passages": 65536,
+   "length": 4074503,
+   "postings": 3388949
+  },
+  {
+   "name": "s-00004",
+   "passages": 65536,
+   "length": 4074509,
+   "postings": 3400076
+  },
+  {
+   "name": "s-00005",
+   "passages": 65536,
+   "length": 4093302,
+   "postings": 3414534
+  },
+  {
+   "name": "s-00006",
+   "passages": 45502,
+   "length": 2838004,
+   "postings": 2362393
+  }
+ ],
+ "passages": 438718,
+ "length": 27266766,
+ "postings": 22719757
+}

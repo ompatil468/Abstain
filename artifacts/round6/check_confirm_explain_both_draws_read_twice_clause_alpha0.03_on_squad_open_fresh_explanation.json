@@ -1,0 +1,20 @@
+{
+  "certificate": "confirm_explain_both_draws_read_twice_clause_alpha0.03.calib.json",
+  "grader": "clause",
+  "scorer": "fused",
+  "threshold": 0.2198970719183423,
+  "alpha": 0.03,
+  "n_calibration": 5240,
+  "store": "squad_open_fresh_explanation",
+  "n": 407,
+  "base_error": 0.1941031941031941,
+  "answered": 67,
+  "errors": 1,
+  "coverage": 0.16461916461916462,
+  "risk": 0.014925373134328358,
+  "risk_upper_95": 0.06885616063393371,
+  "p_value_risk_above_alpha": 0.8700709701041687,
+  "verdict": "held",
+  "wrong_blocked": 0.9873417721518988,
+  "right_kept": 0.20121951219512196
+}

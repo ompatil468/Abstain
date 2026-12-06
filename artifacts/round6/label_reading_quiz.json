@@ -1,0 +1,790 @@
+{
+ "reader": "Claude, the assistant that built the system; first of two readings, 2026-10-11, before any analysis used it",
+ "standard": "plainly right: names what the reference names, at least as specifically as the question asks: the same name, a fuller form of it, a surname where the question leaves no doubt whose, or another name the passage itself gives for the same thing. Arguable: a broader or a narrower thing than the reference, a first name alone, a year where a decade is asked, and an answer the passage supports against a reference that looks wrong or is one of several right answers. Plainly wrong: someone or something else, or the question's own words handed back.",
+ "blind": "read in a shuffled order without being shown how the rule had graded each answer, before the second reading existed",
+ "verdicts": {
+  "0": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "1": [
+   "right",
+   "the reference with his given name"
+  ],
+  "2": [
+   "right",
+   "the reference in other words"
+  ],
+  "3": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "4": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "5": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "6": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "7": [
+   "arguable",
+   "the colony's name at the time; the reference is the country's name now"
+  ],
+  "8": [
+   "right",
+   "the part of the ear the bone is in"
+  ],
+  "9": [
+   "right",
+   "the passage gives Yolanda as the Philippine name of Haiyan"
+  ],
+  "10": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "11": [
+   "wrong",
+   "the reformer of the post, not the novelist"
+  ],
+  "12": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "13": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "14": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "15": [
+   "wrong",
+   "another team"
+  ],
+  "16": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "17": [
+   "arguable",
+   "the song the melody was written for; the reference is the song it became"
+  ],
+  "18": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "19": [
+   "arguable",
+   "also a wife of Claudius, and a schemer; the reference is Messalina"
+  ],
+  "20": [
+   "wrong",
+   "the question's own word, not the kind of illness"
+  ],
+  "21": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "22": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "23": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "24": [
+   "right",
+   "the reference without the surname"
+  ],
+  "25": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "26": [
+   "arguable",
+   "the bone that breaks is in the forearm, at the wrist; the reference is the wrist"
+  ],
+  "27": [
+   "arguable",
+   "Geronimo's band of the Apache; the reference is the tribe"
+  ],
+  "28": [
+   "right",
+   "the full title"
+  ],
+  "29": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "30": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "31": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "32": [
+   "right",
+   "the reference without the word club"
+  ],
+  "33": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "34": [
+   "wrong",
+   "another island nation"
+  ],
+  "35": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "36": [
+   "right",
+   "the surname alone, and the question leaves no doubt whose"
+  ],
+  "37": [
+   "right",
+   "the reference, with the passage's word before it"
+  ],
+  "38": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "39": [
+   "wrong",
+   "another president"
+  ],
+  "40": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "41": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "42": [
+   "right",
+   "the surname alone, and the question leaves no doubt whose"
+  ],
+  "43": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "44": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "45": [
+   "right",
+   "the surname alone, and the question leaves no doubt whose"
+  ],
+  "46": [
+   "right",
+   "the surname alone, and the question leaves no doubt whose"
+  ],
+  "47": [
+   "right",
+   "the surname alone, and the question leaves no doubt whose"
+  ],
+  "48": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "49": [
+   "wrong",
+   "another comedian"
+  ],
+  "50": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "51": [
+   "right",
+   "the Carnac stones are the standing stones the reference names; the passage says so"
+  ],
+  "52": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "53": [
+   "wrong",
+   "where the team used to be, by the passage's own account"
+  ],
+  "54": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "55": [
+   "arguable",
+   "the borough of New York City it is in; the question asks the city"
+  ],
+  "56": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "57": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "58": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "59": [
+   "right",
+   "the surname alone, and the question leaves no doubt whose"
+  ],
+  "60": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "61": [
+   "right",
+   "the passage gives Michel Roux Jr as Michel Albert Roux"
+  ],
+  "62": [
+   "wrong",
+   "the points that win a game, not a tiebreak"
+  ],
+  "63": [
+   "wrong",
+   "another composer"
+  ],
+  "64": [
+   "arguable",
+   "the year, where the decade was asked"
+  ],
+  "65": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "66": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "67": [
+   "wrong",
+   "far broader than the question asks: the passage's word for where the cell came from"
+  ],
+  "68": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "69": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "70": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "71": [
+   "right",
+   "the reference with his title"
+  ],
+  "72": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "73": [
+   "right",
+   "the nationality, where the reference gives the country"
+  ],
+  "74": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "75": [
+   "wrong",
+   "the tallest now; the passage gives the one asked about as One Canada Square in Canary Wharf"
+  ],
+  "76": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "77": [
+   "arguable",
+   "broader than the reference"
+  ],
+  "78": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "79": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "80": [
+   "wrong",
+   "another kind of bridge"
+  ],
+  "81": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "82": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "83": [
+   "wrong",
+   "another country"
+  ],
+  "84": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "85": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "86": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "87": [
+   "right",
+   "open ocean is the passage's own term for the open sea"
+  ],
+  "88": [
+   "arguable",
+   "the passage's own definition; the reference is the neck"
+  ],
+  "89": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "90": [
+   "right",
+   "the reference without TV"
+  ],
+  "91": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "92": [
+   "wrong",
+   "describes them; does not give the name asked for"
+  ],
+  "93": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "94": [
+   "wrong",
+   "the villain of one of the two films, not the character Kiel played"
+  ],
+  "95": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "96": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "97": [
+   "wrong",
+   "the name of the mixture, not the other liquid"
+  ],
+  "98": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "99": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "100": [
+   "right",
+   "Babylon's kingdom under the name the passage uses"
+  ],
+  "101": [
+   "wrong",
+   "another instrument"
+  ],
+  "102": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "103": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "104": [
+   "arguable",
+   "the passage calls a CAPTCHA a reverse Turing test; the answer drops the word that tells them apart"
+  ],
+  "105": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "106": [
+   "wrong",
+   "the old name, which the question gives"
+  ],
+  "107": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "108": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "109": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "110": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "111": [
+   "arguable",
+   "a branch of the religion asked for"
+  ],
+  "112": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "113": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "114": [
+   "wrong",
+   "the factory, not the novel"
+  ],
+  "115": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "116": [
+   "right",
+   "rail, in other words"
+  ],
+  "117": [
+   "arguable",
+   "a first name alone"
+  ],
+  "118": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "119": [
+   "wrong",
+   "a later president"
+  ],
+  "120": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "121": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "122": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "123": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "124": [
+   "right",
+   "the surname alone, and the question leaves no doubt whose"
+  ],
+  "125": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "126": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "127": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "128": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "129": [
+   "wrong",
+   "two under par, not three"
+  ],
+  "130": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "131": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "132": [
+   "wrong",
+   "her first husband, the president the question mentions"
+  ],
+  "133": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "134": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "135": [
+   "right",
+   "her full name, as the passage gives it"
+  ],
+  "136": [
+   "wrong",
+   "another country"
+  ],
+  "137": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "138": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "139": [
+   "arguable",
+   "the passage says heating, for most of its history; the reference is cooking"
+  ],
+  "140": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "141": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "142": [
+   "arguable",
+   "the passage says the patent of that name was for the mouse; the reference is the cursor"
+  ],
+  "143": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "144": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "145": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "146": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "147": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "148": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "149": [
+   "wrong",
+   "a fictional airline"
+  ],
+  "150": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "151": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "152": [
+   "right",
+   "raw beef is the passage's word for the meat"
+  ],
+  "153": [
+   "wrong",
+   "another god"
+  ],
+  "154": [
+   "right",
+   "the mission's first target; the reference adds the belt beyond it"
+  ],
+  "155": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "156": [
+   "right",
+   "a gun, in the passage's more exact words"
+  ],
+  "157": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "158": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "159": [
+   "wrong",
+   "the old name the question gives, not the sport's name"
+  ],
+  "160": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "161": [
+   "wrong",
+   "the question's own word"
+  ],
+  "162": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "163": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "164": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "165": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "166": [
+   "right",
+   "the apples of the Hesperides, as the passage describes them"
+  ],
+  "167": [
+   "wrong",
+   "an island he visited; the passages themselves point to Tahiti"
+  ],
+  "168": [
+   "arguable",
+   "also an eponymous Grail knight of Wagner's; the reference is Parsifal"
+  ],
+  "169": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "170": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "171": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "172": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "173": [
+   "wrong",
+   "the city, not a town in it"
+  ],
+  "174": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "175": [
+   "wrong",
+   "an earlier team of his; the question was asked when he played for the reference's"
+  ],
+  "176": [
+   "wrong",
+   "the seller of the owner's other team"
+  ],
+  "177": [
+   "right",
+   "conjuring is the reference in the passage's word"
+  ],
+  "178": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "179": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "180": [
+   "wrong",
+   "another player"
+  ],
+  "181": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "182": [
+   "wrong",
+   "the question's own word"
+  ],
+  "183": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "184": [
+   "wrong",
+   "the name he goes by, which the question gives; the passage has George"
+  ],
+  "185": [
+   "right",
+   "the surname alone, and the question leaves no doubt whose"
+  ],
+  "186": [
+   "wrong",
+   "another planet"
+  ],
+  "187": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "188": [
+   "arguable",
+   "another renowned Jermyn Street shirtmaker, which the passage names; the reference is one of several"
+  ]
+ },
+ "summary": {
+  "read": 189,
+  "verdicts": {
+   "graded_wrong": {
+    "right": 11,
+    "arguable": 11,
+    "wrong": 35
+   },
+   "graded_right": {
+    "right": 127,
+    "arguable": 5,
+    "wrong": 0
+   },
+   "passed_on_overlap_alone": {
+    "right": 27,
+    "arguable": 5,
+    "wrong": 0
+   },
+   "passed_otherwise_sampled": {
+    "right": 100,
+    "arguable": 0,
+    "wrong": 0
+   }
+  },
+  "made_right": 11,
+  "made_wrong": 0
+ }
+}

@@ -1,0 +1,1128 @@
+{
+ "reader": "Claude, the assistant that built the system; first of two readings, 2026-10-11, before any analysis used it",
+ "standard": "plainly right: states what the reference states, at least as specifically as the question asks, and the passage says so. Something else the passage supports is arguable, as is an answer the passage supports against a reference that looks wrong. Where the text shown is silent on the question, the reference alone decides: the same term, its singular or plural, or the reference with words around it is right; a near-synonym, a broader or a narrower term is arguable.",
+ "blind": "read in a shuffled order without being shown how the rule had graded each answer, before the second reading existed",
+ "verdicts": {
+  "0": [
+   "right",
+   "both of the reference's figures, as the passage gives them"
+  ],
+  "1": [
+   "wrong",
+   "names who marks the lines, not who is required to have them marked"
+  ],
+  "2": [
+   "arguable",
+   "the passage's grammar supports pH; the reference is acidity"
+  ],
+  "3": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "4": [
+   "arguable",
+   "the text found is about the nucleoid; the reference is the nucleus"
+  ],
+  "5": [
+   "wrong",
+   "a later chair, not the first"
+  ],
+  "6": [
+   "wrong",
+   "the passage says all seven"
+  ],
+  "7": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "8": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "9": [
+   "wrong",
+   "the passage calls the ability radioactivity and the particles radiation"
+  ],
+  "10": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "11": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "12": [
+   "right",
+   "the 40% threshold, as the passage words it"
+  ],
+  "13": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "14": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "15": [
+   "arguable",
+   "producers is the passage's word; the reference is plants"
+  ],
+  "16": [
+   "arguable",
+   "the passage supports slope too; the reference is the three-dimensional shape"
+  ],
+  "17": [
+   "wrong",
+   "a tumor is what forms, not the name of the diseases"
+  ],
+  "18": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "19": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "20": [
+   "right",
+   "RPM is the passage's own abbreviation of the reference"
+  ],
+  "21": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "22": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "23": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "24": [
+   "arguable",
+   "troposphere is the passage's word, narrower than the reference"
+  ],
+  "25": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "26": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "27": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "28": [
+   "right",
+   "names the committee the reference only calls a type of committee; the passage says so"
+  ],
+  "29": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "30": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "31": [
+   "wrong",
+   "two months is Europe; Germany took two weeks"
+  ],
+  "32": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ],
+  "33": [
+   "wrong",
+   "the North Sea is where it ends, not what the Lek joins"
+  ],
+  "34": [
+   "right",
+   "the passage's abbreviation for the reference"
+  ],
+  "35": [
+   "arguable",
+   "a broader term than the reference, and the better answer to the question"
+  ],
+  "36": [
+   "wrong",
+   "1981 is about production, not the price"
+  ],
+  "37": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "38": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "39": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "40": [
+   "arguable",
+   "one way of adding energy that the passage names; the reference is energy"
+  ],
+  "41": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "42": [
+   "wrong",
+   "not what the passage says is measured"
+  ],
+  "43": [
+   "arguable",
+   "the passage's word; the question asks what kind of thing they are"
+  ],
+  "44": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ],
+  "45": [
+   "right",
+   "the reference with the question's noun after it"
+  ],
+  "46": [
+   "right",
+   "neutral and no electric charge are one statement; the passage's words"
+  ],
+  "47": [
+   "arguable",
+   "the practitioners, where the question asks for the practice"
+  ],
+  "48": [
+   "right",
+   "the reference's first figure, as the passage gives it"
+  ],
+  "49": [
+   "arguable",
+   "the passage says the axon does; the reference is neurons"
+  ],
+  "50": [
+   "right",
+   "ten in digits"
+  ],
+  "51": [
+   "arguable",
+   "the size of the change without its direction"
+  ],
+  "52": [
+   "wrong",
+   "the other scientist in the sentence"
+  ],
+  "53": [
+   "arguable",
+   "the passage supports bone marrow; the reference does not answer 'where'"
+  ],
+  "54": [
+   "right",
+   "the reference with the passage's words after it"
+  ],
+  "55": [
+   "wrong",
+   "a sea, where a country is asked"
+  ],
+  "56": [
+   "arguable",
+   "molality is what the passage and chemistry say; the reference says molarity"
+  ],
+  "57": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "58": [
+   "wrong",
+   "2000 is the doctorate; the bachelor's programme is 1996"
+  ],
+  "59": [
+   "wrong",
+   "repeats the thing compared with, not the thing compared"
+  ],
+  "60": [
+   "arguable",
+   "a near-synonym the text also uses"
+  ],
+  "61": [
+   "right",
+   "the 14th day, as the passage words it"
+  ],
+  "62": [
+   "arguable",
+   "the passage says diseases of the lungs; the reference is the gas exchange process"
+  ],
+  "63": [
+   "arguable",
+   "a broader term than scales, which the text supports"
+  ],
+  "64": [
+   "right",
+   "the reference in the singular"
+  ],
+  "65": [
+   "wrong",
+   "names the thing sold, not what Luther called it"
+  ],
+  "66": [
+   "right",
+   "the reference with the question's noun after it"
+  ],
+  "67": [
+   "right",
+   "the passage says nuclear decay is also called radioactive decay"
+  ],
+  "68": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "69": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "70": [
+   "right",
+   "the double helix, as the passage words it"
+  ],
+  "71": [
+   "arguable",
+   "the passage calls the force gravity and its measure weight"
+  ],
+  "72": [
+   "right",
+   "superior is the passage's word for ranked above"
+  ],
+  "73": [
+   "arguable",
+   "the passage says inductive; the reference says deductive"
+  ],
+  "74": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "75": [
+   "wrong",
+   "all households, not the ones with children"
+  ],
+  "76": [
+   "arguable",
+   "the text found supports diakinesis; the reference is prophase II"
+  ],
+  "77": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "78": [
+   "arguable",
+   "less specific than the reference"
+  ],
+  "79": [
+   "arguable",
+   "the passage's word; the reference is the other term for it"
+  ],
+  "80": [
+   "arguable",
+   "the passage's word, vaguer than the reference"
+  ],
+  "81": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "82": [
+   "arguable",
+   "plaque is what builds up; the reference is the name of the condition"
+  ],
+  "83": [
+   "wrong",
+   "repeats the question"
+  ],
+  "84": [
+   "arguable",
+   "describes the property without naming it"
+  ],
+  "85": [
+   "right",
+   "the reference with its Chinese name"
+  ],
+  "86": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "87": [
+   "right",
+   "the class's formal name, which the passage gives"
+  ],
+  "88": [
+   "arguable",
+   "the passage says both pyruvate and ATP are produced"
+  ],
+  "89": [
+   "right",
+   "the reference with the question's noun after it"
+  ],
+  "90": [
+   "arguable",
+   "the brain centres the passage names, not the basic structures asked for"
+  ],
+  "91": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "92": [
+   "arguable",
+   "the passage's own definition, against the reference"
+  ],
+  "93": [
+   "wrong",
+   "the one who took over, not the one who departed"
+  ],
+  "94": [
+   "right",
+   "the reference with the question's noun after it"
+  ],
+  "95": [
+   "arguable",
+   "the passage ties pitch to frequency; the reference is pitch"
+  ],
+  "96": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "97": [
+   "right",
+   "the same term in the passage's form"
+  ],
+  "98": [
+   "wrong",
+   "the pre-game anchor, not a sideline reporter"
+  ],
+  "99": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ],
+  "100": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "101": [
+   "arguable",
+   "the passage says covalent compounds; the reference says bonds"
+  ],
+  "102": [
+   "wrong",
+   "the passage says the BBC takes no position"
+  ],
+  "103": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "104": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "105": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "106": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "107": [
+   "wrong",
+   "tight end is another player"
+  ],
+  "108": [
+   "arguable",
+   "what the army was, where the reference names its commander"
+  ],
+  "109": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "110": [
+   "arguable",
+   "the same water under another name"
+  ],
+  "111": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "112": [
+   "wrong",
+   "water is not the resource meant"
+  ],
+  "113": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ],
+  "114": [
+   "arguable",
+   "the conference, where the reference is the division; the passage names both"
+  ],
+  "115": [
+   "arguable",
+   "what he did about the second question"
+  ],
+  "116": [
+   "wrong",
+   "the language translated into, not what was translated"
+  ],
+  "117": [
+   "right",
+   "the reference with its unit"
+  ],
+  "118": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "119": [
+   "arguable",
+   "a related term the text found supports"
+  ],
+  "120": [
+   "arguable",
+   "the passage's other figure about the same thing"
+  ],
+  "121": [
+   "arguable",
+   "the passage's other way of encoding a graph"
+  ],
+  "122": [
+   "wrong",
+   "Broadmeadows is a Ford plant"
+  ],
+  "123": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "124": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "125": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "126": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "127": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "128": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ],
+  "129": [
+   "wrong",
+   "five children means four siblings"
+  ],
+  "130": [
+   "arguable",
+   "another need the text names, not what is created"
+  ],
+  "131": [
+   "wrong",
+   "lava is what the question says it becomes"
+  ],
+  "132": [
+   "right",
+   "the reference in full"
+  ],
+  "133": [
+   "arguable",
+   "the text's word; the reference says waterproof"
+  ],
+  "134": [
+   "arguable",
+   "another issue from the same list"
+  ],
+  "135": [
+   "arguable",
+   "his description of the university, not of the learning"
+  ],
+  "136": [
+   "arguable",
+   "the place the passage names; the reference is a company"
+  ],
+  "137": [
+   "wrong",
+   "repeats the question"
+  ],
+  "138": [
+   "right",
+   "the reference's second answer"
+  ],
+  "139": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ],
+  "140": [
+   "arguable",
+   "the gas the text says fermentation gives; the reference is ethanol"
+  ],
+  "141": [
+   "wrong",
+   "repeats the question"
+  ],
+  "142": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "143": [
+   "right",
+   "the reference with his titles"
+  ],
+  "144": [
+   "right",
+   "the reference's second answer, quoted with what comes before it"
+  ],
+  "145": [
+   "right",
+   "the reference in another spelling"
+  ],
+  "146": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "147": [
+   "wrong",
+   "the one who made the sack"
+  ],
+  "148": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ],
+  "149": [
+   "arguable",
+   "the passage says 22 pairs; the reference says three"
+  ],
+  "150": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "151": [
+   "arguable",
+   "a near-synonym; the passage's word for it is heredity"
+  ],
+  "152": [
+   "wrong",
+   "the text found is about another animal's cloaca"
+  ],
+  "153": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "154": [
+   "wrong",
+   "performed, but had not headlined a halftime show"
+  ],
+  "155": [
+   "arguable",
+   "the passage's other explanation, not the thing used"
+  ],
+  "156": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "157": [
+   "wrong",
+   "repeats the question"
+  ],
+  "158": [
+   "wrong",
+   "not the reference, and the text found is about something else"
+  ],
+  "159": [
+   "right",
+   "the same device, in the passage's wording"
+  ],
+  "160": [
+   "arguable",
+   "the reign the passage names, where the reference gives centuries"
+  ],
+  "161": [
+   "arguable",
+   "the first part of the intestine, where the reference says where it starts from"
+  ],
+  "162": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "163": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "164": [
+   "arguable",
+   "the passage's two divisions; the reference names two organs"
+  ],
+  "165": [
+   "wrong",
+   "a number, where a place is asked"
+  ],
+  "166": [
+   "arguable",
+   "one of the two helpers the reference names"
+  ],
+  "167": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "168": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "169": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "170": [
+   "right",
+   "the reference with its paragraph"
+  ],
+  "171": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "172": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "173": [
+   "wrong",
+   "a kind of wave, not the transfer of energy"
+  ],
+  "174": [
+   "right",
+   "once each year, in other words"
+  ],
+  "175": [
+   "wrong",
+   "12 is the regenerations; 13 the incarnations"
+  ],
+  "176": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "177": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "178": [
+   "right",
+   "the reference with the passage's qualification"
+  ],
+  "179": [
+   "wrong",
+   "describes the air, does not name the type"
+  ],
+  "180": [
+   "arguable",
+   "the passage's figure for the whole region; the reference is one plot"
+  ],
+  "181": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "182": [
+   "arguable",
+   "the passage says ventral; the reference names a part of the dorsal cavity"
+  ],
+  "183": [
+   "arguable",
+   "the city, where the reference is the employer; the passage has both"
+  ],
+  "184": [
+   "arguable",
+   "the passage says plasma; the reference names the particles"
+  ],
+  "185": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "186": [
+   "arguable",
+   "the text's own figure, against the reference"
+  ],
+  "187": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "188": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "189": [
+   "arguable",
+   "where it split, when the reference says when; the question allows both"
+  ],
+  "190": [
+   "arguable",
+   "a broader class the text names"
+  ],
+  "191": [
+   "right",
+   "the reference with its noun"
+  ],
+  "192": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "193": [
+   "arguable",
+   "another property the text names"
+  ],
+  "194": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "195": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "196": [
+   "wrong",
+   "not what is exhaled"
+  ],
+  "197": [
+   "right",
+   "the same thing as a verb; the passage's words"
+  ],
+  "198": [
+   "right",
+   "the same term in the passage's form"
+  ],
+  "199": [
+   "arguable",
+   "narrower than the reference; the passage's word"
+  ],
+  "200": [
+   "wrong",
+   "an ocean, where a continent is asked"
+  ],
+  "201": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "202": [
+   "right",
+   "the reference in the plural"
+  ],
+  "203": [
+   "arguable",
+   "the passage's words; the reference is plants and animals"
+  ],
+  "204": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ],
+  "205": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "206": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "207": [
+   "arguable",
+   "the name of the two together, not the type asked for"
+  ],
+  "208": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "209": [
+   "right",
+   "the same term as a noun"
+  ],
+  "210": [
+   "right",
+   "the reference with its unit"
+  ],
+  "211": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "212": [
+   "arguable",
+   "what the text says of a gas, against the reference"
+  ],
+  "213": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "214": [
+   "arguable",
+   "the passage's informal word for the reference"
+  ],
+  "215": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "216": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "217": [
+   "right",
+   "the reference's second answer"
+  ],
+  "218": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "219": [
+   "right",
+   "the reference in the plural"
+  ],
+  "220": [
+   "right",
+   "the reference with the passage's words around it"
+  ],
+  "221": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "222": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ],
+  "223": [
+   "arguable",
+   "another true description the text gives"
+  ],
+  "224": [
+   "arguable",
+   "the text's own words; the reference is the drift they cause"
+  ],
+  "225": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "226": [
+   "arguable",
+   "how the text says a hypothesis is tested; the reference is data"
+  ],
+  "227": [
+   "right",
+   "the reference in another spelling"
+  ],
+  "228": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "229": [
+   "arguable",
+   "another compound the passage says contains oxygen"
+  ],
+  "230": [
+   "arguable",
+   "the passage says chemical energy; the reference says reactions"
+  ],
+  "231": [
+   "arguable",
+   "the first event the passage names, where the question asks for the other"
+  ],
+  "232": [
+   "arguable",
+   "a paraphrase of the stage, not its name"
+  ],
+  "233": [
+   "arguable",
+   "the later partner the passage names"
+  ],
+  "234": [
+   "arguable",
+   "the narrower term the passage gives for exactly this case"
+  ],
+  "235": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "236": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "237": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "238": [
+   "right",
+   "a temperature gradient, spelled out in the passage's words"
+  ],
+  "239": [
+   "arguable",
+   "the text's name for boiling, not the kind of process asked"
+  ],
+  "240": [
+   "arguable",
+   "the passage's example of the barrier, not its type"
+  ],
+  "241": [
+   "arguable",
+   "another rider the passage says was a descendant"
+  ],
+  "242": [
+   "right",
+   "the same thing in the passage's wording"
+  ],
+  "243": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "244": [
+   "wrong",
+   "stroke volume is per beat"
+  ],
+  "245": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "246": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "247": [
+   "right",
+   "the reference in words"
+  ],
+  "248": [
+   "arguable",
+   "an example of the tissue, not its name"
+  ],
+  "249": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "250": [
+   "right",
+   "the same colour"
+  ],
+  "251": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "252": [
+   "arguable",
+   "the other noble in the arrangement"
+  ],
+  "253": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "254": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "255": [
+   "right",
+   "the reference without its last words"
+  ],
+  "256": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "257": [
+   "right",
+   "the passage's wording of the reference"
+  ],
+  "258": [
+   "wrong",
+   "wrote it; the mayor gave it"
+  ],
+  "259": [
+   "arguable",
+   "the everyday name for the same measurement"
+  ],
+  "260": [
+   "wrong",
+   "names the plastids, not what is more common in them"
+  ],
+  "261": [
+   "right",
+   "the passage's word for shrinking"
+  ],
+  "262": [
+   "arguable",
+   "the translation, where the Mongolian name is asked"
+  ],
+  "263": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "264": [
+   "wrong",
+   "repeats the question"
+  ],
+  "265": [
+   "arguable",
+   "another property the text found names"
+  ],
+  "266": [
+   "right",
+   "the reference with its formula"
+  ],
+  "267": [
+   "arguable",
+   "the opinion the passage says is changed; the reference is through whom"
+  ],
+  "268": [
+   "arguable",
+   "the genus with a letter missing"
+  ],
+  "269": [
+   "arguable",
+   "the passage's term; the reference words it differently"
+  ],
+  "270": [
+   "wrong",
+   "repeats the city in the question"
+  ],
+  "271": [
+   "arguable",
+   "pasture, without the cattle"
+  ],
+  "272": [
+   "right",
+   "the reference, in the same or nearly the same words"
+  ],
+  "273": [
+   "wrong",
+   "the boarders' figure"
+  ],
+  "274": [
+   "right",
+   "the reference without its first word"
+  ],
+  "275": [
+   "right",
+   "the reference is a misspelling of the answer"
+  ]
+ },
+ "summary": {
+  "read": 276,
+  "verdicts": {
+   "graded_wrong": {
+    "right": 49,
+    "arguable": 83,
+    "wrong": 44
+   },
+   "graded_right": {
+    "right": 100,
+    "arguable": 0,
+    "wrong": 0
+   }
+  },
+  "made_right": 49,
+  "made_wrong": 0
+ }
+}

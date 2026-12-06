@@ -1,0 +1,130 @@
+{
+  "block": 50,
+  "p_alarm": 0.001,
+  "alpha": 0.05,
+  "n_calibration": 4217,
+  "n_stream_before": 2812,
+  "streams": {
+    "passage only": {
+      "partitions": 50,
+      "tripped": 5,
+      "false_alarms": 5,
+      "frozen": {
+        "answered_before": 2380.02,
+        "wrong_before": 100.8,
+        "answered_after": 0.0,
+        "wrong_after": 0.0,
+        "wrong_after_worst": 0,
+        "risk_overall_mean": 0.04225532564864328,
+        "risk_overall_worst": 0.055913113435237326,
+        "risk_after_pooled": NaN
+      },
+      "guarded": {
+        "answered_before": 2282.88,
+        "wrong_before": 97.22,
+        "answered_after": 0.0,
+        "wrong_after": 0.0,
+        "wrong_after_worst": 0,
+        "risk_overall_mean": 0.0424641264248947,
+        "risk_overall_worst": 0.055913113435237326,
+        "risk_after_pooled": NaN
+      }
+    },
+    "then science, no passage": {
+      "partitions": 50,
+      "tripped": 50,
+      "false_alarms": 5,
+      "caught_after_the_change": 45,
+      "questions_after_the_change_until_it_tripped": {
+        "median": 88.0,
+        "mean": 84.66666666666667,
+        "max": 188
+      },
+      "frozen": {
+        "answered_before": 2380.02,
+        "wrong_before": 100.8,
+        "answered_after": 2560.86,
+        "wrong_after": 813.38,
+        "wrong_after_worst": 973,
+        "risk_overall_mean": 0.18456586725340096,
+        "risk_overall_worst": 0.210645955673423,
+        "risk_after_pooled": 0.3176198620775833
+      },
+      "guarded": {
+        "answered_before": 2282.88,
+        "wrong_before": 97.22,
+        "answered_after": 49.78,
+        "wrong_after": 15.88,
+        "wrong_after_worst": 35,
+        "risk_overall_mean": 0.04804883302576132,
+        "risk_overall_worst": 0.06584043377226956,
+        "risk_after_pooled": 0.31900361591000403
+      },
+      "n_after": 4000
+    },
+    "then passage removed": {
+      "partitions": 50,
+      "tripped": 50,
+      "false_alarms": 5,
+      "caught_after_the_change": 45,
+      "questions_after_the_change_until_it_tripped": {
+        "median": 38.0,
+        "mean": 38.0,
+        "max": 38
+      },
+      "frozen": {
+        "answered_before": 2380.02,
+        "wrong_before": 100.8,
+        "answered_after": 303.44,
+        "wrong_after": 188.04,
+        "wrong_after_worst": 251,
+        "risk_overall_mean": 0.10724254276192119,
+        "risk_overall_worst": 0.13579387186629527,
+        "risk_after_pooled": 0.6196941734774585
+      },
+      "guarded": {
+        "answered_before": 2282.88,
+        "wrong_before": 97.22,
+        "answered_after": 5.04,
+        "wrong_after": 3.02,
+        "wrong_after_worst": 7,
+        "risk_overall_mean": 0.0436316090053297,
+        "risk_overall_worst": 0.05661140315406389,
+        "risk_after_pooled": 0.5992063492063492
+      },
+      "n_after": 2000
+    },
+    "then science with a passage": {
+      "partitions": 50,
+      "tripped": 50,
+      "false_alarms": 5,
+      "caught_after_the_change": 45,
+      "questions_after_the_change_until_it_tripped": {
+        "median": 88.0,
+        "mean": 73.55555555555556,
+        "max": 188
+      },
+      "frozen": {
+        "answered_before": 2380.02,
+        "wrong_before": 100.8,
+        "answered_after": 827.18,
+        "wrong_after": 36.54,
+        "wrong_after_worst": 43,
+        "risk_overall_mean": 0.04274781036474194,
+        "risk_overall_worst": 0.05467107239411235,
+        "risk_after_pooled": 0.044174182161077394
+      },
+      "guarded": {
+        "answered_before": 2282.88,
+        "wrong_before": 97.22,
+        "answered_after": 61.96,
+        "wrong_after": 2.82,
+        "wrong_after_worst": 9,
+        "risk_overall_mean": 0.042558916541095504,
+        "risk_overall_worst": 0.05632685442284808,
+        "risk_after_pooled": 0.04551323434473854
+      },
+      "n_after": 883
+    }
+  }
+}

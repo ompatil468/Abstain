@@ -1,0 +1,553 @@
+{
+  "served": {
+    "ollama": "0.40.15",
+    "model": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 2048,
+      "runner": "ggml"
+    }
+  },
+  "reports": {
+    "ollama/passage": {
+      "view": "ollama",
+      "kind": "passage",
+      "wrong_if_all": 0.09133333333333334,
+      "auroc": 0.798635470275423,
+      "weights": {
+        "neg_mean_logprob": 0.04527505638104918,
+        "predictive_entropy": 0.052488435479348804,
+        "lexical_diversity": 0.019938493154975322,
+        "semantic_entropy": 0.0345648984134246,
+        "semantic_cluster_count": 0.07169340693819476,
+        "neg_sum_logprob": 0.028953945440672955,
+        "min_token_logprob": 0.03333960198164407,
+        "first_token_logprob": 0.030891302666540294,
+        "answer_support": 0.03515341327433815,
+        "answer_length": 0.029731038967984687,
+        "not_in_passage": 0.11459973509905774,
+        "self_check": 0.12382024394371631,
+        "self_check_plain": 0.16440536578782472,
+        "grounding": 0.07514895547944765,
+        "grounding_contradicted": 0.05852759066274106
+      },
+      "checks": {
+        "0.05": {
+          "issued": true,
+          "certificate": "passage-5.calib.json",
+          "grader": "short_answer",
+          "scorer": "fused",
+          "threshold": 0.5232663205595717,
+          "alpha": 0.05,
+          "n_calibration": 1500,
+          "store": "passage.test",
+          "n": 1500,
+          "base_error": 0.09133333333333334,
+          "answered": 1131,
+          "errors": 47,
+          "coverage": 0.754,
+          "risk": 0.04155614500442087,
+          "risk_upper_95": 0.052688419079701655,
+          "p_value_risk_above_alpha": 0.9179768279953116,
+          "verdict": "held",
+          "wrong_blocked": 0.656934306569343,
+          "right_kept": 0.7953044754218636,
+          "answer_key": {
+            "certificate": {
+              "questions": 1500,
+              "accepted_per_question": 1.686,
+              "more_than_one": 0.534
+            },
+            "store": {
+              "questions": 1500,
+              "accepted_per_question": 1.698,
+              "more_than_one": 0.535
+            },
+            "differs": false
+          }
+        },
+        "0.10": {
+          "issued": true,
+          "certificate": "passage-10.calib.json",
+          "grader": "short_answer",
+          "scorer": "fused",
+          "threshold": 0.8023975935604334,
+          "alpha": 0.1,
+          "n_calibration": 1500,
+          "store": "passage.test",
+          "n": 1500,
+          "base_error": 0.09133333333333334,
+          "answered": 1460,
+          "errors": 116,
+          "coverage": 0.9733333333333334,
+          "risk": 0.07945205479452055,
+          "risk_upper_95": 0.0920764556946921,
+          "p_value_risk_above_alpha": 0.996921668983412,
+          "verdict": "held",
+          "wrong_blocked": 0.15328467153284672,
+          "right_kept": 0.9860601614086574,
+          "answer_key": {
+            "certificate": {
+              "questions": 1500,
+              "accepted_per_question": 1.686,
+              "more_than_one": 0.534
+            },
+            "store": {
+              "questions": 1500,
+              "accepted_per_question": 1.698,
+              "more_than_one": 0.535
+            },
+            "differs": false
+          }
+        },
+        "0.20": {
+          "issued": true,
+          "certificate": "passage-20.calib.json",
+          "grader": "short_answer",
+          "scorer": "fused",
+          "threshold": 0.9755032148905884,
+          "alpha": 0.2,
+          "n_calibration": 1500,
+          "store": "passage.test",
+          "n": 1500,
+          "base_error": 0.09133333333333334,
+          "answered": 1499,
+          "errors": 136,
+          "coverage": 0.9993333333333333,
+          "risk": 0.09072715143428953,
+          "risk_upper_95": 0.10386667587637939,
+          "p_value_risk_above_alpha": 1.0,
+          "verdict": "held",
+          "wrong_blocked": 0.0072992700729927005,
+          "right_kept": 1.0,
+          "answer_key": {
+            "certificate": {
+              "questions": 1500,
+              "accepted_per_question": 1.686,
+              "more_than_one": 0.534
+            },
+            "store": {
+              "questions": 1500,
+              "accepted_per_question": 1.698,
+              "more_than_one": 0.535
+            },
+            "differs": false
+          }
+        }
+      },
+      "partitions": {
+        "0.02": {
+          "answered": 0.0,
+          "wrong_when_answered": NaN,
+          "certified": 0.0,
+          "refuted": 0.0
+        },
+        "0.03": {
+          "answered": 0.22624999999999995,
+          "wrong_when_answered": 0.025804051395348318,
+          "certified": 0.48,
+          "refuted": 0.0
+        },
+        "0.05": {
+          "answered": 0.7188833333333332,
+          "wrong_when_answered": 0.03750266555924634,
+          "certified": 0.98,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.9691166666666667,
+          "wrong_when_answered": 0.07969066218702095,
+          "certified": 1.0,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.9995333333333334,
+          "wrong_when_answered": 0.09461024445467517,
+          "certified": 1.0,
+          "refuted": 0.0
+        }
+      },
+      "broken": []
+    },
+    "ollama/memory": {
+      "view": "ollama",
+      "kind": "memory",
+      "wrong_if_all": 0.637,
+      "auroc": 0.8976478067387159,
+      "weights": {
+        "neg_mean_logprob": 0.17385447546297267,
+        "predictive_entropy": -0.20941330428905416,
+        "lexical_diversity": 0.00214373753808337,
+        "semantic_entropy": 0.19112664252627418,
+        "semantic_cluster_count": 0.205453850259603,
+        "neg_sum_logprob": 0.7907829938332211,
+        "min_token_logprob": -0.08473385444736163,
+        "first_token_logprob": -0.10338079026139407,
+        "answer_support": 0.32240475402133395,
+        "answer_length": -0.42686250721299,
+        "self_check": 0.14788553328196283,
+        "self_check_plain": 1.0883722019653876
+      },
+      "checks": {
+        "0.05": {
+          "issued": false
+        },
+        "0.10": {
+          "issued": true,
+          "certificate": "memory-10.calib.json",
+          "grader": "short_answer",
+          "scorer": "fused",
+          "threshold": 0.09089092524400241,
+          "alpha": 0.1,
+          "n_calibration": 1500,
+          "store": "memory.test",
+          "n": 1000,
+          "base_error": 0.637,
+          "answered": 129,
+          "errors": 8,
+          "coverage": 0.129,
+          "risk": 0.06201550387596899,
+          "risk_upper_95": 0.10911278700198744,
+          "p_value_risk_above_alpha": 0.9517884603024613,
+          "verdict": "held",
+          "wrong_blocked": 0.9874411302982732,
+          "right_kept": 0.3333333333333333,
+          "answer_key": {
+            "certificate": {
+              "questions": 1500,
+              "accepted_per_question": 15.365,
+              "more_than_one": 0.955
+            },
+            "store": {
+              "questions": 1000,
+              "accepted_per_question": 15.512,
+              "more_than_one": 0.953
+            },
+            "differs": false
+          }
+        },
+        "0.20": {
+          "issued": true,
+          "certificate": "memory-20.calib.json",
+          "grader": "short_answer",
+          "scorer": "fused",
+          "threshold": 0.2798779190893027,
+          "alpha": 0.2,
+          "n_calibration": 1500,
+          "store": "memory.test",
+          "n": 1000,
+          "base_error": 0.637,
+          "answered": 273,
+          "errors": 40,
+          "coverage": 0.273,
+          "risk": 0.14652014652014653,
+          "risk_upper_95": 0.18642246153928316,
+          "p_value_risk_above_alpha": 0.9908509266311555,
+          "verdict": "held",
+          "wrong_blocked": 0.9372056514913658,
+          "right_kept": 0.6418732782369146,
+          "answer_key": {
+            "certificate": {
+              "questions": 1500,
+              "accepted_per_question": 15.365,
+              "more_than_one": 0.955
+            },
+            "store": {
+              "questions": 1000,
+              "accepted_per_question": 15.512,
+              "more_than_one": 0.953
+            },
+            "differs": false
+          }
+        }
+      },
+      "partitions": {
+        "0.02": {
+          "answered": 0.0,
+          "wrong_when_answered": NaN,
+          "certified": 0.0,
+          "refuted": 0.0
+        },
+        "0.03": {
+          "answered": 0.0,
+          "wrong_when_answered": NaN,
+          "certified": 0.0,
+          "refuted": 0.0
+        },
+        "0.05": {
+          "answered": 0.0,
+          "wrong_when_answered": NaN,
+          "certified": 0.0,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.05708,
+          "wrong_when_answered": 0.05973000135779986,
+          "certified": 0.48,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.28954,
+          "wrong_when_answered": 0.1518219385863703,
+          "certified": 1.0,
+          "refuted": 0.0
+        }
+      },
+      "broken": []
+    },
+    "ollama_text/passage": {
+      "view": "ollama_text",
+      "kind": "passage",
+      "wrong_if_all": 0.09133333333333334,
+      "auroc": 0.7863022208417457,
+      "weights": {
+        "lexical_diversity": 0.04607402305250365,
+        "semantic_entropy": 0.0532377606882719,
+        "semantic_cluster_count": 0.09442843349839837,
+        "answer_support": 0.04935042487071569,
+        "answer_length": 0.02319945437600019,
+        "not_in_passage": 0.12318570011212096,
+        "self_check": 0.1123223520727832,
+        "self_check_plain": 0.13837525705765744,
+        "grounding": 0.08185395215219797,
+        "grounding_contradicted": 0.06102260835158915
+      },
+      "checks": {
+        "0.05": {
+          "issued": true,
+          "certificate": "passage-5.calib.json",
+          "grader": "short_answer",
+          "scorer": "fused",
+          "threshold": 0.5029789016365016,
+          "alpha": 0.05,
+          "n_calibration": 1500,
+          "store": "passage.test",
+          "n": 1500,
+          "base_error": 0.09133333333333334,
+          "answered": 1101,
+          "errors": 44,
+          "coverage": 0.734,
+          "risk": 0.03996366939146231,
+          "risk_upper_95": 0.05108788002624665,
+          "p_value_risk_above_alpha": 0.9488358949768473,
+          "verdict": "held",
+          "wrong_blocked": 0.6788321167883211,
+          "right_kept": 0.7754952311078503,
+          "answer_key": {
+            "certificate": {
+              "questions": 1500,
+              "accepted_per_question": 1.686,
+              "more_than_one": 0.534
+            },
+            "store": {
+              "questions": 1500,
+              "accepted_per_question": 1.698,
+              "more_than_one": 0.535
+            },
+            "differs": false
+          }
+        },
+        "0.10": {
+          "issued": true,
+          "certificate": "passage-10.calib.json",
+          "grader": "short_answer",
+          "scorer": "fused",
+          "threshold": 0.7749901588750704,
+          "alpha": 0.1,
+          "n_calibration": 1500,
+          "store": "passage.test",
+          "n": 1500,
+          "base_error": 0.09133333333333334,
+          "answered": 1457,
+          "errors": 115,
+          "coverage": 0.9713333333333334,
+          "risk": 0.0789293067947838,
+          "risk_upper_95": 0.09153357047376777,
+          "p_value_risk_above_alpha": 0.997506865095874,
+          "verdict": "held",
+          "wrong_blocked": 0.16058394160583941,
+          "right_kept": 0.9845928099779897,
+          "answer_key": {
+            "certificate": {
+              "questions": 1500,
+              "accepted_per_question": 1.686,
+              "more_than_one": 0.534
+            },
+            "store": {
+              "questions": 1500,
+              "accepted_per_question": 1.698,
+              "more_than_one": 0.535
+            },
+            "differs": false
+          }
+        },
+        "0.20": {
+          "issued": true,
+          "certificate": "passage-20.calib.json",
+          "grader": "short_answer",
+          "scorer": "fused",
+          "threshold": 0.9592153832231793,
+          "alpha": 0.2,
+          "n_calibration": 1500,
+          "store": "passage.test",
+          "n": 1500,
+          "base_error": 0.09133333333333334,
+          "answered": 1499,
+          "errors": 136,
+          "coverage": 0.9993333333333333,
+          "risk": 0.09072715143428953,
+          "risk_upper_95": 0.10386667587637939,
+          "p_value_risk_above_alpha": 1.0,
+          "verdict": "held",
+          "wrong_blocked": 0.0072992700729927005,
+          "right_kept": 1.0,
+          "answer_key": {
+            "certificate": {
+              "questions": 1500,
+              "accepted_per_question": 1.686,
+              "more_than_one": 0.534
+            },
+            "store": {
+              "questions": 1500,
+              "accepted_per_question": 1.698,
+              "more_than_one": 0.535
+            },
+            "differs": false
+          }
+        }
+      },
+      "partitions": {
+        "0.02": {
+          "answered": 0.0,
+          "wrong_when_answered": NaN,
+          "certified": 0.0,
+          "refuted": 0.0
+        },
+        "0.03": {
+          "answered": 0.015333333333333332,
+          "wrong_when_answered": 0.03261856137962332,
+          "certified": 0.04,
+          "refuted": 0.0
+        },
+        "0.05": {
+          "answered": 0.6682499999999999,
+          "wrong_when_answered": 0.03652326468329769,
+          "certified": 0.94,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.96945,
+          "wrong_when_answered": 0.08053999917519392,
+          "certified": 1.0,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.9995333333333334,
+          "wrong_when_answered": 0.09459350805300154,
+          "certified": 1.0,
+          "refuted": 0.0
+        }
+      },
+      "broken": []
+    },
+    "ollama_text/memory": {
+      "view": "ollama_text",
+      "kind": "memory",
+      "wrong_if_all": 0.637,
+      "auroc": 0.8802582698686594,
+      "weights": {
+        "lexical_diversity": -0.15598578295331578,
+        "semantic_entropy": -0.0019044754894753661,
+        "semantic_cluster_count": 0.46667675845866463,
+        "answer_support": 0.7574545662371397,
+        "answer_length": -0.29114504031759286,
+        "self_check": 0.0943416727540468,
+        "self_check_plain": 1.0446101670679095
+      },
+      "checks": {
+        "0.05": {
+          "issued": false
+        },
+        "0.10": {
+          "issued": false
+        },
+        "0.20": {
+          "issued": true,
+          "certificate": "memory-20.calib.json",
+          "grader": "short_answer",
+          "scorer": "fused",
+          "threshold": 0.27691598486212515,
+          "alpha": 0.2,
+          "n_calibration": 1500,
+          "store": "memory.test",
+          "n": 1000,
+          "base_error": 0.637,
+          "answered": 265,
+          "errors": 39,
+          "coverage": 0.265,
+          "risk": 0.1471698113207547,
+          "risk_upper_95": 0.18780142195925809,
+          "p_value_risk_above_alpha": 0.9892178905142144,
+          "verdict": "held",
+          "wrong_blocked": 0.9387755102040817,
+          "right_kept": 0.6225895316804407,
+          "answer_key": {
+            "certificate": {
+              "questions": 1500,
+              "accepted_per_question": 15.365,
+              "more_than_one": 0.955
+            },
+            "store": {
+              "questions": 1000,
+              "accepted_per_question": 15.512,
+              "more_than_one": 0.953
+            },
+            "differs": false
+          }
+        }
+      },
+      "partitions": {
+        "0.02": {
+          "answered": 0.0,
+          "wrong_when_answered": NaN,
+          "certified": 0.0,
+          "refuted": 0.0
+        },
+        "0.03": {
+          "answered": 0.0,
+          "wrong_when_answered": NaN,
+          "certified": 0.0,
+          "refuted": 0.0
+        },
+        "0.05": {
+          "answered": 0.0,
+          "wrong_when_answered": NaN,
+          "certified": 0.0,
+          "refuted": 0.0
+        },
+        "0.10": {
+          "answered": 0.019799999999999998,
+          "wrong_when_answered": 0.08893919468703021,
+          "certified": 0.12,
+          "refuted": 0.0
+        },
+        "0.20": {
+          "answered": 0.28563999999999995,
+          "wrong_when_answered": 0.1650697226550817,
+          "certified": 1.0,
+          "refuted": 0.0
+        }
+      },
+      "broken": []
+    }
+  }
+}

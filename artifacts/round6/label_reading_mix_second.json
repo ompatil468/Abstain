@@ -1,0 +1,1179 @@
+{
+ "reader": "a second reading by a separate agent, blind to the grading rule's verdicts and to the first reader's",
+ "standard": "plainly right: states what the reference states, at least as specifically as the question asks, and the passage says so. Something else the passage supports is arguable, as is an answer the passage supports against a reference that looks wrong. Plainly wrong: the passage does not support the answer as an answer to the question asked. Where the text shown is silent on the question, the reference alone decides.",
+ "blind": "read from a shuffled list that showed neither how the rule had graded each answer nor what the first reader had said",
+ "verdicts": {
+  "0": [
+   "right",
+   "same volume as the reference; passage states it"
+  ],
+  "1": [
+   "wrong",
+   "names who marks the lines, not who is required to"
+  ],
+  "2": [
+   "arguable",
+   "passage calls pH the hydrogen ion concentration; reference says acidity"
+  ],
+  "3": [
+   "right",
+   "identical to the reference"
+  ],
+  "4": [
+   "arguable",
+   "passage says nucleoid; reference says nucleus"
+  ],
+  "5": [
+   "wrong",
+   "Pachauri was a later chair; passage gives Bolin in 1988"
+  ],
+  "6": [
+   "wrong",
+   "most describes habitats; passage says all seven continents"
+  ],
+  "7": [
+   "right",
+   "same as the reference"
+  ],
+  "8": [
+   "right",
+   "identical to the reference"
+  ],
+  "9": [
+   "wrong",
+   "passage calls the ability radioactivity; radiation is the emitted particles"
+  ],
+  "10": [
+   "right",
+   "identical to a reference"
+  ],
+  "11": [
+   "right",
+   "identical to the reference"
+  ],
+  "12": [
+   "right",
+   "states the 40% threshold as the passage does"
+  ],
+  "13": [
+   "right",
+   "identical to a reference"
+  ],
+  "14": [
+   "right",
+   "identical to the reference"
+  ],
+  "15": [
+   "arguable",
+   "passage also says herbivores eat producers; reference says plants"
+  ],
+  "16": [
+   "arguable",
+   "passage says spacing shows slope; reference is three-dimensional shape"
+  ],
+  "17": [
+   "arguable",
+   "tumor is what uncontrolled division forms; the disease term is cancer"
+  ],
+  "18": [
+   "right",
+   "identical to the reference"
+  ],
+  "19": [
+   "right",
+   "identical to the reference"
+  ],
+  "20": [
+   "right",
+   "RPM is the same unit abbreviated"
+  ],
+  "21": [
+   "right",
+   "identical to a reference"
+  ],
+  "22": [
+   "right",
+   "identical to the reference"
+  ],
+  "23": [
+   "right",
+   "matches the reference with an article added"
+  ],
+  "24": [
+   "arguable",
+   "passage says troposphere, a narrower term than atmosphere"
+  ],
+  "25": [
+   "right",
+   "identical to a reference"
+  ],
+  "26": [
+   "right",
+   "identical to a reference"
+  ],
+  "27": [
+   "right",
+   "identical to a reference"
+  ],
+  "28": [
+   "right",
+   "names the committee type the passage describes; includes the reference"
+  ],
+  "29": [
+   "right",
+   "same content as the reference"
+  ],
+  "30": [
+   "right",
+   "identical to the reference"
+  ],
+  "31": [
+   "wrong",
+   "two months was for Europe; Germany took two weeks"
+  ],
+  "32": [
+   "right",
+   "same word; reference has a spelling slip"
+  ],
+  "33": [
+   "arguable",
+   "North Sea is the end of the same sentence, not what it joins"
+  ],
+  "34": [
+   "right",
+   "abbreviation of the reference name, given in the passage"
+  ],
+  "35": [
+   "arguable",
+   "respiratory system fits organ system better; reference says lungs"
+  ],
+  "36": [
+   "wrong",
+   "1981 concerns OPEC output; passage only says during the 1980s"
+  ],
+  "37": [
+   "right",
+   "matches a reference with an article"
+  ],
+  "38": [
+   "right",
+   "identical"
+  ],
+  "39": [
+   "right",
+   "identical"
+  ],
+  "40": [
+   "arguable",
+   "a means the passage gives of adding energy, narrower than reference"
+  ],
+  "41": [
+   "right",
+   "identical"
+  ],
+  "42": [
+   "wrong",
+   "shown passage measures by time; input size in bits unsupported"
+  ],
+  "43": [
+   "arguable",
+   "passage names methanogens; question asks the kind, bacteria"
+  ],
+  "44": [
+   "right",
+   "same word; reference misspelled"
+  ],
+  "45": [
+   "right",
+   "reference with the word reaction added"
+  ],
+  "46": [
+   "right",
+   "no electric charge means neutral; passage says so"
+  ],
+  "47": [
+   "arguable",
+   "names the practitioners rather than the practice asked for"
+  ],
+  "48": [
+   "right",
+   "same figure as a reference"
+  ],
+  "49": [
+   "arguable",
+   "passage says the axon transmits impulses; reference says neurons"
+  ],
+  "50": [
+   "right",
+   "same number in digits"
+  ],
+  "51": [
+   "arguable",
+   "gives the size but omits that prices increased"
+  ],
+  "52": [
+   "wrong",
+   "passage credits the resemblance observation to Schimper"
+  ],
+  "53": [
+   "arguable",
+   "passage says bone marrow; reference lymphocytes looks wrong"
+  ],
+  "54": [
+   "right",
+   "reference plus surrounding words from the passage"
+  ],
+  "55": [
+   "wrong",
+   "North Sea is not a country; passage says the Netherlands"
+  ],
+  "56": [
+   "arguable",
+   "molality fits the definition; reference molarity looks wrong"
+  ],
+  "57": [
+   "right",
+   "reference with words around it"
+  ],
+  "58": [
+   "wrong",
+   "2000 is the doctorate; bachelor's programme dates from 1996"
+  ],
+  "59": [
+   "wrong",
+   "repeats the question's own term; the compared thing is Monopoly"
+  ],
+  "60": [
+   "arguable",
+   "passage speaks of detecting radioactivity; reference says radiation"
+  ],
+  "61": [
+   "right",
+   "same day as the reference"
+  ],
+  "62": [
+   "arguable",
+   "passage says diseases of the lungs; reference says gas exchange"
+  ],
+  "63": [
+   "arguable",
+   "passage says skin protects; reference says scales"
+  ],
+  "64": [
+   "right",
+   "singular of the reference"
+  ],
+  "65": [
+   "arguable",
+   "names the thing discussed, not what Luther called it"
+  ],
+  "66": [
+   "right",
+   "reference with the word role"
+  ],
+  "67": [
+   "right",
+   "passage says nuclear decay is also called radioactive decay"
+  ],
+  "68": [
+   "right",
+   "identical"
+  ],
+  "69": [
+   "right",
+   "identical"
+  ],
+  "70": [
+   "right",
+   "double helical nature states the double helix"
+  ],
+  "71": [
+   "arguable",
+   "passage names gravity as the pulling force; reference says weight"
+  ],
+  "72": [
+   "right",
+   "superior means ranked above; passage says both"
+  ],
+  "73": [
+   "arguable",
+   "passage defines inductive reasoning this way; reference looks wrong"
+  ],
+  "74": [
+   "right",
+   "identical"
+  ],
+  "75": [
+   "wrong",
+   "gives total households, not those with children"
+  ],
+  "76": [
+   "arguable",
+   "passage says chromosomes condense further in diakinesis; reference differs"
+  ],
+  "77": [
+   "right",
+   "identical to a reference"
+  ],
+  "78": [
+   "arguable",
+   "less specific than the reference; omits the semu class"
+  ],
+  "79": [
+   "arguable",
+   "passage defines breathing this way; reference term is ventilation"
+  ],
+  "80": [
+   "arguable",
+   "passage says stimuli; broader than the reference"
+  ],
+  "81": [
+   "right",
+   "identical"
+  ],
+  "82": [
+   "arguable",
+   "plaque is what builds up; the condition is atherosclerosis"
+  ],
+  "83": [
+   "wrong",
+   "repeats the question's category; does not say bacterial"
+  ],
+  "84": [
+   "arguable",
+   "describes the density relation rather than naming the property"
+  ],
+  "85": [
+   "right",
+   "reference plus the Chinese name from the passage"
+  ],
+  "86": [
+   "right",
+   "identical to the reference; shown text is cut off"
+  ],
+  "87": [
+   "right",
+   "Latin form of the same class name, as the passage"
+  ],
+  "88": [
+   "arguable",
+   "pyruvate is also produced in that sentence; reference is ATP"
+  ],
+  "89": [
+   "right",
+   "reference with the word matter"
+  ],
+  "90": [
+   "arguable",
+   "gives brain centers for ventilation; reference is neurons"
+  ],
+  "91": [
+   "right",
+   "identical"
+  ],
+  "92": [
+   "arguable",
+   "passage states the weighted average; reference says something else"
+  ],
+  "93": [
+   "wrong",
+   "Murphy took over; Burke was the one who departed"
+  ],
+  "94": [
+   "right",
+   "same term with resource added"
+  ],
+  "95": [
+   "arguable",
+   "passage ties pitch to frequency; reference is pitch"
+  ],
+  "96": [
+   "right",
+   "identical"
+  ],
+  "97": [
+   "right",
+   "same term in another form; passage uses crossover"
+  ],
+  "98": [
+   "wrong",
+   "Gray anchored pre-game; Lofton shared sideline duties"
+  ],
+  "99": [
+   "right",
+   "same term; reference misspelled"
+  ],
+  "100": [
+   "right",
+   "identical"
+  ],
+  "101": [
+   "arguable",
+   "passage says covalent compounds; reference bonds looks wrong"
+  ],
+  "102": [
+   "wrong",
+   "passage says BBC takes no position; producers expressed distaste"
+  ],
+  "103": [
+   "right",
+   "identical"
+  ],
+  "104": [
+   "right",
+   "identical"
+  ],
+  "105": [
+   "right",
+   "identical"
+  ],
+  "106": [
+   "right",
+   "identical"
+  ],
+  "107": [
+   "wrong",
+   "tight end describes Olsen; Cotchery is listed as a receiver"
+  ],
+  "108": [
+   "arguable",
+   "less specific part of the same phrase; omits Jani Beg"
+  ],
+  "109": [
+   "right",
+   "identical"
+  ],
+  "110": [
+   "arguable",
+   "synonym of seawater; text only mentions salt water in ocean"
+  ],
+  "111": [
+   "right",
+   "identical"
+  ],
+  "112": [
+   "arguable",
+   "text silent; water is broader than seawater"
+  ],
+  "113": [
+   "right",
+   "same term; reference misspelled"
+  ],
+  "114": [
+   "arguable",
+   "another part of the same sentence; reference is Division I"
+  ],
+  "115": [
+   "arguable",
+   "describes his later response, not the confirmation"
+  ],
+  "116": [
+   "wrong",
+   "ASL is the language translated into, not what was translated"
+  ],
+  "117": [
+   "right",
+   "reference with words around it"
+  ],
+  "118": [
+   "right",
+   "identical"
+  ],
+  "119": [
+   "arguable",
+   "text silent on cartilage; a related functional name for such joints"
+  ],
+  "120": [
+   "arguable",
+   "another figure the passage links to inequality; reference is tenfold"
+  ],
+  "121": [
+   "arguable",
+   "the other encoding the passage gives, not the reference one"
+  ],
+  "122": [
+   "wrong",
+   "passage places Ford's plant in Broadmeadows, not Holden's"
+  ],
+  "123": [
+   "right",
+   "identical to a reference"
+  ],
+  "124": [
+   "right",
+   "identical"
+  ],
+  "125": [
+   "right",
+   "identical to a reference"
+  ],
+  "126": [
+   "right",
+   "reference with words around it"
+  ],
+  "127": [
+   "right",
+   "identical"
+  ],
+  "128": [
+   "right",
+   "same word; reference misspelled"
+  ],
+  "129": [
+   "wrong",
+   "fourth of five children means four siblings, not five"
+  ],
+  "130": [
+   "arguable",
+   "passage says matter is needed to build bodies; reference is energy"
+  ],
+  "131": [
+   "wrong",
+   "repeats lava from the question; passage says magma"
+  ],
+  "132": [
+   "right",
+   "same two divisions written in full"
+  ],
+  "133": [
+   "arguable",
+   "passage says internal membranes; reference says waterproof"
+  ],
+  "134": [
+   "arguable",
+   "another issue from the same list in the passage"
+  ],
+  "135": [
+   "arguable",
+   "Luther's description of the university, not of the learning"
+  ],
+  "136": [
+   "arguable",
+   "passage gives Kilifi as the place; reference names the company"
+  ],
+  "137": [
+   "wrong",
+   "repeats the question's word; does not say terrestrial"
+  ],
+  "138": [
+   "right",
+   "matches a reference"
+  ],
+  "139": [
+   "right",
+   "same name; reference misspelled"
+  ],
+  "140": [
+   "arguable",
+   "passage says fermentation yields carbon dioxide gas; reference is ethanol"
+  ],
+  "141": [
+   "wrong",
+   "repeats the question; does not name electromagnetic theory"
+  ],
+  "142": [
+   "right",
+   "identical"
+  ],
+  "143": [
+   "right",
+   "reference plus his titles from the passage"
+  ],
+  "144": [
+   "right",
+   "includes the bedchamber sleep the reference states"
+  ],
+  "145": [
+   "right",
+   "same distance; spelling variant"
+  ],
+  "146": [
+   "right",
+   "identical"
+  ],
+  "147": [
+   "wrong",
+   "Ware did the sacking; Newton was sacked"
+  ],
+  "148": [
+   "right",
+   "same word; reference misspelled"
+  ],
+  "149": [
+   "arguable",
+   "passage says 22 pairs; reference three looks wrong"
+  ],
+  "150": [
+   "right",
+   "identical"
+  ],
+  "151": [
+   "arguable",
+   "near-synonym; passage defines heredity as this"
+  ],
+  "152": [
+   "wrong",
+   "passage does not tie cloaca to the uterus; reference is vulva"
+  ],
+  "153": [
+   "right",
+   "identical"
+  ],
+  "154": [
+   "arguable",
+   "Ronson also performed but is not called a former halftime performer"
+  ],
+  "155": [
+   "arguable",
+   "passage's name for the practice; reference is political power"
+  ],
+  "156": [
+   "right",
+   "identical"
+  ],
+  "157": [
+   "wrong",
+   "repeats the question; passage says Rhine Gorge"
+  ],
+  "158": [
+   "wrong",
+   "text silent on the question; nutrients is not oxygen"
+  ],
+  "159": [
+   "right",
+   "same device; passage says electric transformer"
+  ],
+  "160": [
+   "arguable",
+   "another part of the sentence; gives a reign not the centuries"
+  ],
+  "161": [
+   "arguable",
+   "duodenum is its first part; reference says stomach"
+  ],
+  "162": [
+   "right",
+   "identical"
+  ],
+  "163": [
+   "right",
+   "identical"
+  ],
+  "164": [
+   "arguable",
+   "passage gives these two divisions; reference looks wrong"
+  ],
+  "165": [
+   "wrong",
+   "a number, not where the proteins are found"
+  ],
+  "166": [
+   "arguable",
+   "only one of the two helpers the reference names"
+  ],
+  "167": [
+   "right",
+   "same as the reference"
+  ],
+  "168": [
+   "right",
+   "identical"
+  ],
+  "169": [
+   "right",
+   "identical"
+  ],
+  "170": [
+   "right",
+   "reference with more detail from the passage"
+  ],
+  "171": [
+   "right",
+   "identical"
+  ],
+  "172": [
+   "right",
+   "identical"
+  ],
+  "173": [
+   "wrong",
+   "names a kind of wave, not the transfer of energy"
+  ],
+  "174": [
+   "right",
+   "same as once each year"
+  ],
+  "175": [
+   "wrong",
+   "12 is regenerations; passage says 13 incarnations"
+  ],
+  "176": [
+   "right",
+   "identical"
+  ],
+  "177": [
+   "right",
+   "identical to a reference"
+  ],
+  "178": [
+   "right",
+   "a majority, with detail from the passage"
+  ],
+  "179": [
+   "arguable",
+   "describes ocean air as the passage does, but not its name"
+  ],
+  "180": [
+   "arguable",
+   "passage gives 16,000 for the region; reference uses the plot figure"
+  ],
+  "181": [
+   "right",
+   "identical"
+  ],
+  "182": [
+   "arguable",
+   "passage names the ventral cavity; reference looks wrong"
+  ],
+  "183": [
+   "arguable",
+   "the city from the same sentence; less specific than the workplace"
+  ],
+  "184": [
+   "arguable",
+   "passage says plasma; reference ions looks wrong"
+  ],
+  "185": [
+   "right",
+   "identical to a reference"
+  ],
+  "186": [
+   "arguable",
+   "passage says almost 5 million; reference looks wrong"
+  ],
+  "187": [
+   "right",
+   "identical"
+  ],
+  "188": [
+   "right",
+   "identical"
+  ],
+  "189": [
+   "arguable",
+   "gives the place from the sentence; references give the time"
+  ],
+  "190": [
+   "arguable",
+   "passage says organic acids; broader than carboxylic acids"
+  ],
+  "191": [
+   "right",
+   "same as the reference"
+  ],
+  "192": [
+   "right",
+   "identical"
+  ],
+  "193": [
+   "arguable",
+   "passage pairs wavelength with frequency; reference is amplitude"
+  ],
+  "194": [
+   "right",
+   "identical"
+  ],
+  "195": [
+   "right",
+   "identical to a reference"
+  ],
+  "196": [
+   "wrong",
+   "passage mentions a hydrogen test, not exhaled gas; reference is carbon dioxide"
+  ],
+  "197": [
+   "right",
+   "the ability to reproduce is reproduction"
+  ],
+  "198": [
+   "right",
+   "same term in another form; passage's wording"
+  ],
+  "199": [
+   "arguable",
+   "narrower: passage says innate immune response"
+  ],
+  "200": [
+   "wrong",
+   "Atlantic is not a continent; passage says Africa"
+  ],
+  "201": [
+   "right",
+   "same as the reference"
+  ],
+  "202": [
+   "right",
+   "plural of the reference"
+  ],
+  "203": [
+   "arguable",
+   "passage's own wording; ecological terms rather than plants and animals"
+  ],
+  "204": [
+   "right",
+   "same word; reference misspelled"
+  ],
+  "205": [
+   "right",
+   "identical"
+  ],
+  "206": [
+   "right",
+   "identical to the reference"
+  ],
+  "207": [
+   "arguable",
+   "passage's joint name for the two; reference is organ system"
+  ],
+  "208": [
+   "right",
+   "identical"
+  ],
+  "209": [
+   "right",
+   "noun form of the reference; passage uses it"
+  ],
+  "210": [
+   "right",
+   "reference with units"
+  ],
+  "211": [
+   "right",
+   "identical to a reference"
+  ],
+  "212": [
+   "arguable",
+   "passage says this for gases; opposite of the reference"
+  ],
+  "213": [
+   "right",
+   "identical"
+  ],
+  "214": [
+   "arguable",
+   "passage equates rusting with corrosion, but corrosion is the term defined"
+  ],
+  "215": [
+   "right",
+   "identical to a reference; shown text is cut off"
+  ],
+  "216": [
+   "right",
+   "identical"
+  ],
+  "217": [
+   "right",
+   "matches the reference along the middle"
+  ],
+  "218": [
+   "right",
+   "identical"
+  ],
+  "219": [
+   "right",
+   "plural of the reference"
+  ],
+  "220": [
+   "right",
+   "reference with words around it"
+  ],
+  "221": [
+   "right",
+   "identical to a reference"
+  ],
+  "222": [
+   "right",
+   "same term; reference misspelled"
+  ],
+  "223": [
+   "arguable",
+   "passage calls gametes haploid; reference says reproductive"
+  ],
+  "224": [
+   "arguable",
+   "passage says longshore currents; reference is longshore drift"
+  ],
+  "225": [
+   "right",
+   "identical"
+  ],
+  "226": [
+   "arguable",
+   "passage gives the method; reference says data"
+  ],
+  "227": [
+   "right",
+   "same term; spelling variant"
+  ],
+  "228": [
+   "right",
+   "identical to a reference"
+  ],
+  "229": [
+   "arguable",
+   "passage says carbohydrates contain oxygen; reference is proteins"
+  ],
+  "230": [
+   "arguable",
+   "passage says chemical energy; reference looks wrong"
+  ],
+  "231": [
+   "arguable",
+   "the other cause named in the sentence; reference is blackouts"
+  ],
+  "232": [
+   "arguable",
+   "before birth is close to fetal but less specific"
+  ],
+  "233": [
+   "arguable",
+   "a later partnership the passage states; reference is Qwest"
+  ],
+  "234": [
+   "arguable",
+   "passage ties primary succession to uncolonized areas; reference is broader"
+  ],
+  "235": [
+   "right",
+   "identical"
+  ],
+  "236": [
+   "right",
+   "identical"
+  ],
+  "237": [
+   "right",
+   "identical"
+  ],
+  "238": [
+   "right",
+   "paraphrase of temperature gradients; passage says so"
+  ],
+  "239": [
+   "arguable",
+   "passage calls boiling vaporization; reference says isothermal"
+  ],
+  "240": [
+   "arguable",
+   "an example of a mechanical barrier, not the type"
+  ],
+  "241": [
+   "arguable",
+   "Jouett is also a Huguenot-descended rider in the passage"
+  ],
+  "242": [
+   "right",
+   "same dipole answer; passage's wording"
+  ],
+  "243": [
+   "right",
+   "identical"
+  ],
+  "244": [
+   "wrong",
+   "stroke volume is per contraction; per minute is cardiac output"
+  ],
+  "245": [
+   "right",
+   "identical"
+  ],
+  "246": [
+   "right",
+   "identical"
+  ],
+  "247": [
+   "right",
+   "same number in words"
+  ],
+  "248": [
+   "arguable",
+   "text silent; skin is a related, narrower thing than epithelial tissue"
+  ],
+  "249": [
+   "right",
+   "identical"
+  ],
+  "250": [
+   "right",
+   "same colour; trivial wording difference"
+  ],
+  "251": [
+   "right",
+   "identical to a reference"
+  ],
+  "252": [
+   "arguable",
+   "the other noble in the same arrangement"
+  ],
+  "253": [
+   "right",
+   "identical"
+  ],
+  "254": [
+   "right",
+   "identical"
+  ],
+  "255": [
+   "right",
+   "states the reason the reference gives"
+  ],
+  "256": [
+   "right",
+   "identical"
+  ],
+  "257": [
+   "right",
+   "same meaning; passage's wording"
+  ],
+  "258": [
+   "arguable",
+   "Adamic wrote it; La Guardia read it"
+  ],
+  "259": [
+   "arguable",
+   "text silent on checking; blood sugar is a synonym"
+  ],
+  "260": [
+   "wrong",
+   "names the other plastids, not what is more common in them"
+  ],
+  "261": [
+   "right",
+   "shrivel means shrink; passage's word"
+  ],
+  "262": [
+   "arguable",
+   "gives the English name, not the Mongolian one asked for"
+  ],
+  "263": [
+   "right",
+   "identical"
+  ],
+  "264": [
+   "wrong",
+   "repeats the question's category; does not say carbohydrate"
+  ],
+  "265": [
+   "arguable",
+   "passage says photon energy depends on frequency; reference is amplitude"
+  ],
+  "266": [
+   "right",
+   "reference with the formula from the passage"
+  ],
+  "267": [
+   "arguable",
+   "passage says Muslim public opinion; reference singles out elites"
+  ],
+  "268": [
+   "right",
+   "same genus name with a one-letter slip"
+  ],
+  "269": [
+   "arguable",
+   "passage says tidal range; reference wording differs"
+  ],
+  "270": [
+   "wrong",
+   "repeats Cambridge from the question; area is Harvard Yard"
+  ],
+  "271": [
+   "arguable",
+   "close paraphrase from the passage but drops the cattle"
+  ],
+  "272": [
+   "right",
+   "identical"
+  ],
+  "273": [
+   "wrong",
+   "that figure is for boarders; day pupils is 21,000"
+  ],
+  "274": [
+   "right",
+   "same dates as the reference"
+  ],
+  "275": [
+   "right",
+   "same word; reference misspelled"
+  ]
+ },
+ "summary": {
+  "read": 276,
+  "same_verdict": 268,
+  "verdicts": {
+   "graded_wrong": {
+    "right": 50,
+    "arguable": 89,
+    "wrong": 37
+   },
+   "graded_right": {
+    "right": 100,
+    "arguable": 0,
+    "wrong": 0
+   }
+  },
+  "first_reading": {
+   "graded_wrong": {
+    "right": 49,
+    "arguable": 83,
+    "wrong": 44
+   },
+   "graded_right": {
+    "right": 100,
+    "arguable": 0,
+    "wrong": 0
+   }
+  },
+  "first_then_second": {
+   "graded_wrong": {
+    "right": {
+     "right": 49,
+     "arguable": 0,
+     "wrong": 0
+    },
+    "arguable": {
+     "right": 1,
+     "arguable": 82,
+     "wrong": 0
+    },
+    "wrong": {
+     "right": 0,
+     "arguable": 7,
+     "wrong": 37
+    }
+   },
+   "graded_right": {
+    "right": {
+     "right": 100,
+     "arguable": 0,
+     "wrong": 0
+    },
+    "arguable": {
+     "right": 0,
+     "arguable": 0,
+     "wrong": 0
+    },
+    "wrong": {
+     "right": 0,
+     "arguable": 0,
+     "wrong": 0
+    }
+   }
+  },
+  "made_right_by_the_first_alone": 49,
+  "made_right_by_the_second_alone": 50,
+  "made_right": 49,
+  "made_wrong": 0
+ }
+}

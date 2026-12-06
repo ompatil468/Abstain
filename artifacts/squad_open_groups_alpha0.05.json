@@ -1,0 +1,130 @@
+{
+  "scorer": "fused",
+  "alpha": 0.05,
+  "splits": 50,
+  "overall": {
+    "marginal_coverage": 0.7845666666666666,
+    "marginal_risk": 0.037302969792242,
+    "grouped_coverage": 0.11591666666666667,
+    "grouped_risk": 0.03177570093457944
+  },
+  "groups": [
+    {
+      "group": "what",
+      "n": 1718,
+      "marginal_coverage": 0.7626237551473379,
+      "marginal_risk": 0.04714127063148623,
+      "grouped_certified_rate": 0.52,
+      "grouped_coverage": 0.19502935077830671,
+      "grouped_risk": 0.03159628631326745
+    },
+    {
+      "group": "who",
+      "n": 312,
+      "marginal_coverage": 0.8496385542168675,
+      "marginal_risk": 0.027226318774815655,
+      "grouped_certified_rate": 0.06,
+      "grouped_coverage": 0.044497991967871485,
+      "grouped_risk": 0.036101083032490974
+    },
+    {
+      "group": "when",
+      "n": 198,
+      "marginal_coverage": 0.9120609186931957,
+      "marginal_risk": 0.01966065176407218,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "which",
+      "n": 185,
+      "marginal_coverage": 0.8021650879566983,
+      "marginal_risk": 0.019568151147098516,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "how_many",
+      "n": 182,
+      "marginal_coverage": 0.8521857923497268,
+      "marginal_risk": 0.028214171208720745,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "where",
+      "n": 141,
+      "marginal_coverage": 0.7818566890222379,
+      "marginal_risk": 0.02167042889390519,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "how",
+      "n": 100,
+      "marginal_coverage": 0.6056196688409433,
+      "marginal_risk": 0.033140016570008285,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "how_much",
+      "n": 49,
+      "marginal_coverage": 0.8944162436548223,
+      "marginal_risk": 0.0,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "why",
+      "n": 40,
+      "marginal_coverage": 0.39974779319041615,
+      "marginal_risk": 0.17034700315457413,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "other",
+      "n": 25,
+      "marginal_coverage": 0.6083499005964215,
+      "marginal_risk": 0.06535947712418301,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "how_long",
+      "n": 22,
+      "marginal_coverage": 0.9403669724770642,
+      "marginal_risk": 0.0,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "whose",
+      "n": 15,
+      "marginal_coverage": 0.9241379310344827,
+      "marginal_risk": 0.0,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    },
+    {
+      "group": "whom",
+      "n": 13,
+      "marginal_coverage": 0.9890909090909091,
+      "marginal_risk": 0.0,
+      "grouped_certified_rate": 0.0,
+      "grouped_coverage": 0.0,
+      "grouped_risk": NaN
+    }
+  ]
+}

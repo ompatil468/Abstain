@@ -1,0 +1,95 @@
+{
+  "view": "1.5b_probabilities",
+  "kind": "memory",
+  "wrong_if_all": 0.639,
+  "auroc": 0.8710545823416955,
+  "weights": {
+    "neg_mean_logprob": 0.17681305150034038,
+    "predictive_entropy": 0.0599377762321715,
+    "lexical_diversity": 0.12755492570359353,
+    "semantic_entropy": 0.14018601826197338,
+    "semantic_cluster_count": 0.11358341557943043,
+    "neg_sum_logprob": 0.10502769932400707,
+    "min_token_logprob": 0.22170545714832005,
+    "first_token_logprob": 0.17714928083774284,
+    "answer_support": 0.15374915083792215,
+    "answer_length": -0.16215408340215828,
+    "self_check": 0.543526595118627,
+    "self_check_plain": 0.4259806360149145
+  },
+  "checks": {
+    "0.05": {
+      "issued": false
+    },
+    "0.10": {
+      "issued": false
+    },
+    "0.20": {
+      "issued": true,
+      "certificate": "memory-20.calib.json",
+      "grader": "short_answer",
+      "scorer": "fused",
+      "threshold": 0.25510492993703515,
+      "alpha": 0.2,
+      "n_calibration": 1500,
+      "store": "memory.test",
+      "n": 1000,
+      "base_error": 0.639,
+      "answered": 245,
+      "errors": 43,
+      "coverage": 0.245,
+      "risk": 0.17551020408163265,
+      "risk_upper_95": 0.2204149313068962,
+      "p_value_risk_above_alpha": 0.8508042668249631,
+      "verdict": "held",
+      "wrong_blocked": 0.9327073552425665,
+      "right_kept": 0.5595567867036011,
+      "answer_key": {
+        "certificate": {
+          "questions": 1500,
+          "accepted_per_question": 15.365,
+          "more_than_one": 0.955
+        },
+        "store": {
+          "questions": 1000,
+          "accepted_per_question": 15.512,
+          "more_than_one": 0.953
+        },
+        "differs": false
+      }
+    }
+  },
+  "partitions": {
+    "0.02": {
+      "answered": 0.0,
+      "wrong_when_answered": NaN,
+      "certified": 0.0,
+      "refuted": 0.0
+    },
+    "0.03": {
+      "answered": 0.0,
+      "wrong_when_answered": NaN,
+      "certified": 0.0,
+      "refuted": 0.0
+    },
+    "0.05": {
+      "answered": 0.0,
+      "wrong_when_answered": NaN,
+      "certified": 0.0,
+      "refuted": 0.0
+    },
+    "0.10": {
+      "answered": 0.015380000000000003,
+      "wrong_when_answered": 0.06292646862215547,
+      "certified": 0.24,
+      "refuted": 0.0
+    },
+    "0.20": {
+      "answered": 0.24592,
+      "wrong_when_answered": 0.15206561384223505,
+      "certified": 1.0,
+      "refuted": 0.0
+    }
+  },
+  "broken": []
+}

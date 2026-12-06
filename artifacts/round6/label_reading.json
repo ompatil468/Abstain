@@ -1,0 +1,960 @@
+{
+ "reader": "Claude, the assistant that built the system; one reading, 2026-10-11, before any analysis used it",
+ "standard": "plainly right: states what the reference states, at least as specifically as the question asks, and the passage says so. Something else the passage supports is arguable, as is an answer the passage supports against a reference that looks wrong.",
+ "blind": "read in a shuffled order without being shown how the rule had graded each answer",
+ "verdicts": {
+  "0": [
+   "wrong",
+   "repeats the question"
+  ],
+  "1": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "2": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "3": [
+   "arguable",
+   "another actor the passage names"
+  ],
+  "4": [
+   "right",
+   "a yard or more back is one yard"
+  ],
+  "5": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "6": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "7": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "8": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "9": [
+   "right",
+   "says the DVD, in a sentence"
+  ],
+  "10": [
+   "arguable",
+   "the reaction without the word support"
+  ],
+  "11": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "12": [
+   "arguable",
+   "the other child the passage names"
+  ],
+  "13": [
+   "wrong",
+   "repeats the question"
+  ],
+  "14": [
+   "right",
+   "soaking in water, and the rest of the process"
+  ],
+  "15": [
+   "right",
+   "resigned"
+  ],
+  "16": [
+   "wrong",
+   "the wrong language's figure"
+  ],
+  "17": [
+   "arguable",
+   "the other half of the response"
+  ],
+  "18": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "19": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "20": [
+   "arguable",
+   "the passage's own reason; the reference looks wrong"
+  ],
+  "21": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "22": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "23": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "24": [
+   "right",
+   "tied, with the two other ways the passage lists"
+  ],
+  "25": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "26": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "27": [
+   "arguable",
+   "the reason behind the reference"
+  ],
+  "28": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "29": [
+   "arguable",
+   "the occasion, not the purpose"
+  ],
+  "30": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "31": [
+   "right",
+   "the Soviet radio signals, in the passage's clause"
+  ],
+  "32": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "33": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "34": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "35": [
+   "arguable",
+   "the passage's vaguer date"
+  ],
+  "36": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "37": [
+   "right",
+   "as a pointer; where it was mounted is not what was asked"
+  ],
+  "38": [
+   "right",
+   "the Sumerian name the passage glosses as the reference"
+  ],
+  "39": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "40": [
+   "arguable",
+   "another measure of size"
+  ],
+  "41": [
+   "arguable",
+   "the consequence the passage draws from the reference"
+  ],
+  "42": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "43": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "44": [
+   "wrong",
+   "names the balloon, not the tether"
+  ],
+  "45": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "46": [
+   "wrong",
+   "repeats the question"
+  ],
+  "47": [
+   "arguable",
+   "at the bottom, without the comparison"
+  ],
+  "48": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "49": [
+   "wrong",
+   "the year, not the thing"
+  ],
+  "50": [
+   "arguable",
+   "cleared, where the reference says the case collapsed"
+  ],
+  "51": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "52": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "53": [
+   "wrong",
+   "the Lions' interval, not the Triple Crown's"
+  ],
+  "54": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "55": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "56": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "57": [
+   "arguable",
+   "appearance, where the reference lists features"
+  ],
+  "58": [
+   "wrong",
+   "does not say where"
+  ],
+  "59": [
+   "arguable",
+   "the other half of the sentence"
+  ],
+  "60": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "61": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "62": [
+   "arguable",
+   "the purpose behind the reference"
+  ],
+  "63": [
+   "arguable",
+   "the first half of the reference"
+  ],
+  "64": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "65": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "66": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "67": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "68": [
+   "arguable",
+   "the stated reason, where the reference is the mechanism"
+  ],
+  "69": [
+   "arguable",
+   "the wording itself, where the reference characterises it"
+  ],
+  "70": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "71": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "72": [
+   "wrong",
+   "not the term asked for"
+  ],
+  "73": [
+   "wrong",
+   "per-head rank, not the economy's"
+  ],
+  "74": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "75": [
+   "arguable",
+   "100 where the passage says over 100"
+  ],
+  "76": [
+   "arguable",
+   "the nearer purpose"
+  ],
+  "77": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "78": [
+   "arguable",
+   "another claim about another group"
+  ],
+  "79": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "80": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "81": [
+   "wrong",
+   "repeats the question"
+  ],
+  "82": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "83": [
+   "arguable",
+   "an earlier response the passage gives"
+  ],
+  "84": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "85": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "86": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "87": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "88": [
+   "arguable",
+   "one of the two things in the reference"
+  ],
+  "89": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "90": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "91": [
+   "wrong",
+   "does not answer"
+  ],
+  "92": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "93": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "94": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "95": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "96": [
+   "wrong",
+   "the cause the question sets aside"
+  ],
+  "97": [
+   "arguable",
+   "the condition, where the reference restates the failure"
+  ],
+  "98": [
+   "arguable",
+   "the legal ground, where the reference is the fact"
+  ],
+  "99": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "100": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "101": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "102": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "103": [
+   "wrong",
+   "the process, not the balance"
+  ],
+  "104": [
+   "arguable",
+   "the Queen's view, not the family's"
+  ],
+  "105": [
+   "arguable",
+   "the reason behind the reference"
+  ],
+  "106": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "107": [
+   "arguable",
+   "another country the passage names"
+  ],
+  "108": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "109": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "110": [
+   "wrong",
+   "names the process, not its cause"
+  ],
+  "111": [
+   "arguable",
+   "another historic site the passage names"
+  ],
+  "112": [
+   "arguable",
+   "poverty, where the reference is soap and water"
+  ],
+  "113": [
+   "arguable",
+   "lower-class, where the question asks rich or poor"
+  ],
+  "114": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "115": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "116": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "117": [
+   "wrong",
+   "repeats the question"
+  ],
+  "118": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "119": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "120": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "121": [
+   "arguable",
+   "what they derive from, not that it was independent"
+  ],
+  "122": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "123": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "124": [
+   "wrong",
+   "the other devices' route"
+  ],
+  "125": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "126": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "127": [
+   "arguable",
+   "another statement about its early use"
+  ],
+  "128": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "129": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "130": [
+   "right",
+   "a 91% negative response is a poor reception"
+  ],
+  "131": [
+   "arguable",
+   "proximity, where the reference is policy"
+  ],
+  "132": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "133": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "134": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "135": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "136": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "137": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "138": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "139": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "140": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "141": [
+   "arguable",
+   "where they were bought, not how"
+  ],
+  "142": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "143": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "144": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "145": [
+   "wrong",
+   "the opposite"
+  ],
+  "146": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "147": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "148": [
+   "arguable",
+   "one of the two things in the reference"
+  ],
+  "149": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "150": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "151": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "152": [
+   "arguable",
+   "the passage's reason for the colour; the reference is the agenda"
+  ],
+  "153": [
+   "arguable",
+   "another reason the passage gives"
+  ],
+  "154": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "155": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "156": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "157": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "158": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "159": [
+   "arguable",
+   "the classification code"
+  ],
+  "160": [
+   "arguable",
+   "appearance; the reference is a simile"
+  ],
+  "161": [
+   "arguable",
+   "buoyancy, where the reference is what buoyancy allows"
+  ],
+  "162": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "163": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "164": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "165": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "166": [
+   "right",
+   "convergent evolution is what the passage calls arising independently"
+  ],
+  "167": [
+   "arguable",
+   "another reason the passage quotes"
+  ],
+  "168": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "169": [
+   "arguable",
+   "the grounds given, without the refusal"
+  ],
+  "170": [
+   "arguable",
+   "quinary is what the passage says; the reference looks wrong"
+  ],
+  "171": [
+   "wrong",
+   "a date, not a manner"
+  ],
+  "172": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "173": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "174": [
+   "arguable",
+   "the method's name, where the reference describes it"
+  ],
+  "175": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "176": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "177": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "178": [
+   "wrong",
+   "a peak's height, not the plateau's"
+  ],
+  "179": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "180": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "181": [
+   "arguable",
+   "another view the passage reports"
+  ],
+  "182": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "183": [
+   "arguable",
+   "another cause the passage gives"
+  ],
+  "184": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "185": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "186": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "187": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "188": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "189": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "190": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "191": [
+   "arguable",
+   "the form the copper takes, not what mobilises it"
+  ],
+  "192": [
+   "right",
+   "father to son is the passage's own gloss of the patrilineal line"
+  ],
+  "193": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "194": [
+   "arguable",
+   "the charge, where the reference is what they did"
+  ],
+  "195": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "196": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "197": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "198": [
+   "arguable",
+   "the other half of the sentence"
+  ],
+  "199": [
+   "arguable",
+   "the purpose of the demonstration, not his statement"
+  ],
+  "200": [
+   "arguable",
+   "what the name means, not why it was given"
+  ],
+  "201": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "202": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "203": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "204": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "205": [
+   "arguable",
+   "one state's arrangement"
+  ],
+  "206": [
+   "right",
+   "the same distance, in the passage's kilometres"
+  ],
+  "207": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "208": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "209": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "210": [
+   "arguable",
+   "its length, where the reference is its course"
+  ],
+  "211": [
+   "arguable",
+   "his first reaction; the reference is a later one"
+  ],
+  "212": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "213": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "214": [
+   "wrong",
+   "the lover's death, not hers"
+  ],
+  "215": [
+   "right",
+   "the Century 21 Exposition is the 1962 World's Fair"
+  ],
+  "216": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "217": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "218": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "219": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "220": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "221": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "222": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "223": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "224": [
+   "wrong",
+   "does not say how"
+  ],
+  "225": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "226": [
+   "arguable",
+   "what the passage says; the reference looks wrong"
+  ],
+  "227": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "228": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "229": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "230": [
+   "wrong",
+   "acres, not square kilometres"
+  ],
+  "231": [
+   "right",
+   "the reference's words, or the reference with a few words more or fewer"
+  ],
+  "232": [
+   "right",
+   "the sentence that says others do not"
+  ],
+  "233": [
+   "arguable",
+   "cut off before the reason"
+  ]
+ },
+ "summary": {
+  "read": 234,
+  "verdicts": {
+   "graded_wrong": {
+    "right": 54,
+    "arguable": 57,
+    "wrong": 23
+   },
+   "graded_right": {
+    "right": 100,
+    "arguable": 0,
+    "wrong": 0
+   }
+  },
+  "made_right": 54,
+  "made_wrong": 0
+ }
+}

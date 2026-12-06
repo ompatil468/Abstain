@@ -1,0 +1,86 @@
+{
+  "old": "short_answer",
+  "new": "clause",
+  "sets": [
+    {
+      "store": "squad_open_fresh",
+      "n": 7029,
+      "wrong_old": 0.09688433632095604,
+      "wrong_new": 0.09190496514440176,
+      "made_right": 35,
+      "made_wrong": 0,
+      "the_rule_was_read_on_these": false,
+      "new_this_round": false
+    },
+    {
+      "store": "squad_closed_fresh",
+      "n": 2000,
+      "wrong_old": 0.874,
+      "wrong_new": 0.8715,
+      "made_right": 5,
+      "made_wrong": 0,
+      "the_rule_was_read_on_these": false,
+      "new_this_round": false
+    },
+    {
+      "store": "sciq_open_fresh",
+      "n": 883,
+      "wrong_old": 0.07021517553793885,
+      "wrong_new": 0.07021517553793885,
+      "made_right": 0,
+      "made_wrong": 0,
+      "the_rule_was_read_on_these": false,
+      "new_this_round": false
+    },
+    {
+      "store": "sciq_fresh",
+      "n": 4000,
+      "wrong_old": 0.49175,
+      "wrong_new": 0.49175,
+      "made_right": 0,
+      "made_wrong": 0,
+      "the_rule_was_read_on_these": false,
+      "new_this_round": false
+    },
+    {
+      "store": "sciq_open_fresh2",
+      "n": 4000,
+      "wrong_old": 0.07325,
+      "wrong_new": 0.073,
+      "made_right": 1,
+      "made_wrong": 0,
+      "the_rule_was_read_on_these": false,
+      "new_this_round": false
+    },
+    {
+      "store": "trivia_fresh",
+      "n": 2500,
+      "wrong_old": 0.6312,
+      "wrong_new": 0.6304,
+      "made_right": 2,
+      "made_wrong": 0,
+      "the_rule_was_read_on_these": false,
+      "new_this_round": false
+    },
+    {
+      "store": "squad_explain_fresh",
+      "n": 3000,
+      "wrong_old": 0.341,
+      "wrong_new": 0.3,
+      "made_right": 123,
+      "made_wrong": 0,
+      "the_rule_was_read_on_these": true,
+      "new_this_round": false
+    },
+    {
+      "store": "squad_explain_fresh2",
+      "n": 2240,
+      "wrong_old": 0.3464285714285714,
+      "wrong_new": 0.30625,
+      "made_right": 90,
+      "made_wrong": 0,
+      "the_rule_was_read_on_these": false,
+      "new_this_round": true
+    }
+  ]
+}

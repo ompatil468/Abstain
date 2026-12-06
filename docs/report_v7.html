@@ -1,0 +1,128 @@
+<title>abstain v7 report</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+/* A lab notebook set for a screen: one reading column, tables as the main figures, a verdict chip on every test. */
+:root {
+  --bg: #f6f8f7; --fg: #17211f; --muted: #52625e; --rule: #cdd8d4; --band: #e7eeeb; --accent: #0f6b5c;
+  --held: #0f6b5c; --failed: #a8321f;
+  --display: "Newsreader", Georgia, serif; --body: "IBM Plex Sans", "Segoe UI", sans-serif; --mono: "IBM Plex Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111816; --fg: #e4ecea; --muted: #9db0ab; --rule: #2d3b37; --band: #1b2522; --accent: #5cc4b0;
+  --held: #5cc4b0; --failed: #f0836d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111816; --fg: #e4ecea; --muted: #9db0ab; --rule: #2d3b37; --band: #1b2522; --accent: #5cc4b0;
+  --held: #5cc4b0; --failed: #f0836d; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.6 var(--body); }
+main { max-width: 780px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2 { font-family: var(--display); font-weight: 600; text-wrap: balance; line-height: 1.15; }
+h1 { font-size: clamp(2rem, 6vw, 2.9rem); margin: 0 0 12px; }
+h2 { font-size: 1.6rem; margin: 48px 0 10px; padding-top: 22px; border-top: 1px solid var(--rule); }
+p, ul { max-width: 68ch; margin: 0 0 14px; } ul { padding-left: 20px; } li { margin-bottom: 7px; }
+.lede { font-size: 1.1rem; }
+.meta, .source, caption { color: var(--muted); font-size: .84rem; }
+code, .source { font-family: var(--mono); font-size: .82rem; overflow-wrap: anywhere; }
+.scroll { overflow-x: auto; margin: 16px 0 6px; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; font-variant-numeric: tabular-nums; }
+caption { text-align: left; padding-bottom: 6px; }
+th, td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+th { font-weight: 600; }
+td.n, th.n { text-align: right; padding-left: 10px; padding-right: 0; }
+.chip { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; padding: 1px 7px; border: 1px solid currentColor; border-radius: 3px; white-space: nowrap; }
+.held { color: var(--held); } .failed { color: var(--failed); }
+.findings { display: grid; gap: 0; margin: 20px 0; border-top: 1px solid var(--rule); }
+.findings > div { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--rule); }
+.limit { background: var(--band); padding: 14px 16px; margin: 16px 0; }
+.limit p { margin: 0; }
+</style>
+<main>
+  <h1>abstain v7: rounds 7 to 10</h1>
+  <p class="meta">Technical report. Qwen2.5-1.5B on a 4 GB laptop GPU. Every number comes from the file named under its table.</p>
+  <p class="lede">Abstain wraps a small language model so that it answers only when a statistical bound on its error rate holds, and refuses otherwise. Rounds 7 to 10 tried to make it cheaper, give it a real library, give it a stronger model, and prove it on questions nobody had seen. Each test and its pass rule were written down before it ran.</p>
+
+  <div class="findings">
+    <div><span><span class="chip held">Held</span></span><span>On 9,110 unseen questions of three kinds, with thresholds set and tested inside each set, no promise was refuted in any of 50 partitions.</span></div>
+    <div><span><span class="chip failed">Failed</span></span><span>The shipped 5% certificate, carried unchanged to 3,000 new SQuAD questions, was refuted: 7.60% wrong, upper bound 8.52%. Its 3% twin was refuted too.</span></div>
+    <div><span><span class="chip failed">Failed</span></span><span>Both ways of skipping the ten samples failed their gate. The samples stay.</span></div>
+    <div><span><span class="chip failed">Failed</span></span><span>A 3B model in 4 bits was no better than the 1.5B: 19.3% wrong against 18.7%. The 1.5B stays.</span></div>
+    <div><span><span class="chip failed">Limit</span></span><span>Over all of Wikipedia, SQuAD and science questions are almost entirely refused, and Natural Questions gets no answers at promises up to 10%.</span></div>
+  </div>
+
+  <h2>Round 10: the proof</h2>
+  <p>Registered before any of its answers existed. The score was fitted on separate training questions and frozen. Each fresh set was split 50 ways, 60% to set the threshold and 40% to test it. The analysis ran once.</p>
+  <div class="scroll"><table>
+    <caption>Share answered, averaged over 50 partitions (a partition with no certificate answers nothing). In brackets: partitions of 50 where a certificate existed.</caption>
+    <tr><th>Fresh set</th><th class="n">Wrong if all answered</th><th class="n">ROC area</th><th class="n">2%</th><th class="n">3%</th><th class="n">5%</th><th class="n">10%</th><th class="n">20%</th></tr>
+    <tr><td>SQuAD, passage given (3,000)</td><td class="n">14.2%</td><td class="n">0.842</td><td class="n">0% (0)</td><td class="n">5.1% (6)</td><td class="n">49.3% (43)</td><td class="n">86.3% (50)</td><td class="n">100.0% (50)</td></tr>
+    <tr><td>Quiz, looked up in Wikipedia (2,500)</td><td class="n">33.6%</td><td class="n">0.900</td><td class="n">3.0% (7)</td><td class="n">5.0% (10)</td><td class="n">33.5% (50)</td><td class="n">55.6% (50)</td><td class="n">74.1% (50)</td></tr>
+    <tr><td>Natural Questions, looked up (3,610)</td><td class="n">68.6%</td><td class="n">0.814</td><td class="n">0% (0)</td><td class="n">0% (0)</td><td class="n">0% (0)</td><td class="n">0% (0)</td><td class="n">2.8% (24)</td></tr>
+  </table></div>
+  <p class="source">artifacts/round10/proof.json</p>
+  <p>The registered score was refuted in 0 of 50 partitions at every promise on every set. Its cheap twin, which skips the samples, was refuted once, on SQuAD at 3%. Without the samples the score answers at most 0.97 points less at promises of 10% and 20%, so hypothesis H1 from round 7 holds. I had expected it to fail.</p>
+  <p>On Natural Questions the lookup is what fails. When the looked-up text holds an answer the model is 37.3% wrong; when it does not, 92.3%. Abstain then refuses nearly everything.</p>
+
+  <h3 style="font-family:var(--display);font-size:1.2rem;margin:26px 0 8px">The refuted certificate</h3>
+  <p>The protocol named this, in advance, as a result that counts against abstain. A check run afterwards, labelled exploratory, found a likely reason. The certificate was calibrated on SQuAD validation questions, which list 1.7 accepted answers on average. The new questions come from the training split, which lists exactly one. A right answer worded unlike that one is graded wrong.</p>
+  <div class="scroll"><table>
+    <caption>The 5% certificate, same answers, score and threshold.</caption>
+    <tr><th>Questions and answer key</th><th class="n">Wrong if all</th><th class="n">Answered</th><th class="n">Wrong</th><th class="n">ROC area</th><th>Verdict</th></tr>
+    <tr><td>Its own 7,029, every listed answer</td><td class="n">9.7%</td><td class="n">83.9%</td><td class="n">3.97%</td><td class="n">0.883</td><td><span class="chip held">Held</span></td></tr>
+    <tr><td>Its own 7,029, first listed answer only</td><td class="n">14.7%</td><td class="n">83.9%</td><td class="n">7.85%</td><td class="n">0.842</td><td><span class="chip failed">Refuted</span></td></tr>
+    <tr><td>New 3,000, one listed answer each</td><td class="n">14.2%</td><td class="n">84.6%</td><td class="n">7.60%</td><td class="n">0.842</td><td><span class="chip failed">Refuted</span></td></tr>
+  </table></div>
+  <p class="source">artifacts/round10/PROTOCOL.md, artifacts/round10/references/summary.json, artifacts/round10/proof.json</p>
+  <p>The lesson is that a certificate is a promise about a grading rule as well as about the questions. Some of the 7.6% are probably right answers worded differently; how many was not measured. For anyone who grades this way it is still a broken promise. Certificates now record their answer key, and <code>abstain check</code> prints the comparison beside a verdict it never changes. The two certificates in the package carry a note saying they were refuted, shown on loading and in <code>ai.guarantee</code>.</p>
+
+  <h2>Round 7: a cheaper path</h2>
+  <p>A question costs an answer, ten samples, two self-checks and a comparison of the samples by meaning. The largest cost is that comparison, on the processor: 0.84 s of about 1.5 s with a passage, 1.95 s of about 3.1 s with three looked-up passages (<code>artifacts/round7/profile_cost.json</code>).</p>
+  <p>The gate: on every kind of question, at every promise the full score certifies, answer at most one point less and be refuted in at most one more partition of 50.</p>
+  <div class="scroll"><table>
+    <tr><th>Rule</th><th>Passes on</th><th>Verdict</th></tr>
+    <tr><td>Part B: decide early with two cut points chosen on training questions</td><td>1 kind of 5</td><td><span class="chip failed">Failed</span></td></tr>
+    <tr><td>Part C: cut points per promise, at most 0.25% of training questions decided differently</td><td>1 kind of 5</td><td><span class="chip failed">Failed</span></td></tr>
+    <tr><td>The cheap score alone</td><td>none</td><td><span class="chip failed">Failed</span></td></tr>
+  </table></div>
+  <p class="source">artifacts/round7/gate_cascade.json, artifacts/round7/gate_guarded.json</p>
+  <p>Failures land on the strictest promise a kind certifies, because that threshold sits among the most confident answers and an early wrong yes cannot be taken back out. Passage questions at 2% answer 60.7% with the full score, 58.5% with part B, 54.4% with part C and 51.8% with the cheap score alone. I had expected both rules to pass on at least four kinds. One thing was kept: judging pairs shortest first takes 15 to 19% less time and gives the same label for every pair (<code>artifacts/round7/profile_nli_exact.json</code>).</p>
+
+  <h2>Round 8: a library nobody prepared</h2>
+  <p>Earlier lookups searched libraries gathered for their questions. Round 8 built an on-disk keyword index over the <code>wikimedia/wikipedia</code> 20231101.en dump: 37.6 million passages and 1.86 billion postings in 6.8 GiB. It gave the same results as the in-memory index on the 2,000 questions compared. One question takes 2 to 5 seconds on the processor.</p>
+  <div class="scroll"><table>
+    <caption>Training questions, out-of-fold scores, 50 partitions. Estimates, not certificates. No promise was refuted in any of them.</caption>
+    <tr><th>Kind</th><th>Library</th><th class="n">Text holds answer</th><th class="n">Wrong if all</th><th class="n">ROC area</th><th class="n">Answered at 10%</th><th class="n">At 20%</th></tr>
+    <tr><td>SQuAD</td><td>Its own</td><td class="n">72.9%</td><td class="n">36.8%</td><td class="n">0.897</td><td class="n">20.6%</td><td class="n">69.6%</td></tr>
+    <tr><td>SQuAD</td><td>Wikipedia</td><td class="n">26.2%</td><td class="n">75.7%</td><td class="n">0.870</td><td class="n">0.0%</td><td class="n">0.1%</td></tr>
+    <tr><td>Science</td><td>Its own</td><td class="n">76.5%</td><td class="n">21.6%</td><td class="n">0.908</td><td class="n">74.6%</td><td class="n">91.9%</td></tr>
+    <tr><td>Science</td><td>Wikipedia</td><td class="n">31.8%</td><td class="n">67.2%</td><td class="n">0.850</td><td class="n">0.0%</td><td class="n">1.3%</td></tr>
+    <tr><td>Quiz</td><td>Its own</td><td class="n">74.3%</td><td class="n">32.6%</td><td class="n">0.907</td><td class="n">54.2%</td><td class="n">75.3%</td></tr>
+    <tr><td>Quiz</td><td>Wikipedia</td><td class="n">76.5%</td><td class="n">34.6%</td><td class="n">0.888</td><td class="n">46.8%</td><td class="n">69.4%</td></tr>
+  </table></div>
+  <p class="source">artifacts/round8/wikipedia.json, artifacts/round8/enwiki.json</p>
+  <p>Quiz questions lose about 6 points of what is answered. SQuAD and science lose nearly everything, so the looked-up results of rounds 5 and 6 for those kinds depend on libraries built for them. A wrong passage can also hurt: the same 800 science questions were 48.9% wrong with no passage and 67.2% wrong with one from Wikipedia. The dump lacks many major articles, such as "New York City" and "Detroit", and 55% of the SQuAD questions have their article in it (<code>artifacts/round8/squad_sanity.json</code>). These numbers describe this copy of Wikipedia.</p>
+
+  <h2>Round 9: a bigger model that still fits</h2>
+  <p>The 3B model would replace the 1.5B only if it was wrong at least 5 points less often (exact McNemar test, p &lt; 0.05), took at most 2.5 times as long, and stayed at or below 78 C.</p>
+  <div class="scroll"><table>
+    <caption>The same 300 training questions.</caption>
+    <tr><th></th><th class="n">1.5B, half precision</th><th class="n">3B, 4-bit</th></tr>
+    <tr><td>Wrong</td><td class="n">18.7%</td><td class="n">19.3%</td></tr>
+    <tr><td>Passage / science / quiz wrong</td><td class="n">12 / 8 / 36%</td><td class="n">11 / 10 / 37%</td></tr>
+    <tr><td>Seconds a question, without cooling pauses</td><td class="n">0.68</td><td class="n">1.06</td></tr>
+    <tr><td>Peak temperature</td><td class="n">80 C</td><td class="n">82 C</td></tr>
+    <tr><td>Peak memory on the card</td><td class="n">3.12 GB</td><td class="n">2.40 GB</td></tr>
+  </table></div>
+  <p class="source">artifacts/round9/pilot.json</p>
+  <p><span class="chip failed">Failed</span> The 26 questions only one model got right split 12 to 14 (p = 0.85). I had expected the 3B to be 6 to 10 points better. With a passage in hand the small model already reads well; on quiz questions the limit is what the lookup hands over. This pilot had 300 questions, so it can rule out a large gain, not a small one.</p>
+
+  <h2>What this does not show</h2>
+  <div class="limit"><p>Round 10's "no promise refuted" holds when the threshold is set on questions from the same set and graded under the same key. It says nothing about carrying a certificate to another key or another kind of question, and the one time that was done, it failed.</p></div>
+  <ul>
+    <li>At strict promises certificates often do not exist. SQuAD at 3% certifies in 6 partitions of 50 and quiz at 2% in 7. Both figures for answered share include the partitions that answer nothing.</li>
+    <li>"Wrong" is decided by a string-matching grader on these sets, so the rates include right answers worded differently.</li>
+    <li>The real questions a person would ask have not been tested. These are benchmark sets, and the promise requires traffic like the set it was calibrated on.</li>
+    <li>Natural Questions, the closest thing here to real search queries, gets no answers at 10% or stricter. A safe result, and not a useful one.</li>
+    <li>All results come from one small model on one laptop.</li>
+  </ul>
+</main>

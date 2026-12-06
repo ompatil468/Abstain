@@ -1,0 +1,3795 @@
+{
+ "store": "mixed_lookup.jsonl",
+ "grader": "short_answer",
+ "share": 0.65,
+ "region": 7094,
+ "graded_wrong_in_region": 176,
+ "graded_right_sampled": 100,
+ "seed": 0,
+ "items": [
+  {
+   "qid": "squad_open_fresh:5725c01389a1e219009abdd6",
+   "graded_right": false,
+   "score": 0.156,
+   "question": "How big was the Vertical Assembly Building?",
+   "reference": [
+    "130 million cubic foot",
+    "3.7 million cubic meter"
+   ],
+   "answer": "130 million cubic feet (3. 7 million cubic meter)",
+   "passage": [
+    "The LOC included Launch Complex 39, a Launch Control Center, and a 130 million cubic foot (3.7 million cubic meter) Vertical Assembly Building (VAB) in which the space vehicle (launch vehicle and spacecraft) would be assembled on a Mobile Launcher Platform and then moved by a transporter to one of several launch pads."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572754fff1498d1400e8f660",
+   "graded_right": false,
+   "score": 0.1164,
+   "question": "Who is required to verify and have existing utility lines marked?",
+   "reference": [
+    "contractors"
+   ],
+   "answer": "the utilities themselves or through a company specializing in such services",
+   "passage": [
+    "Before the foundation can be dug, contractors are typically required to verify and have existing utility lines marked, either by the utilities themselves or through a company specializing in such services."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2339",
+   "graded_right": false,
+   "score": 0.0648,
+   "question": "The concentration of hydrogen ions in a solution is called?",
+   "reference": [
+    "acidity"
+   ],
+   "answer": "pH",
+   "passage": [
+    "Acidity is measured by pH, which is the concentration of hydrogen ions in a solution."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5729f39a6aef05140015514d",
+   "graded_right": true,
+   "score": 0.143,
+   "question": "What is the receptor that killer T cells use to bind to specific antigens that are complexed with the MHC Class 1 receptor of another cell?",
+   "reference": [
+    "T cell receptor (TCR)",
+    "T cell receptor"
+   ],
+   "answer": "T cell receptor (TCR)",
+   "passage": [
+    "Killer T cells are activated when their T cell receptor (TCR) binds to this specific antigen in a complex with the MHC Class I receptor of another cell."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4410",
+   "graded_right": false,
+   "score": 0.2497,
+   "question": "Dna is normally found within what region of a cell?",
+   "reference": [
+    "nucleus"
+   ],
+   "answer": "the nucleoid",
+   "passage": [
+    "This single chromosome is located in a region of the cell called the nucleoid ."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57293bc91d0469140077919e",
+   "graded_right": false,
+   "score": 0.1853,
+   "question": "Who was the first chair of the IPCC?",
+   "reference": [
+    "Bert Bolin"
+   ],
+   "answer": "Rajendra K. Pachauri",
+   "passage": [
+    "Before this election, the IPCC was led by his vice-Chair Ismail El Gizouli, who was designated acting Chair after the resignation of Rajendra K.",
+    "Pachauri, elected in May 2002; Robert Watson in 1997; and Bert Bolin in 1988."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:493",
+   "graded_right": false,
+   "score": 0.3252,
+   "question": "On how many of the continents do birds live and breed?",
+   "reference": [
+    "seven"
+   ],
+   "answer": "most",
+   "passage": [
+    "Birds live and breed in most terrestrial habitats on all seven continents."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3759",
+   "graded_right": true,
+   "score": 0.3366,
+   "question": "How do some animals change their depth?",
+   "reference": [
+    "by changing their density"
+   ],
+   "answer": "changing their density",
+   "passage": [
+    "Some animals change their depth by changing their density."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1920",
+   "graded_right": true,
+   "score": 0.145,
+   "question": "What is the outer layer of the sun made up of?",
+   "reference": [
+    "plasma"
+   ],
+   "answer": "plasma",
+   "passage": [
+    "outermost layer of the sun, made up of a plasma that extends millions of kilometers into space."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2212",
+   "graded_right": false,
+   "score": 0.1054,
+   "question": "What is the ability of an atom to emit charged particles and energy from its nucleus called?",
+   "reference": [
+    "radioactivity"
+   ],
+   "answer": "radiation",
+   "passage": [
+    "Radioactivity is the ability of an atom to emit charged particles and energy from its nucleus.",
+    "The charged particles and energy are called by the general term radiation."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726c19add62a815002e8f8c",
+   "graded_right": true,
+   "score": 0.0918,
+   "question": "When did the Court of Justice rule that the Commission could only propose that there must be some criminal sanctions?",
+   "reference": [
+    "October 2007",
+    "2007"
+   ],
+   "answer": "October 2007",
+   "passage": [
+    "However, in October 2007, the Court of Justice ruled that the Commission could not propose what the criminal sanctions could be, only that there must be some."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:859",
+   "graded_right": true,
+   "score": 0.3345,
+   "question": "All of the petals together are called what?",
+   "reference": [
+    "corolla"
+   ],
+   "answer": "corolla",
+   "passage": [
+    "All of the petals ( Figure below ) together are called the corolla ."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572fadcbb2c2fd140056832a",
+   "graded_right": false,
+   "score": 0.34,
+   "question": "How many of the Scottish electorate would need to for it on the referendum?",
+   "reference": [
+    "majority",
+    "40%",
+    "at least 40%"
+   ],
+   "answer": "40% of the total electorate",
+   "passage": [
+    "Under the terms of the Scotland Act 1978, an elected assembly would be set up in Edinburgh provided that the majority of the Scottish electorate voted for it in a referendum to be held on 1 March 1979 that represented at least 40% of the total electorate.",
+    "Although the vote was 51.6% in favour of a Scottish Assembly, this figure did not equal the 40% of the total electorate threshold deemed necessary to pass the measure, as 32.9% of the eligible voting population did not, or had been unable to, vote."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56d9c660dc89441400fdb7e9",
+   "graded_right": true,
+   "score": 0.1039,
+   "question": "Who recovered the fumble and ran the ball in for a touchdown?",
+   "reference": [
+    "Malik Jackson",
+    "Jackson"
+   ],
+   "answer": "Malik Jackson",
+   "passage": [
+    "A few plays later, on 3rd-and-10 from the 15-yard line, linebacker Von Miller knocked the ball out of Newton's hands while sacking him, and Malik Jackson recovered it in the end zone for a Broncos touchdown, giving the team a 10–0 lead."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726e5b1f1498d1400e8ef31",
+   "graded_right": true,
+   "score": 0.0763,
+   "question": "Who succeeded Dick Clark on ABC's New Year's broadcasts?",
+   "reference": [
+    "Ryan Seacrest"
+   ],
+   "answer": "Ryan Seacrest",
+   "passage": [
+    "Since 1974, ABC has generally aired Dick Clark's New Year's Rockin' Eve on New Year's Eve (hosted first by its creator Dick Clark, and later by his successor Ryan Seacrest); the only exception was in 1999, when ABC put it on a one-year hiatus to provide coverage of the international millennium festivities, though Clark's traditional countdown from Times Square was still featured within the coverage."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3847",
+   "graded_right": false,
+   "score": 0.239,
+   "question": "What do herbivores eat?",
+   "reference": [
+    "plants"
+   ],
+   "answer": "producers",
+   "passage": [
+    "Herbivores are animals that eat producers to get energy.",
+    "For example, rabbits and deer are herbivores that eat plants."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3301",
+   "graded_right": false,
+   "score": 0.1121,
+   "question": "What feature of the land do contour lines show?",
+   "reference": [
+    "three-dimensional shape"
+   ],
+   "answer": "the slope of the land",
+   "passage": [
+    "The spacing of contour lines shows the slope of the land .",
+    "So contour lines help us see the three-dimensional shape of the land."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3455",
+   "graded_right": false,
+   "score": 0.2728,
+   "question": "What term describes diseases caused by abnormal cells in the body dividing uncontrollably?",
+   "reference": [
+    "cancer"
+   ],
+   "answer": "tumor",
+   "passage": [
+    "Instead, it divides uncontrollably, leading to the formation of a tumor."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5730cb8df6cb411900e244c2",
+   "graded_right": true,
+   "score": 0.0515,
+   "question": "What is the guidebook for local churches and pastors?",
+   "reference": [
+    "The Book of Discipline"
+   ],
+   "answer": "The Book of Discipline",
+   "passage": [
+    "The Book of Discipline is the guidebook for local churches and pastors and describes in considerable detail the organizational structure of local United Methodist churches."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56bec98e3aeaaa14008c9458",
+   "graded_right": true,
+   "score": 0.3096,
+   "question": "What kicker was successful on a 33-yard field goal?",
+   "reference": [
+    "McManus"
+   ],
+   "answer": "McManus",
+   "passage": [
+    "After the miss, Manning completed a pair of passes to Emmanuel Sanders for gains of 25 and 22 yards, setting up McManus' 33-yard field goal that gave the Broncos a 16–7 lead."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57115ff82419e314009555c7",
+   "graded_right": false,
+   "score": 0.2197,
+   "question": "In the United States, what is a usual turbine speed with 60 Hertz of power?",
+   "reference": [
+    "3600 revolutions per minute"
+   ],
+   "answer": "3600 RPM",
+   "passage": [
+    "Typical speeds are 3600 revolutions per minute (RPM) in the USA with 60 Hertz power, 3000 RPM in Europe and other countries with 50 Hertz electric power systems."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572a07c11d046914007796d6",
+   "graded_right": true,
+   "score": 0.1084,
+   "question": "What tribe uses GPS devices to map lands?",
+   "reference": [
+    "Trio Tribe",
+    "Trio"
+   ],
+   "answer": "Trio Tribe",
+   "passage": [
+    "Using handheld GPS devices and programs like Google Earth, members of the Trio Tribe, who live in the rainforests of southern Suriname, map out their ancestral lands to help strengthen their territorial claims."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4384",
+   "graded_right": true,
+   "score": 0.1896,
+   "question": "Contributing to the blood-brain barrier is one of the jobs of glial cells, which support neurons in what system?",
+   "reference": [
+    "central nervous system"
+   ],
+   "answer": "central nervous system",
+   "passage": [
+    "Generally, they are supporting cells for the neurons in the central nervous system.",
+    "Some ways in which they support neurons in the central nervous system are by maintaining the concentration of chemicals in the extracellular space, removing excess signaling molecules, reacting to tissue damage, and contributing to the blood-brain barrier (BBB)."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5728dddc2ca10214002da9d6",
+   "graded_right": true,
+   "score": 0.1645,
+   "question": "What book of the Bible discusses civil disobedience?",
+   "reference": [
+    "Book of Exodus",
+    "Exodus"
+   ],
+   "answer": "The Book of Exodus",
+   "passage": [
+    "The Fully Informed Jury Association's publication \"A Primer for Prospective Jurors\" notes, \"Think of the dilemma faced by German citizens when Hitler's secret police demanded to know if they were hiding a Jew in their house.\" By this definition, civil disobedience could be traced back to the Book of Exodus, where Shiphrah and Puah refused a direct order of Pharaoh but misrepresented how they did it.",
+    "(Exodus 1: 15-19)"
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1898",
+   "graded_right": false,
+   "score": 0.1852,
+   "question": "Where do greenhouse gases trap heat?",
+   "reference": [
+    "atmosphere"
+   ],
+   "answer": "in the troposphere",
+   "passage": [
+    "Greenhouse gases trap heat in the troposphere."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56bf53e73aeaaa14008c95cc",
+   "graded_right": true,
+   "score": 0.0889,
+   "question": "Who was the mayor of San Francisco during Super Bowl 50? ",
+   "reference": [
+    "Ed Lee",
+    "Lee"
+   ],
+   "answer": "Ed Lee",
+   "passage": [
+    "San Francisco mayor Ed Lee said of the highly visible homeless presence in this area \"they are going to have to leave\"."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726e37ef1498d1400e8eeda",
+   "graded_right": true,
+   "score": 0.1521,
+   "question": "Why is the collection dominated by fashionable clothes made for special occasions?",
+   "reference": [
+    "Because everyday clothing from previous eras has not generally survived",
+    "everyday clothing from previous eras has not generally survived"
+   ],
+   "answer": "Because everyday clothing from previous eras has not generally survived",
+   "passage": [
+    "Because everyday clothing from previous eras has not generally survived, the collection is dominated by fashionable clothes made for special occasions."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5728349dff5b5019007d9eff",
+   "graded_right": true,
+   "score": 0.183,
+   "question": "What rainforest covers the majority of the Amazon basin in South America?",
+   "reference": [
+    "The Amazon rainforest",
+    "Amazon rainforest",
+    "The Amazon"
+   ],
+   "answer": "The Amazon rainforest",
+   "passage": [
+    "The Amazon rainforest (Portuguese: Floresta Amazônica or Amazônia; Spanish: Selva Amazónica, Amazonía or usually Amazonia; French: Forêt amazonienne; Dutch: Amazoneregenwoud), also known in English as Amazonia or the Amazon Jungle, is a moist broadleaf forest that covers most of the Amazon basin of South America.",
+    "The Amazon represents over half of the planet's remaining rainforests, and comprises the largest and most biodiverse tract of tropical rainforest in the world, with an estimated 390 billion individual trees divided into 16,000 species."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572fc8a904bcaa1900d76d1f",
+   "graded_right": false,
+   "score": 0.1204,
+   "question": "What is set up to scrutinize private bills submitted by party outsiders?",
+   "reference": [
+    "type of committee",
+    "committee"
+   ],
+   "answer": "Private Bill Committees",
+   "passage": [
+    "A further type of committee is normally set up to scrutinise private bills submitted to the Scottish Parliament by an outside party or promoter who is not a member of the Scottish Parliament or Scottish Government.",
+    "Private Bill Committees have been set up to consider legislation on issues such as the development of the Edinburgh Tram Network, the Glasgow Airport Rail Link, the Airdrie-Bathgate Rail Link and extensions to the National Gallery of Scotland."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56e0ccaa7aa994140058e719",
+   "graded_right": true,
+   "score": 0.2506,
+   "question": "What was Tesla's friends' theory as to what became of him?",
+   "reference": [
+    "His friends thought that he had drowned in the Mur River.",
+    "drowned in the Mur River"
+   ],
+   "answer": "he had drowned in the Mur River",
+   "passage": [
+    "His friends thought that he had drowned in the Mur River."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572a070c6aef0514001551c8",
+   "graded_right": true,
+   "score": 0.1589,
+   "question": "What did higher material living standards lead to for most of human history?",
+   "reference": [
+    "better health and longer lives"
+   ],
+   "answer": "better health and longer lives",
+   "passage": [
+    "For most of human history higher material living standards – full stomachs, access to clean water and warmth from fuel – led to better health and longer lives."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56f8074faef2371900625d7c",
+   "graded_right": false,
+   "score": 0.2929,
+   "question": "How long did it take for the Theses printing to spread thought Germany?",
+   "reference": [
+    "two weeks"
+   ],
+   "answer": "two months",
+   "passage": [
+    "Within two weeks, copies of the theses had spread throughout Germany; within two months, they had spread throughout Europe."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1591",
+   "graded_right": false,
+   "score": 0.0644,
+   "question": "What are major temperature zones primarily based on?",
+   "reference": [
+    "latitute"
+   ],
+   "answer": "latitude",
+   "passage": [
+    "Therefore, major temperature zones are based on latitude."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572f7b33947a6a140053c9a5",
+   "graded_right": false,
+   "score": 0.1991,
+   "question": "Where does the Lek join? ",
+   "reference": [
+    "Noord River",
+    "Nieuwe Maas"
+   ],
+   "answer": "the North Sea",
+   "passage": [
+    "It flows farther west, to rejoin the Noord River into the Nieuwe Maas and to the North Sea."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5729f06f1d04691400779676",
+   "graded_right": false,
+   "score": 0.1605,
+   "question": "MHC antigens on normal body cells are recognized by what receptor on NK cells?",
+   "reference": [
+    "killer cell immunoglobulin receptors (KIR",
+    "killer cell immunoglobulin",
+    "killer cell immunoglobulin receptors (KIR)"
+   ],
+   "answer": "KIR",
+   "passage": [
+    "Those MHC antigens are recognized by killer cell immunoglobulin receptors (KIR) which essentially put the brakes on NK cells."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:913",
+   "graded_right": false,
+   "score": 0.2359,
+   "question": "What is the organ system that brings oxygen into the body and releases carbon dioxide?",
+   "reference": [
+    "lungs"
+   ],
+   "answer": "respiratory system",
+   "passage": [
+    "organ system that brings oxygen into the body and releases carbon dioxide into the atmosphere."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57265e11708984140094c3bc",
+   "graded_right": false,
+   "score": 0.2643,
+   "question": "Which year did the price of oil drop to $10 per barrel?",
+   "reference": [
+    "1980s",
+    "during the 1980s"
+   ],
+   "answer": "1981",
+   "passage": [
+    "OPEC soon lost its preeminent position, and in 1981, its production was surpassed by that of other countries.",
+    "The world price, which had peaked during the 1979 energy crisis at nearly $40 per barrel, decreased during the 1980s to less than $10 per barrel."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726a00d708984140094cc29",
+   "graded_right": true,
+   "score": 0.1789,
+   "question": "Where was Genghis Khan buried?",
+   "reference": [
+    "somewhere in Mongolia at an unknown location",
+    "Mongolia",
+    "unmarked grave somewhere in Mongolia"
+   ],
+   "answer": "an unmarked grave somewhere in Mongolia",
+   "passage": [
+    "He was buried in an unmarked grave somewhere in Mongolia at an unknown location."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56beae423aeaaa14008c91f6",
+   "graded_right": true,
+   "score": 0.1827,
+   "question": "How many turnovers did Cam Newton have?",
+   "reference": [
+    "three"
+   ],
+   "answer": "three",
+   "passage": [
+    "Newton was limited by Denver's defense, which sacked him seven times and forced him into three turnovers, including a fumble which they recovered for a touchdown."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572a04d51d046914007796cf",
+   "graded_right": true,
+   "score": 0.0707,
+   "question": "Inflammation occurs during sleep times because of the presence of what molecule?",
+   "reference": [
+    "melatonin"
+   ],
+   "answer": "melatonin",
+   "passage": [
+    "Second, inflammation may occur during sleep times due to the presence of melatonin.",
+    "Inflammation causes a great deal of oxidative stress and the presence of melatonin during sleep times could actively counteract free radical production during this time."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:466",
+   "graded_right": false,
+   "score": 0.2984,
+   "question": "Water can be broken down into hydrogen and oxygen gases by the addition of what?",
+   "reference": [
+    "energy"
+   ],
+   "answer": "a battery or power supply",
+   "passage": [
+    "Water can be broken down into hydrogen and oxygen gases by the addition of energy.",
+    "One way to do this is with a battery or power supply, as shown in (Figure 1.15)."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57115f652419e314009555bd",
+   "graded_right": true,
+   "score": 0.0824,
+   "question": "In what year did Newcomen's engine pump in a mine?",
+   "reference": [
+    "1712"
+   ],
+   "answer": "1712",
+   "passage": [
+    "Thomas Newcomen's atmospheric engine was the first commercial true steam engine using a piston, and was used in 1712 for pumping in a mine."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56e1a38de3433e140042305c",
+   "graded_right": false,
+   "score": 0.13,
+   "question": "What is a commonly used measurement used to determine the complexity of a computational problem?",
+   "reference": [
+    "how much time the best algorithm requires to solve the problem",
+    "time"
+   ],
+   "answer": "the size of the input in bits",
+   "passage": [
+    "To measure the difficulty of solving a computational problem, one may wish to see how much time the best algorithm requires to solve the problem.",
+    "However, the running time may, in general, depend on the instance.",
+    "In particular, larger instances will require more time to solve."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4227",
+   "graded_right": false,
+   "score": 0.0789,
+   "question": "A type of what in a cow's gut enables the animal to digest grass?",
+   "reference": [
+    "bacteria"
+   ],
+   "answer": "methanogens",
+   "passage": [
+    "Cows are able to digest grass with the help of the methanogens in their gut."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:866",
+   "graded_right": false,
+   "score": 0.0816,
+   "question": "Birds are thought to have evolved from a group of bipedal dinosaurs called what?",
+   "reference": [
+    "therapods"
+   ],
+   "answer": "theropods",
+   "passage": [
+    "Birds are thought to have evolved from a group of bipedal dinosaurs called theropods ."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4430",
+   "graded_right": true,
+   "score": 0.1027,
+   "question": "During a what type of reaction do chemical changes take place?",
+   "reference": [
+    "chemical"
+   ],
+   "answer": "chemical reaction",
+   "passage": [
+    "A: During a chemical reaction, chemical changes take place.",
+    "Some chemical bonds break and new chemical bonds form."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2535",
+   "graded_right": false,
+   "score": 0.1793,
+   "question": "What kind of charge does a neutron have?",
+   "reference": [
+    "neutral"
+   ],
+   "answer": "no electric charge",
+   "passage": [
+    "A neutron is a particle in the nucleus of an atom that has no electric charge."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:764",
+   "graded_right": false,
+   "score": 0.2705,
+   "question": "Practitioners of what thought all matter was composed of different proportions of four basic elements, and that if you changed the proportions of these elements, you could change the substance itself?",
+   "reference": [
+    "alchemy"
+   ],
+   "answer": "Alchemists",
+   "passage": [
+    "Alchemy was a somewhat mystical and secretive approach to learning how to manipulate matter.",
+    "Practitioners, called alchemists, thought that all matter was composed of different proportions of the four basic elements—fire, water, earth, and air—and believed that if you changed the relative proportions of these elements in a substance, you could change the substance.",
+    "The long-standing attempts to “transmute” common metals into gold represented one goal of alchemy."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726449f1125e71900ae1928",
+   "graded_right": true,
+   "score": 0.2448,
+   "question": "Fossils found that were believed to be ctenophores were how old?",
+   "reference": [
+    "515 million years",
+    "66 million years"
+   ],
+   "answer": "about 515 million years ago",
+   "passage": [
+    "Despite their soft, gelatinous bodies, fossils thought to represent ctenophores, apparently with no tentacles but many more comb-rows than modern forms, have been found in lagerstätten as far back as the early Cambrian, about 515 million years ago.",
+    "A recent molecular phylogenetics analysis concluded that the common ancestor of all modern ctenophores was cydippid-like, and that all the modern groups appeared relatively recently, probably after the Cretaceous–Paleogene extinction event 66 million years ago."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3648",
+   "graded_right": false,
+   "score": 0.3088,
+   "question": "What transmits nerve impulses to other cells?",
+   "reference": [
+    "neurons"
+   ],
+   "answer": "The axon",
+   "passage": [
+    "The axon is a long extension of the cell body that transmits nerve impulses to other cells."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56d9943fdc89441400fdb57a",
+   "graded_right": true,
+   "score": 0.3057,
+   "question": "How many Panthers players were chosen for the 2015 season's Pro Bowl?",
+   "reference": [
+    "Ten"
+   ],
+   "answer": "10",
+   "passage": [
+    "Ten players were selected to the Pro Bowl (the most in franchise history) along with eight All-Pro selections."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57291a7b1d04691400779042",
+   "graded_right": false,
+   "score": 0.2467,
+   "question": "How did this effect the producer prices?",
+   "reference": [
+    ", helped to increase local producer prices by 20–25%",
+    "increase local producer prices by 20–25%",
+    "increase"
+   ],
+   "answer": "by 20–25%",
+   "passage": [
+    "This work, which included linking producers to wholesalers, helped to increase local producer prices by 20–25% in Nairobi and Mombasa."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572956c86aef051400154d1e",
+   "graded_right": false,
+   "score": 0.1576,
+   "question": "Who said chloroplasts are similar to cyanobacteria?",
+   "reference": [
+    "Andreas Schimper"
+   ],
+   "answer": "Konstantin Mereschkowski",
+   "passage": [
+    "This origin of chloroplasts was first suggested by the Russian biologist Konstantin Mereschkowski in 1905 after Andreas Schimper observed in 1883 that chloroplasts closely resemble cyanobacteria."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:110",
+   "graded_right": false,
+   "score": 0.0819,
+   "question": "Where are b cells produced in the body?",
+   "reference": [
+    "lymphocytes"
+   ],
+   "answer": "bone marrow",
+   "passage": [
+    "There are two main types of lymphocytes, called B cells and T cells.",
+    "Both types of lymphocytes are produced in bone marrow."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5725bb34271a42140099d0c9",
+   "graded_right": true,
+   "score": 0.3094,
+   "question": "What was President Kennedy put off by regarding the space program?",
+   "reference": [
+    "massive financial commitment",
+    "financial commitment"
+   ],
+   "answer": "the massive financial commitment required by a manned Moon landing",
+   "passage": [
+    "He knew little about the technical details of the space program, and was put off by the massive financial commitment required by a manned Moon landing."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572fe1d404bcaa1900d76e3a",
+   "graded_right": false,
+   "score": 0.3352,
+   "question": "What country does the Rhine empty?",
+   "reference": [
+    "Netherlands",
+    "Germany"
+   ],
+   "answer": "the North Sea",
+   "passage": [
+    "The Rhine (Romansh: Rein, German: Rhein, French: le Rhin, Dutch: Rijn) is a European river that begins in the Swiss canton of Graubünden in the southeastern Swiss Alps, forms part of the Swiss-Austrian, Swiss-Liechtenstein border, Swiss-German and then the Franco-German border, then flows through the Rhineland and eventually empties into the North Sea in the Netherlands.",
+    "The biggest city on the river Rhine is Cologne, Germany with a population of more than 1,050,000 people."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2756",
+   "graded_right": false,
+   "score": 0.1111,
+   "question": "The number of moles of solute in 1 kg of solvent is defined as what?",
+   "reference": [
+    "molarity"
+   ],
+   "answer": "molality",
+   "passage": [
+    "An alternative way to define the concentration of a solution is molality, abbreviated m.",
+    "How is this different from molarity?"
+   ]
+  },
+  {
+   "qid": "sciq_open:test:66",
+   "graded_right": true,
+   "score": 0.1577,
+   "question": "Nerve cells that sense touch are found mainly where?",
+   "reference": [
+    "skin"
+   ],
+   "answer": "in the skin",
+   "passage": [
+    "Nerve cells that sense touch are found mainly in the skin.",
+    "The skin on the palms, soles, face, and lips has the most neurons."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572861cc4b864d1900164960",
+   "graded_right": false,
+   "score": 0.3219,
+   "question": "When did the university start having a bachelor's degree program in Cinema & Media studies?",
+   "reference": [
+    "1996"
+   ],
+   "answer": "2000",
+   "passage": [
+    "It has offered a doctorate in music composition since 1933 and in Cinema & Media studies since 2000, a master of fine arts in visual arts (early 1970s), and a master of arts in the humanities with a creative writing track (2000).",
+    "It has bachelor's degree programs in visual arts, music, and art history, and, more recently, Cinema & Media studies (1996) and theater & performance studies (2002)."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5727fed73acd2414000df1a4",
+   "graded_right": false,
+   "score": 0.2014,
+   "question": "In his defense of Doctor Who, what did Philip Howard compare to the London property market?",
+   "reference": [
+    "Monopoly"
+   ],
+   "answer": "the property market in London",
+   "passage": [
+    "Responding to the findings of the survey in The Times newspaper, journalist Philip Howard maintained that, \"to compare the violence of Dr Who, sired by a horse-laugh out of a nightmare, with the more realistic violence of other television series, where actors who look like human beings bleed paint that looks like blood, is like comparing Monopoly with the property market in London: both are fantasies, but one is meant"
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3838",
+   "graded_right": false,
+   "score": 0.2417,
+   "question": "A geiger counter is used for detecting what?",
+   "reference": [
+    "radiation"
+   ],
+   "answer": "radioactivity",
+   "passage": [
+    "One of the simplest ways of detecting radioactivity is by using a piece of photographic film embedded in a badge or a pen.",
+    "Comparing the exposure level of the film with a set of standard exposures indicates the amount of radiation a person was exposed to.",
+    "It contains a gas-filled chamber with a thin membrane on one end that allows radiation emitted from radioactive nuclei to enter the chamber and knock electrons off atoms of gas (usually argon)."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:591",
+   "graded_right": false,
+   "score": 0.3314,
+   "question": "On what day of the cycle does ovulation usually occur?",
+   "reference": [
+    "14th"
+   ],
+   "answer": "day 14",
+   "passage": [
+    "Ovulation occurs around day 14 of the cycle."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3050",
+   "graded_right": false,
+   "score": 0.1734,
+   "question": "What do all respiratory diseases affect?",
+   "reference": [
+    "gas exchange process"
+   ],
+   "answer": "the lungs",
+   "passage": [
+    "All of them are diseases of the lungs."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2325",
+   "graded_right": false,
+   "score": 0.2319,
+   "question": "What protects reptiles from injury and loss of water?",
+   "reference": [
+    "scales"
+   ],
+   "answer": "Skin",
+   "passage": [
+    "Skin protects the body from injury, water loss, and microorganisms."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:472",
+   "graded_right": true,
+   "score": 0.0766,
+   "question": "Fungi often make specialized reproductive structures, such as what?",
+   "reference": [
+    "mushrooms"
+   ],
+   "answer": "a mushroom",
+   "passage": [
+    "Fungi often make specialized reproductive structures, such as a mushroom."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56f802c6a6d7ea1400e1737a",
+   "graded_right": false,
+   "score": 0.234,
+   "question": "What did Luther call these donations?",
+   "reference": [
+    "false assurances",
+    "false assurances."
+   ],
+   "answer": "indulgences",
+   "passage": [
+    "He insisted that, since forgiveness was God's alone to grant, those who claimed that indulgences absolved buyers from all punishments and granted them salvation were in error.",
+    "Christians, he said, must not slacken in following Christ on account of such false assurances."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572ff932a23a5019007fcbd5",
+   "graded_right": true,
+   "score": 0.1546,
+   "question": "What type of role that Islamism seeks makes it a somewhat controversial concept?",
+   "reference": [
+    "political"
+   ],
+   "answer": "political role",
+   "passage": [
+    "Islamism is a controversial concept not just because it posits a political role for Islam but also because its supporters believe their views merely reflect Islam, while the contrary idea that Islam is, or can be, apolitical is an error.",
+    "Scholars and observers who do not believe that Islam is merely a political ideology include Fred Halliday, John Esposito and Muslim intellectuals like Javed Ahmad Ghamidi."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3500",
+   "graded_right": false,
+   "score": 0.1612,
+   "question": "When an unstable nucleus emits radiation and is transformed into the nucleus of other elements this is called?",
+   "reference": [
+    "radioactive decay"
+   ],
+   "answer": "nuclear decay",
+   "passage": [
+    "The two general kinds of nuclear reactions are nuclear decay reactions and nuclear transmutation reactions.",
+    "In a nuclear decay reaction, also called radioactive decay, an unstable nucleus emits radiation and is transformed into the nucleus of one or more other elements."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2705",
+   "graded_right": true,
+   "score": 0.0897,
+   "question": "Some bacteria can contaminate food and cause what illness?",
+   "reference": [
+    "food poisoning"
+   ],
+   "answer": "food poisoning",
+   "passage": [
+    "Some bacteria can contaminate food and cause food poisoning."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56d9b5ffdc89441400fdb721",
+   "graded_right": true,
+   "score": 0.1075,
+   "question": "According to the text, how much money did the Host Committee raise?",
+   "reference": [
+    "over $40 million",
+    "$40 million"
+   ],
+   "answer": "over $40 million",
+   "passage": [
+    "The host committee has already raised over $40 million through sponsors including Apple, Google, Yahoo!, Intel, Gap, Chevron, and Dignity Health."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3172",
+   "graded_right": false,
+   "score": 0.1698,
+   "question": "What distinctive configuration of dna demonstrates the base-pairing nature of the bases?",
+   "reference": [
+    "double helix"
+   ],
+   "answer": "The double helical nature of DNA",
+   "passage": [
+    "The double helical nature of DNA, together with the findings of Chargaff, demonstrated the base-pairing nature of the bases.",
+    "By having a purine always combine with a pyrimidine in the DNA double helix, the distance between the two sugar-phosphate backbones is constant, maintaining the uniform shape of the DNA molecule."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3273",
+   "graded_right": false,
+   "score": 0.2241,
+   "question": "What is the force pulling an object downward called?",
+   "reference": [
+    "weight"
+   ],
+   "answer": "gravity",
+   "passage": [
+    "Weight is a measure of the force of gravity pulling down on an object.",
+    "Weight can be represented by the equation:."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726dcbddd62a815002e9324",
+   "graded_right": false,
+   "score": 0.2304,
+   "question": "Where did the pharmacist stand in relation to the Emperor's personal physicians?",
+   "reference": [
+    "ranked above",
+    "ranked above the two personal physicians of the Emperor"
+   ],
+   "answer": "superior",
+   "passage": [
+    "In this highly stable hierarchy, the pharmacists—and even pharmacist assistants—were assigned status superior to all others in health-related fields such as physicians and acupuncturists.",
+    "In the Imperial household, the pharmacist was even ranked above the two personal physicians of the Emperor."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4292",
+   "graded_right": false,
+   "score": 0.182,
+   "question": "What kind of reasoning involves formulating generalizations inferred from careful observation and the analysis of a large amount of data?",
+   "reference": [
+    "deductive"
+   ],
+   "answer": "inductive reasoning",
+   "passage": [
+    "Inductive reasoning involves formulating generalizations inferred from careful observation and the analysis of a large amount of data.",
+    "Deductive reasoning or deduction is the type of logic used in hypothesis-based science.",
+    "In deductive reasoning, the pattern of thinking moves in the opposite direction as compared to inductive reasoning."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572a06af3f37b3190047866a",
+   "graded_right": true,
+   "score": 0.1261,
+   "question": "What pathway that plays a role in immune response to viruses is present in all eukaryotes?",
+   "reference": [
+    "RNA interference pathway",
+    "RNA interference"
+   ],
+   "answer": "RNA interference pathway",
+   "passage": [
+    "Ribonucleases and the RNA interference pathway are conserved across all eukaryotes, and are thought to play a role in the immune response to viruses."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5725f8f5ec44d21400f3d7b1",
+   "graded_right": false,
+   "score": 0.1779,
+   "question": "How many households has kids under the age of 18 living in them?",
+   "reference": [
+    "68,511"
+   ],
+   "answer": "158,349",
+   "passage": [
+    "There were 158,349 households, of which 68,511 (43.3%) had children under the age of 18 living in them, 69,284 (43.8%) were opposite-sex married couples living together, 30,547 (19.3%) had a female householder with no husband present, 11,698 (7.4%) had a male householder with no wife present."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3218",
+   "graded_right": false,
+   "score": 0.1971,
+   "question": "In which stage does the chromatin condense into chromosomes?",
+   "reference": [
+    "prophase ii"
+   ],
+   "answer": "diakinesis",
+   "passage": [
+    "During the diakinesis stage, chromosomes further condense."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57271f125951b619008f8636",
+   "graded_right": true,
+   "score": 0.2365,
+   "question": "Who is Antigone's father in the play?",
+   "reference": [
+    "former King of Thebes",
+    "Oedipus",
+    "King of Thebes"
+   ],
+   "answer": "Oedipus",
+   "passage": [
+    "One of the oldest depictions of civil disobedience is in Sophocles' play Antigone, in which Antigone, one of the daughters of former King of Thebes, Oedipus, defies Creon, the current King of Thebes, who is trying to stop her from giving her brother Polynices a proper burial."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57288428ff5b5019007da292",
+   "graded_right": false,
+   "score": 0.1165,
+   "question": "Who revolted in the Ispah Rebellion?",
+   "reference": [
+    "Muslims in the semu class"
+   ],
+   "answer": "Muslims",
+   "passage": [
+    "Despite the high position given to Muslims, some policies of the Yuan Emperors severely discriminated against them, restricting Halal slaughter and other Islamic practices like circumcision, as well as Kosher butchering for Jews, forcing them to eat food the Mongol way.",
+    "The Muslims in the semu class also revolted against the Yuan dynasty in the Ispah Rebellion but the rebellion was crushed and the Muslims were massacred by the Yuan loyalist commander Chen Youding."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3448",
+   "graded_right": false,
+   "score": 0.0793,
+   "question": "What is the process of moving air into and out of the lungs called?",
+   "reference": [
+    "ventilation"
+   ],
+   "answer": "breathing",
+   "passage": [
+    "Breathing is the process of moving air into and out of the lungs."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2883",
+   "graded_right": false,
+   "score": 0.219,
+   "question": "What do plants respond to in their environment?",
+   "reference": [
+    "changes in sunlight or water"
+   ],
+   "answer": "stimuli",
+   "passage": [
+    "Like all organisms, plants detect and respond to stimuli in their environment."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56e108abe3433e1400422b0f",
+   "graded_right": true,
+   "score": 0.1157,
+   "question": "Who played a part in the development of radar in France?",
+   "reference": [
+    "Émile Girardeau",
+    "Émile Girardeau,"
+   ],
+   "answer": "Émile Girardeau",
+   "passage": [
+    "Tesla was incorrect in his assumption that high frequency radio waves would penetrate water but Émile Girardeau, who helped develop France's first radar system in the 1930s, noted in 1953 that Tesla's general speculation that a very strong high frequency signal would be needed was correct stating \"(Tesla) was prophesying or dreaming, since he had at his disposal no means of carrying them out, but one must add that if"
+   ]
+  },
+  {
+   "qid": "sciq_open:test:382",
+   "graded_right": false,
+   "score": 0.2616,
+   "question": "What is the term for buildup of cell debris and cholesterol inside the arteries?",
+   "reference": [
+    "atherosclerosis"
+   ],
+   "answer": "plaque",
+   "passage": [
+    "Atherosclerosis is the buildup of plaque inside arteries (see Figure below ).",
+    "You can watch an animation about atherosclerosis at these links: http://www."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1664",
+   "graded_right": false,
+   "score": 0.3121,
+   "question": "Chlamydia, gonorrhea, and syphilis are examples of which type of sti?",
+   "reference": [
+    "bacterial"
+   ],
+   "answer": "STI",
+   "passage": [
+    "Syphilis is a very serious STI."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3160",
+   "graded_right": false,
+   "score": 0.2128,
+   "question": "What property allows cut logs to float on water?",
+   "reference": [
+    "density"
+   ],
+   "answer": "less dense than the water",
+   "passage": [
+    "The logs float on the water because they are less dense than the water they are in.",
+    "Knowledge of density is important in the characterization and separation of materials.",
+    "Information about density allows us to make predictions about the behavior of matter."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57287fec4b864d1900164a3f",
+   "graded_right": true,
+   "score": 0.2916,
+   "question": "What government agency supervised Buddhist monks?",
+   "reference": [
+    "Bureau of Buddhist and Tibetan Affairs",
+    "the Bureau of Buddhist and Tibetan Affairs"
+   ],
+   "answer": "Bureau of Buddhist and Tibetan Affairs (Xuanzheng Yuan)",
+   "passage": [
+    "The top-level department and government agency known as the Bureau of Buddhist and Tibetan Affairs (Xuanzheng Yuan) was set up in Khanbaliq (modern Beijing) to supervise Buddhist monks throughout the empire."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5725c6dcec44d21400f3d534",
+   "graded_right": true,
+   "score": 0.1342,
+   "question": "When was the announcement for the LOR made after being delayed?",
+   "reference": [
+    "July 11, 1962",
+    "1962"
+   ],
+   "answer": "July 11, 1962",
+   "passage": [
+    "Kennedy's science advisor Jerome Wiesner, who had expressed his opposition to manned spaceflight to Kennedy before the President took office, and had opposed the decision to land men on the Moon, hired Golovin, who had left NASA, to chair his own \"Space Vehicle Panel\", ostensibly to monitor, but actually to second-guess NASA's decisions on the Saturn V launch vehicle and LOR by forcing Shea, Seamans, and even Webb to defend"
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2704",
+   "graded_right": false,
+   "score": 0.2897,
+   "question": "What class of animals, translated as “head foot”, includes octopuses, squids, cuttlefish, and nautilus?",
+   "reference": [
+    "cephalopods"
+   ],
+   "answer": "Cephalopoda",
+   "passage": [
+    "The class Cephalopoda (“head foot” animals) includes octopuses, squids, cuttlefish, and nautilus.",
+    "Cephalopods include shelled and reduced-shell groups.",
+    "All cephalopods have a well-developed nervous system, complex eyes, and a closed circulatory system."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3588",
+   "graded_right": false,
+   "score": 0.1844,
+   "question": "What does glycolysis generate in phase ii?",
+   "reference": [
+    "atp"
+   ],
+   "answer": "pyruvate",
+   "passage": [
+    "In the last five reactions—phase II—each glyceraldehyde 3-phosphate is converted into pyruvate, and ATP is generated."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1883",
+   "graded_right": true,
+   "score": 0.1392,
+   "question": "What type of matter transmits light without scattering it?",
+   "reference": [
+    "transparent"
+   ],
+   "answer": "transparent matter",
+   "passage": [
+    "Transparent matter is matter that transmits light without scattering it.",
+    "Examples of transparent matter include air, pure water, and clear glass.",
+    "You can see clearly through a transparent object, such as the revolving glass doors in the figure, because all the light passes straight through it."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1671",
+   "graded_right": false,
+   "score": 0.2176,
+   "question": "What basic structures of the nervous system innervate the muscles of the respiratory system and are responsible for controlling and regulating pulmonary ventilation?",
+   "reference": [
+    "neurons"
+   ],
+   "answer": "The medulla oblongata and the pontine respiratory group",
+   "passage": [
+    "Neurons that innervate the muscles of the respiratory system are responsible for controlling and regulating pulmonary ventilation.",
+    "The major brain centers involved in pulmonary ventilation are the medulla oblongata and the pontine respiratory group (Figure 22.20)."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56d728a10d65d21400198415",
+   "graded_right": true,
+   "score": 0.0959,
+   "question": "Who kicked the field goal for Denver on the first drive of Super Bowl 50?",
+   "reference": [
+    "Brandon McManus",
+    "McManus"
+   ],
+   "answer": "Brandon McManus",
+   "passage": [
+    "Then after an incompletion, Thomas Davis tackled Anderson for a 1-yard gain on third down, forcing Denver to settle for a 3–0 lead on a Brandon McManus 34-yard field goal."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2963",
+   "graded_right": false,
+   "score": 0.159,
+   "question": "How do you determine the atomic weight of an element?",
+   "reference": [
+    "add up protons and neutrons"
+   ],
+   "answer": "a weighted average of its isotopes",
+   "passage": [
+    "The atomic weight of an element is a weighted average of its isotopes."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57275bfb708984140094dc97",
+   "graded_right": false,
+   "score": 0.2431,
+   "question": "Who departed as president of Capital Cities/ABC in 1994?",
+   "reference": [
+    "Daniel Burke"
+   ],
+   "answer": "Thomas Murphy",
+   "passage": [
+    "Daniel Burke departed from Capital Cities/ABC in February 1994, with Thomas Murphy taking over as president before ceding control to Robert Iger."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1659",
+   "graded_right": false,
+   "score": 0.113,
+   "question": "A natural resource that is consumed or used up faster than it can be made by nature is termed what?",
+   "reference": [
+    "non-renewable"
+   ],
+   "answer": "nonrenewable resource",
+   "passage": [
+    "A nonrenewable resource is a natural resource that is consumed or used up faster than it can be made by nature."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3493",
+   "graded_right": false,
+   "score": 0.257,
+   "question": "How high or low a sound seems is associated with what property of the sound?",
+   "reference": [
+    "pitch"
+   ],
+   "answer": "frequency",
+   "passage": [
+    "How high or low a sound seems to a listener is its pitch.",
+    "Pitch, in turn, depends on the frequency of sound waves."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5728349dff5b5019007d9f02",
+   "graded_right": true,
+   "score": 0.1795,
+   "question": "How many species of trees can be found in the Amazon rainforest?",
+   "reference": [
+    "16,000"
+   ],
+   "answer": "16,000",
+   "passage": [
+    "The Amazon represents over half of the planet's remaining rainforests, and comprises the largest and most biodiverse tract of tropical rainforest in the world, with an estimated 390 billion individual trees divided into 16,000 species."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2469",
+   "graded_right": false,
+   "score": 0.1404,
+   "question": "What is the term for the exchange of genetic material between non-sister chromatids of homologous chromosomes?",
+   "reference": [
+    "crossing-over"
+   ],
+   "answer": "crossover",
+   "passage": [
+    "Figure 11.3 Crossover occurs between non-sister chromatids of homologous chromosomes."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56bec4a33aeaaa14008c93b5",
+   "graded_right": false,
+   "score": 0.3397,
+   "question": "Who shared sideline reporting duties with Mark Malone?",
+   "reference": [
+    "James Lofton",
+    "James Lofton and Mark Malone"
+   ],
+   "answer": "Jim Gray",
+   "passage": [
+    "Westwood One will carry the game throughout North America, with Kevin Harlan as play-by-play announcer, Boomer Esiason and Dan Fouts as color analysts, and James Lofton and Mark Malone as sideline reporters.",
+    "Jim Gray will anchor the pre-game and halftime coverage."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3213",
+   "graded_right": false,
+   "score": 0.1081,
+   "question": "What is a double membrane of the nucleus that encloses the genetic material?",
+   "reference": [
+    "nuclear enevelope"
+   ],
+   "answer": "The nuclear envelope",
+   "passage": [
+    "The nuclear envelope is a double membrane of the nucleus that encloses the genetic material."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57275f6ef1498d1400e8f708",
+   "graded_right": true,
+   "score": 0.0695,
+   "question": "What gameshow featuring newly married people was debuted by ABC in July 1966?",
+   "reference": [
+    "The Newlywed Game"
+   ],
+   "answer": "The Newlywed Game",
+   "passage": [
+    "This was followed up in July 1966 by The Newlywed Game, featuring three recently married couples who guessed the responses to their partner's questions (some of which were fairly risque)."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3468",
+   "graded_right": false,
+   "score": 0.0617,
+   "question": "Compounds that form from two or more nonmetallic elements are called what?",
+   "reference": [
+    "covalent bonds"
+   ],
+   "answer": "covalent compounds",
+   "passage": [
+    "Compounds that form from two or more nonmetallic elements, such as carbon and hydrogen, are called covalent compounds .",
+    "In a covalent compound, atoms of the different elements are held together in molecules by covalent bonds."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572837402ca10214002da0f6",
+   "graded_right": false,
+   "score": 0.3243,
+   "question": "Who has expressed distaste for the canonicity of Doctor Who stories by other media?",
+   "reference": [
+    "producers of the show"
+   ],
+   "answer": "the BBC",
+   "passage": [
+    "Since the creation of the Doctor Who character by BBC Television in the early 1960s, a myriad of stories have been published about Doctor Who, in different media: apart from the actual television episodes that continue to be produced by the BBC, there have also been novels, comics, short stories, audio books, radio plays, interactive video games, game books, webcasts, DVD extras, and even stage performances.",
+    "In this respect it is noteworthy that the BBC takes no position on the canonicity of any of such stories, and producers of the show have expressed distaste for the idea."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:549",
+   "graded_right": true,
+   "score": 0.3461,
+   "question": "What is the only animal phyla that does not consist exclusively of invertebrates?",
+   "reference": [
+    "chordates"
+   ],
+   "answer": "chordates",
+   "passage": [
+    "Except for the chordates, all animal phyla consist only of invertebrates."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57339eb9d058e614000b5ef6",
+   "graded_right": true,
+   "score": 0.2103,
+   "question": "What does the world's first Museum of Posters have one of the largest collections of in the world?",
+   "reference": [
+    "art posters"
+   ],
+   "answer": "art posters",
+   "passage": [
+    "As interesting examples of expositions the most notable are: the world's first Museum of Posters boasting one of the largest collections of art posters in the world, Museum of Hunting and Riding and the Railway Museum."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3084",
+   "graded_right": true,
+   "score": 0.0922,
+   "question": "Initiation, elongation, and termination are the three steps of what?",
+   "reference": [
+    "transcription"
+   ],
+   "answer": "transcription",
+   "passage": [
+    "Transcription takes place in three steps: initiation, elongation, and termination."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4288",
+   "graded_right": true,
+   "score": 0.1373,
+   "question": "As the prokaryotic cell size increases, what happens to its surface area-to-volume ratio?",
+   "reference": [
+    "decreases"
+   ],
+   "answer": "decreases",
+   "passage": [
+    "As a cell increases in size, its surface area-to-volume ratio decreases."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56bf6b303aeaaa14008c960e",
+   "graded_right": false,
+   "score": 0.2719,
+   "question": "What position does Jerricho Cotchery play?",
+   "reference": [
+    "receivers"
+   ],
+   "answer": "tight end",
+   "passage": [
+    "Newton's leading receivers were tight end Greg Olsen, who caught a career-high 77 passes for 1,104 yards and seven touchdowns, and wide receiver Ted Ginn, Jr., who caught 44 passes for 739 yards and 10 touchdowns; Ginn also rushed for 60 yards and returned 27 punts for 277 yards.",
+    "Other key receivers included veteran Jerricho Cotchery (39 receptions for 485 yards), rookie Devin Funchess (31 receptions for 473 yards and five touchdowns), and second-year receiver Corey Brown (31 receptions for 447 yards)."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57264845f1498d1400e8db0b",
+   "graded_right": false,
+   "score": 0.2759,
+   "question": "Who did the army siege belong to?",
+   "reference": [
+    "Jani Beg"
+   ],
+   "answer": "the Mongol army",
+   "passage": [
+    "After a protracted siege, during which the Mongol army under Jani Beg was suffering from the disease, the army catapulted the infected corpses over the city walls of Kaffa to infect the inhabitants."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56f855caaef2371900625ff5",
+   "graded_right": true,
+   "score": 0.1582,
+   "question": "Why did Luther condemn vows of celibacy?",
+   "reference": [
+    "on Biblical grounds",
+    "Biblical grounds",
+    "Biblical grounds,"
+   ],
+   "answer": "Biblical grounds",
+   "passage": [
+    "He had long condemned vows of celibacy on Biblical grounds, but his decision to marry surprised many, not least Melanchthon, who called it reckless."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2126",
+   "graded_right": false,
+   "score": 0.3038,
+   "question": "What water is about 3.5% salt?",
+   "reference": [
+    "seawater"
+   ],
+   "answer": "ocean water",
+   "passage": [
+    "An example is salt water in the ocean."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57297103af94a219006aa423",
+   "graded_right": true,
+   "score": 0.1332,
+   "question": "How many photosynthetic carotenoids are there?",
+   "reference": [
+    "about thirty",
+    "thirty"
+   ],
+   "answer": "about thirty",
+   "passage": [
+    "There are about thirty photosynthetic carotenoids."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3483",
+   "graded_right": false,
+   "score": 0.1973,
+   "question": "A salt concentration of 32 percent is nearly ten times that of what abundant resource?",
+   "reference": [
+    "seawater"
+   ],
+   "answer": "water",
+   "passage": [
+    "Pure water has a pH of 7."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2310",
+   "graded_right": false,
+   "score": 0.1884,
+   "question": "What is the upward force exerted by fluids when any object, such as a boat, is placed in it?",
+   "reference": [
+    "bouyant force"
+   ],
+   "answer": "buoyant force",
+   "passage": [
+    "The upward force is called buoyant force."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:570614ff52bb89140068988e",
+   "graded_right": false,
+   "score": 0.2511,
+   "question": "The two listed teams play for which NCAA group?",
+   "reference": [
+    "Division I"
+   ],
+   "answer": "the Pac-12 Conference",
+   "passage": [
+    "The UCLA Bruins and the USC Trojans both field teams in NCAA Division I in the Pac-12 Conference, and there is a longtime rivalry between the schools."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56f82454a6d7ea1400e173ff",
+   "graded_right": false,
+   "score": 0.2088,
+   "question": "How did Luther respond after being asked if the books were his?",
+   "reference": [
+    "confirmed"
+   ],
+   "answer": "he prayed, consulted friends, and gave his response the next day",
+   "passage": [
+    "Luther confirmed he was their author, but requested time to think about the answer to the second question.",
+    "He prayed, consulted friends, and gave his response the next day:"
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56bec6ac3aeaaa14008c9400",
+   "graded_right": false,
+   "score": 0.1238,
+   "question": "What did Marlee Matlin translate?",
+   "reference": [
+    "the national anthem",
+    "national anthem"
+   ],
+   "answer": "American Sign Language (ASL)",
+   "passage": [
+    "Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Sign Language (ASL) translation."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572756265951b619008f886d",
+   "graded_right": false,
+   "score": 0.1946,
+   "question": "Up to what age do students in the United Kingdom attend preparatory schools?",
+   "reference": [
+    "13"
+   ],
+   "answer": "13 years old",
+   "passage": [
+    "Preparatory schools in the UK prepare pupils aged up to 13 years old to enter public schools.",
+    "According to The Good Schools Guide approximately 9 per cent of children being educated in the UK are doing so at fee-paying schools at GSCE level and 13 per cent at A-level.[citation needed] Many independent schools are single-sex (though this is becoming less common)."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3408",
+   "graded_right": true,
+   "score": 0.1439,
+   "question": "What two cycles make up the female reproductive cycle?",
+   "reference": [
+    "ovarian and menstrual"
+   ],
+   "answer": "ovarian and menstrual",
+   "passage": [
+    "Figure 27.15 Hormone Levels in Ovarian and Menstrual Cycles The correlation of the hormone levels and their effects on the female reproductive system is shown in this timeline of the ovarian and menstrual cycles."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3724",
+   "graded_right": false,
+   "score": 0.1633,
+   "question": "What term is used to describe joints in which the bones are connected by cartilage?",
+   "reference": [
+    "cartilaginous joints"
+   ],
+   "answer": "partly movable joints",
+   "passage": [
+    "Partly movable joints allow only very limited movement."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572a0a391d046914007796e2",
+   "graded_right": false,
+   "score": 0.2235,
+   "question": "How much of a difference in homicide rates are related to inequality?",
+   "reference": [
+    "tenfold"
+   ],
+   "answer": "about half",
+   "passage": [
+    "2001 found that among U.S States and Canadian Provinces there is a tenfold difference in homicide rates related to inequality.",
+    "They estimated that about half of all variation in homicide rates can be accounted for by differences in the amount of inequality in each province or state."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56e181d9e3433e1400422fa4",
+   "graded_right": false,
+   "score": 0.3018,
+   "question": "What is one way in which graphs can be encoded? ",
+   "reference": [
+    "adjacency matrices",
+    "directly via their adjacency matrices"
+   ],
+   "answer": "encoding their adjacency lists in binary",
+   "passage": [
+    "For example, integers can be represented in binary notation, and graphs can be encoded directly via their adjacency matrices, or by encoding their adjacency lists in binary."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:570d3468b3d812140066d547",
+   "graded_right": false,
+   "score": 0.3427,
+   "question": "What brand of car is manufactured in Broadmeadows?",
+   "reference": [
+    "Ford"
+   ],
+   "answer": "Holden",
+   "passage": [
+    "Historically, Victoria has been the base for the manufacturing plants of the major car brands Ford, Toyota and Holden; however, closure announcements by all three companies in the 21st century will mean that Australia will no longer be a base for the global car industry, with Toyota's statement in February 2014 outlining a closure year of 2017.",
+    "Holden's announcement occurred in May 2013, followed by Ford's decision in December of the same year (Ford's Victorian plants—in Broadmeadows and Geelong—will close in October 2016)."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57299c2c6aef051400155020",
+   "graded_right": true,
+   "score": 0.1381,
+   "question": "What is the name of an algebraic structure in which addition, subtraction and multiplication are defined?",
+   "reference": [
+    "commutative ring R",
+    "commutative ring",
+    "ring R"
+   ],
+   "answer": "commutative ring",
+   "passage": [
+    "Prime numbers give rise to two more general concepts that apply to elements of any commutative ring R, an algebraic structure where addition, subtraction and multiplication are defined: prime elements and irreducible elements."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2809",
+   "graded_right": true,
+   "score": 0.0842,
+   "question": "The head of the sperm contains what, which holds the chromosomes?",
+   "reference": [
+    "nucleus"
+   ],
+   "answer": "the nucleus",
+   "passage": [
+    "The head of the sperm contains the nucleus.",
+    "The nucleus holds the chromosomes.",
+    "In humans, the nucleus of a sperm cell contains 23 chromosomes."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726c20fdd62a815002e8fa8",
+   "graded_right": true,
+   "score": 0.3516,
+   "question": "Where did Jebe's division of Genghis Khan's army campaign in Khwarezmia?",
+   "reference": [
+    "the southeast",
+    "southeast",
+    "the southeast part of Khwarzemia"
+   ],
+   "answer": "the southeast part of Khwarzemia",
+   "passage": [
+    "The second division under Jebe marched secretly to the southeast part of Khwarzemia to form, with the first division, a pincer attack on Samarkand."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56e0fe85e3433e1400422a6b",
+   "graded_right": true,
+   "score": 0.1341,
+   "question": "How big were his artificial bolts?",
+   "reference": [
+    "135 feet",
+    "135 feet long",
+    "consisting of millions of volts and up to 135 feet long"
+   ],
+   "answer": "up to 135 feet long",
+   "passage": [
+    "He produced artificial lightning, with discharges consisting of millions of volts and up to 135 feet long."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56e181d9e3433e1400422fa3",
+   "graded_right": true,
+   "score": 0.1617,
+   "question": "In the encoding of mathematical objects, what is the way in which integers are commonly expressed?",
+   "reference": [
+    "binary notation"
+   ],
+   "answer": "binary notation",
+   "passage": [
+    "For example, integers can be represented in binary notation, and graphs can be encoded directly via their adjacency matrices, or by encoding their adjacency lists in binary."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3544",
+   "graded_right": false,
+   "score": 0.1027,
+   "question": "Which important decomposers are known to live just about anywhere on earth?",
+   "reference": [
+    "archeans"
+   ],
+   "answer": "Archaeans",
+   "passage": [
+    "Archaeans are now known to live just about everywhere on Earth."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56dfa1d34a1a83140091ebd4",
+   "graded_right": false,
+   "score": 0.2507,
+   "question": "How many siblings did Tesla have?",
+   "reference": [
+    "four"
+   ],
+   "answer": "five",
+   "passage": [
+    "Tesla was the fourth of five children."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3372",
+   "graded_right": false,
+   "score": 0.3469,
+   "question": "Living things need to take in nutrients so that they can grow and create what?",
+   "reference": [
+    "energy"
+   ],
+   "answer": "build bodies",
+   "passage": [
+    "Living things need nonliving matter as well as energy.",
+    "One thing is to build bodies.",
+    "Unlike energy, matter is recycled in ecosystems."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:445",
+   "graded_right": false,
+   "score": 0.1338,
+   "question": "What substance, which forms igneous rock, flows out in rivers of lava when it reaches the surface?",
+   "reference": [
+    "magma"
+   ],
+   "answer": "lava",
+   "passage": [
+    "The chemistry of a magma determines the type of igneous rock it forms.",
+    "The chemistry also determines how the magma moves.",
+    "Thicker magmas tend to stay below the surface or erupt explosively."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2098",
+   "graded_right": false,
+   "score": 0.3033,
+   "question": "What are the two main divisions of the human nervous system?",
+   "reference": [
+    "central and peripheral"
+   ],
+   "answer": "the central nervous system and the peripheral nervous system",
+   "passage": [
+    "The two main divisions of the human nervous system are the central nervous system and the peripheral nervous system."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1597",
+   "graded_right": false,
+   "score": 0.2245,
+   "question": "Laid on dry land by reptiles, amniotic eggs have what that prevents them from drying out?",
+   "reference": [
+    "waterproof membranes"
+   ],
+   "answer": "internal membranes",
+   "passage": [
+    "Amniotes are animals that produce eggs with internal membranes."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726e179dd62a815002e93b0",
+   "graded_right": false,
+   "score": 0.3144,
+   "question": "What is one issue that adds to the complexity of a pharmacist's job?",
+   "reference": [
+    "effectiveness of treatment regimens"
+   ],
+   "answer": "patient compliance issues",
+   "passage": [
+    "Because of the complexity of medications including specific indications, effectiveness of treatment regimens, safety of medications (i.e., drug interactions) and patient compliance issues (in the hospital and at home) many pharmacists practicing in hospitals gain more education and training after pharmacy school through a pharmacy practice residency and sometimes followed by another residency in a specific area."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56f7e9caaef2371900625c59",
+   "graded_right": false,
+   "score": 0.1956,
+   "question": "How did Luther describe his learning at the university?",
+   "reference": [
+    "rote learning",
+    "rote",
+    "\"a day of rote learning and often wearying spiritual exercises.\""
+   ],
+   "answer": "a beerhouse and whorehouse",
+   "passage": [
+    "In 1501, at the age of 19, he entered the University of Erfurt, which he later described as a beerhouse and whorehouse.",
+    "He was made to wake at four every morning for what has been described as \"a day of rote learning and often wearying spiritual exercises.\" He received his master's degree in 1505."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57291fb4af94a219006aa0b4",
+   "graded_right": false,
+   "score": 0.2708,
+   "question": "Where did the first shipment of minerals ship from?",
+   "reference": [
+    "Base Titanium, a subsidiary of Base resources of Australia",
+    "Base Titanium"
+   ],
+   "answer": "Kilifi",
+   "passage": [
+    "Base Titanium, a subsidiary of Base resources of Australia, shipped its first major consignment of minerals to China.",
+    "About 25,000 tonnes of ilmenite was flagged off the Kenyan coastal town of Kilifi."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4135",
+   "graded_right": false,
+   "score": 0.2345,
+   "question": "Deserts and forests are examples of what type of biome?",
+   "reference": [
+    "terrestrial"
+   ],
+   "answer": "biome",
+   "passage": [
+    "The desert is one type of biome."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57300911947a6a140053cfb6",
+   "graded_right": true,
+   "score": 0.1133,
+   "question": "When did Germanic tribes cross the Rhine to migrate?",
+   "reference": [
+    "5th century",
+    "Migration period"
+   ],
+   "answer": "in the Migration period",
+   "passage": [
+    "Germanic tribes crossed the Rhine in the Migration period, by the 5th century establishing the kingdoms of Francia on the Lower Rhine, Burgundy on the Upper Rhine and Alemannia on the High Rhine."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:135",
+   "graded_right": false,
+   "score": 0.0667,
+   "question": "What once most common bird in north america became extinct in the 1800s?",
+   "reference": [
+    "the passenger piegon"
+   ],
+   "answer": "The passenger pigeon",
+   "passage": [
+    "A well-known example is the passenger pigeon."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3246",
+   "graded_right": false,
+   "score": 0.147,
+   "question": "What type of gas is produced by alcoholic fermentation of the glucose in corn or other plants?",
+   "reference": [
+    "ethanol"
+   ],
+   "answer": "carbon dioxide",
+   "passage": [
+    "They did if they used gas containing ethanol.",
+    "Ethanol is produced by alcoholic fermentation of the glucose in corn or other plants.",
+    "Yeasts in bread dough use alcoholic fermentation and produce carbon dioxide gas."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:573792ee1c456719005744b9",
+   "graded_right": false,
+   "score": 0.2461,
+   "question": "What was dificult to reconcile the photoelectric effect and the missing ultraviolet catastrophe?",
+   "reference": [
+    "electromagnetic theory"
+   ],
+   "answer": "the photoelectric effect, and the nonexistence of the ultraviolet catastrophe",
+   "passage": [
+    "However, attempting to reconcile electromagnetic theory with two observations, the photoelectric effect, and the nonexistence of the ultraviolet catastrophe, proved troublesome.",
+    "This final modification to electromagnetic theory ultimately led to quantum electrodynamics (or QED), which fully describes all electromagnetic phenomena as being mediated by wave–particles known as photons."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726edeff1498d1400e8f027",
+   "graded_right": true,
+   "score": 0.0861,
+   "question": "ABC bought 20 acres of land in Hollwood in 1949 that would become what studio?",
+   "reference": [
+    "The Prospect Studios"
+   ],
+   "answer": "The Prospect Studios",
+   "passage": [
+    "On May 7, 1949, Billboard revealed that ABC had proposed an investment of $6.25 million, of which it would spend $2.5 million to convert 20 acres (80,937 m2) of land in Hollywood into what would become The Prospect Studios, and construct a transmitter on Mount Wilson, in anticipation of the launch of KECA-TV, which was scheduled to begin operations on August 1 (but would not actually sign on until September"
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56de4c324396321400ee27ad",
+   "graded_right": false,
+   "score": 0.1705,
+   "question": "Who commissioned the Tapestry?",
+   "reference": [
+    "Odo"
+   ],
+   "answer": "Odo, the Bishop of Bayeux and first Earl of Kent",
+   "passage": [
+    "It was commissioned by Odo, the Bishop of Bayeux and first Earl of Kent, employing natives from Kent who were learned in the Nordic traditions imported in the previous half century by the Danish Vikings."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56f8837aa6d7ea1400e176ff",
+   "graded_right": false,
+   "score": 0.2782,
+   "question": "What did Luther expound happened to souls after death?",
+   "reference": [
+    "sleep in peace",
+    "enter a prepared bedchamber in which they sleep in peace.",
+    "sleeps"
+   ],
+   "answer": "souls do not leave their bodies to be threatened by the torments and punishments of hell, but enter a prepared bedchamber in which they sleep in",
+   "passage": [
+    "In contrast to the views of John Calvin and Philipp Melanchthon, throughout his life Luther maintained that it was not false doctrine to believe that a Christian's soul sleeps after it is separated from the body in death; and, accordingly, he disputed traditional interpretations of some Bible passages, such as the parable of the rich man and Lazarus.",
+    "This also led Luther to reject the idea of torments for the saints: \"It is enough for us to know that souls do not leave their bodies to be threatened by the torments and punishments of hell, but enter a prepared bedchamber in which they sleep in peace.\" He also rejected the existence of Purgatory, which involved Christian souls undergoing penitential suffering after death."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726f635dd62a815002e9658",
+   "graded_right": false,
+   "score": 0.2126,
+   "question": "What is the minimum distance between a patient's home and the nearest pharmacy that allows a physician to give out medication?",
+   "reference": [
+    "1.6 kilometres"
+   ],
+   "answer": "1.6 kilometers",
+   "passage": [
+    "The law requires that the GP practice be located in a designated rural area and that there is also a specified, minimum distance (currently 1.6 kilometres) between a patient's home and the nearest retail pharmacy."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:783",
+   "graded_right": true,
+   "score": 0.1272,
+   "question": "What bonding is formed in polar amino acid side chains?",
+   "reference": [
+    "hydrogen bonding"
+   ],
+   "answer": "Hydrogen bonding",
+   "passage": [
+    "Hydrogen bonding.",
+    "Hydrogen bonding forms between a highly electronegative oxygen atom or a nitrogen atom and a hydrogen atom attached to another oxygen atom or a nitrogen atom, such as those found in polar amino acid side chains.",
+    "Hydrogen bonding (as well as ionic attractions) is extremely important in both the intra- and intermolecular interactions of proteins (part (b) of http://catalog."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56bec9133aeaaa14008c9448",
+   "graded_right": false,
+   "score": 0.1349,
+   "question": "Who was sacked as the first half clock expired?",
+   "reference": [
+    "Newton"
+   ],
+   "answer": "DeMarcus Ware",
+   "passage": [
+    "But with 11 seconds left, Newton was sacked by DeMarcus Ware as time expired in the half."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:153",
+   "graded_right": false,
+   "score": 0.084,
+   "question": "What is first stage of cellular respiration?",
+   "reference": [
+    "glycolsis"
+   ],
+   "answer": "glycolysis",
+   "passage": [
+    "The first stage of cellular respiration is glycolysis ."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3145",
+   "graded_right": false,
+   "score": 0.1572,
+   "question": "How many pairs of autosomes are there?",
+   "reference": [
+    "three"
+   ],
+   "answer": "22 pairs",
+   "passage": [
+    "Of the 23 pairs of human chromosomes, 22 pairs are autosomes (numbers 1–22 in Figure above )."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:671",
+   "graded_right": true,
+   "score": 0.0717,
+   "question": "Which form of dialysis has a patient’s blood pass through a length of tubing that travels through an artificial kidney machine?",
+   "reference": [
+    "hemodialysis"
+   ],
+   "answer": "hemodialysis",
+   "passage": [
+    "In one form of dialysis, called hemodialysis, a patient’s blood is passed though a length of tubing that travels through an artificial kidney machine (also called adialysis machine)."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:596",
+   "graded_right": false,
+   "score": 0.3048,
+   "question": "What is the passing of traits from parents to offspring called?",
+   "reference": [
+    "heredity"
+   ],
+   "answer": "inheritance",
+   "passage": [
+    "As scientists learned more about heredity - the passing of traits from parents to offspring - over the next few decades, they were able to describe Mendel’s ideas about inheritance in terms of genes."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4437",
+   "graded_right": false,
+   "score": 0.2557,
+   "question": "The uterus has an external opening known as what?",
+   "reference": [
+    "vulva"
+   ],
+   "answer": "cloaca",
+   "passage": [
+    "Instead, they have a cloaca with one external opening, like the cloaca of reptiles and birds."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3104",
+   "graded_right": true,
+   "score": 0.2928,
+   "question": "Covalent compounds form individual molecules rather than what?",
+   "reference": [
+    "crystals"
+   ],
+   "answer": "crystals",
+   "passage": [
+    "Covalent compounds form individual molecules rather than crystals."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56d9c551dc89441400fdb7d3",
+   "graded_right": false,
+   "score": 0.3428,
+   "question": "What other former halftime show performer joined Coldplay and Beyoncé for the Super Bowl 50 halftime show?",
+   "reference": [
+    "Bruno Mars",
+    "Bruno Mars,"
+   ],
+   "answer": "Mark Ronson",
+   "passage": [
+    "Bruno Mars, who headlined the Super Bowl XLVIII halftime show, and Mark Ronson also performed."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5729f4e46aef051400155159",
+   "graded_right": false,
+   "score": 0.1561,
+   "question": "What is used by certain wealthy groups to obtain policies financially beneficial for them?",
+   "reference": [
+    "political power generated by wealth",
+    "political power"
+   ],
+   "answer": "rent-seeking",
+   "passage": [
+    "Economist Joseph Stiglitz argues that rather than explaining concentrations of wealth and income, market forces should serve as a brake on such concentration, which may better be explained by the non-market force known as \"rent-seeking\".",
+    "A better explainer of growing inequality, according to Stiglitz, is the use of political power generated by wealth by certain groups to shape government policies financially beneficial to them."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1938",
+   "graded_right": true,
+   "score": 0.1711,
+   "question": "Because alkali metals are so reactive, they are found in nature only in ________ with other elements?",
+   "reference": [
+    "combination"
+   ],
+   "answer": "combination",
+   "passage": [
+    "Because alkali metals are so reactive, they are found in nature only in combination with other elements."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572ff12e04bcaa1900d76f00",
+   "graded_right": false,
+   "score": 0.3438,
+   "question": "Where does the Middle Rhine flow between Bingen and Bonn?",
+   "reference": [
+    "Rhine Gorge"
+   ],
+   "answer": "between Bingen and Bonn",
+   "passage": [
+    "Between Bingen and Bonn, the Middle Rhine flows through the Rhine Gorge, a formation which was created by erosion."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3026",
+   "graded_right": false,
+   "score": 0.3122,
+   "question": "Water affects the availability of what important element in aquatic environments and in flooded soils?",
+   "reference": [
+    "oxygen"
+   ],
+   "answer": "nutrients",
+   "passage": [
+    "Environmental conditions, such as temperature and availability of nutrients can affect phenotypes."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2398",
+   "graded_right": false,
+   "score": 0.0799,
+   "question": "What type of device uses electromagnetic induction to change the voltage of electric current?",
+   "reference": [
+    "electronic transformer"
+   ],
+   "answer": "an electric transformer",
+   "passage": [
+    "An electric transformer is a device that uses electromagnetic induction to change the voltage of electric current."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5730bc308ab72b1400f9c740",
+   "graded_right": false,
+   "score": 0.2541,
+   "question": "When was the Ottoman empire at its height?",
+   "reference": [
+    "During the 16th and 17th centuries",
+    "17th century",
+    "the 16th and 17th centuries",
+    "16th and 17th centuries"
+   ],
+   "answer": "at the height of its power under the reign of Suleiman the Magnificent",
+   "passage": [
+    "During the 16th and 17th centuries, in particular at the height of its power under the reign of Suleiman the Magnificent, the Ottoman Empire was a powerful multinational, multilingual empire controlling much of Southeast Europe, Western Asia, the Caucasus, North Africa, and the Horn of Africa.",
+    "At the beginning of the 17th century the empire contained 32 provinces and numerous vassal states."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2281",
+   "graded_right": false,
+   "score": 0.2698,
+   "question": "Where does the small intestine begin?",
+   "reference": [
+    "stomach"
+   ],
+   "answer": "duodenum",
+   "passage": [
+    "These complexes, which begin in the duodenum, force chyme through a short section of the small intestine and then stop."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5725ca35271a42140099d1c2",
+   "graded_right": true,
+   "score": 0.1002,
+   "question": "What does the acronym CSM stand for?",
+   "reference": [
+    "Command/Service Module",
+    "Command/Service Module ("
+   ],
+   "answer": "Command/Service Module",
+   "passage": [
+    "Once Kennedy's Moon landing goal became official, detailed design began of a Command/Service Module (CSM) in which the crew would spend the entire direct-ascent mission and lift off from the lunar surface for the return trip, after being soft-landed by a larger landing propulsion module."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56e057e1231d4119001ac045",
+   "graded_right": true,
+   "score": 0.0841,
+   "question": "In what year did Tesla demonstrate his alternating current system?",
+   "reference": [
+    "1888"
+   ],
+   "answer": "1888",
+   "passage": [
+    "In 1888, the editor of Electrical World magazine, Thomas Commerford Martin (a friend and publicist), arranged for Tesla to demonstrate his alternating current system, including his induction motor, at the American Institute of Electrical Engineers (now IEEE).",
+    "Westinghouse looked into getting a patent on a similar commutator-less, rotating magnetic field-based induction motor presented in a paper in March 1888 by the Italian physicist Galileo Ferraris, but decided Tesla's patent would probably control the market."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1942",
+   "graded_right": false,
+   "score": 0.2425,
+   "question": "What are the two main parts of the human nervous system?",
+   "reference": [
+    "brain, spinal cord"
+   ],
+   "answer": "the central nervous system and the peripheral nervous system",
+   "passage": [
+    "The two main divisions of the human nervous system are the central nervous system and the peripheral nervous system."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3125",
+   "graded_right": false,
+   "score": 0.2172,
+   "question": "The infection-fighting complement system consists of roughly 30 proteins in?",
+   "reference": [
+    "blood plasma"
+   ],
+   "answer": "20",
+   "passage": [
+    "Complement An array of approximately 20 types of proteins, called a complement system, is also activated by infection or the activity of the cells of the adaptive immune system and functions to destroy extracellular pathogens."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726a8d4dd62a815002e8c36",
+   "graded_right": false,
+   "score": 0.1937,
+   "question": "Who helped Temüjin rescue his wife from the Merkits?",
+   "reference": [
+    "Jamukha, and his protector, Toghrul Khan of the Keraite tribe",
+    "Jamukha, and his protector, Toghrul Khan"
+   ],
+   "answer": "Jamukha",
+   "passage": [
+    "Temüjin rescued her with the help of his friend and future rival, Jamukha, and his protector, Toghrul Khan of the Keraite tribe."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2621",
+   "graded_right": false,
+   "score": 0.3345,
+   "question": "When alternating primary current passes through coil p, it does what to the iron core?",
+   "reference": [
+    "magnetizes it"
+   ],
+   "answer": "magnetizes the iron core",
+   "passage": [
+    "When alternating primary current passes through coil P, it magnetizes the iron core."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572651f9f1498d1400e8dbee",
+   "graded_right": true,
+   "score": 0.1864,
+   "question": "Which two governing bodies have legislative veto power?",
+   "reference": [
+    "the European Parliament and the Council of the European Union"
+   ],
+   "answer": "The European Parliament and the Council of the European Union",
+   "passage": [
+    "While the Commission has a monopoly on initiating legislation, the European Parliament and the Council of the European Union have powers of amendment and veto during the legislative process."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:666",
+   "graded_right": true,
+   "score": 0.077,
+   "question": "What is the watery fluid that bathes tissues and organs and contains protective white blood cells but does not contain erythrocytes?",
+   "reference": [
+    "lymph"
+   ],
+   "answer": "Lymph",
+   "passage": [
+    "The Lymphatic System Lymph is the watery fluid that bathes tissues and organs and contains protective white blood cells but does not contain erythrocytes.",
+    "Lymph moves about the body through the lymphatic system, which is made up of vessels, lymph ducts, lymph glands, and organs, such as tonsils, adenoids, thymus, and spleen.",
+    "Approximately 0.1 percent of all cells in the blood are leukocytes, which include monocytes (the precursor of macrophages) and lymphocytes."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57274a1edd62a815002e9a9a",
+   "graded_right": false,
+   "score": 0.0902,
+   "question": "What article of the Grundgesetz grants the right to make private schools?",
+   "reference": [
+    "7"
+   ],
+   "answer": "Article 7, Paragraph 4",
+   "passage": [
+    "The right to create private schools in Germany is in Article 7, Paragraph 4 of the Grundgesetz and cannot be suspended even in a state of emergency.",
+    "Overall, between 1992 and 2008 the percent of pupils in such schools in Germany increased from 6.1% to 7.8% (including rise from 0.5% to 6.1% in the former GDR)."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5730b1022461fd1900a9cfa6",
+   "graded_right": true,
+   "score": 0.1017,
+   "question": "Which country did Japan force into an alliance?",
+   "reference": [
+    "Thailand"
+   ],
+   "answer": "Thailand",
+   "passage": [
+    "Japan also invaded Thailand, pressuring the country into a Thai/Japanese alliance."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57273d19708984140094db41",
+   "graded_right": true,
+   "score": 0.0686,
+   "question": "What Aaron Sorkin created show did ABC debut in 1998?",
+   "reference": [
+    "Sports Night"
+   ],
+   "answer": "Sports Night",
+   "passage": [
+    "In 1998, ABC premiered the Aaron Sorkin-created sitcom Sports Night, centering on the travails of the staff of a SportsCenter-style sports news program; despite earning critical praise and multiple Emmy Awards, the series was cancelled in 2000 after two seasons."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2022",
+   "graded_right": false,
+   "score": 0.3232,
+   "question": "What is the transfer of energy by waves called?",
+   "reference": [
+    "radiation"
+   ],
+   "answer": "mechanical waves",
+   "passage": [
+    "You can read more about electromagnetic waves in the chapter \"Electromagnetic Radiation.",
+    "These waves are called mechanical waves."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2280",
+   "graded_right": false,
+   "score": 0.2413,
+   "question": "Earth rotates on its axis once each day and revolves around the sun how often?",
+   "reference": [
+    "once each year"
+   ],
+   "answer": "every year",
+   "passage": [
+    "Earth rotates on its axis once each day and revolves around the Sun once every year."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572808bf4b864d190016429b",
+   "graded_right": false,
+   "score": 0.2961,
+   "question": "How many incarnations can a Time Lord have?",
+   "reference": [
+    "13"
+   ],
+   "answer": "12",
+   "passage": [
+    "The serials The Deadly Assassin and Mawdryn Undead and the 1996 TV film would later establish that a Time Lord can only regenerate 12 times, for a total of 13 incarnations."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:570610b275f01819005e792a",
+   "graded_right": true,
+   "score": 0.1173,
+   "question": "What is the second busiest airport in the United States?",
+   "reference": [
+    "Los Angeles International Airport"
+   ],
+   "answer": "Los Angeles International Airport",
+   "passage": [
+    "Southern California is home to Los Angeles International Airport, the second-busiest airport in the United States by passenger volume (see World's busiest airports by passenger traffic) and the third by international passenger volume (see Busiest airports in the United States by international passenger traffic); San Diego International Airport the busiest single runway airport in the world; Van Nuys Airport, the world's busiest general aviation airport; major commercial airports at Orange"
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57332e48d058e614000b5762",
+   "graded_right": true,
+   "score": 0.0671,
+   "question": "What army was pushing deep into Polish territory to pursue the Germans in 1944?",
+   "reference": [
+    "the Red Army",
+    "Red Army",
+    "e Red Army"
+   ],
+   "answer": "Red Army",
+   "passage": [
+    "By July 1944, the Red Army was deep into Polish territory and pursuing the Germans toward Warsaw.",
+    "Knowing that Stalin was hostile to the idea of an independent Poland, the Polish government-in-exile in London gave orders to the underground Home Army (AK) to try to seize control of Warsaw from the Germans before the Red Army arrived.",
+    "Thus, on 1 August 1944, as the Red Army was nearing the city, the Warsaw Uprising began."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572656e4dd62a815002e81fa",
+   "graded_right": true,
+   "score": 0.2213,
+   "question": "What type of vote must the Parliament have to either block or suggest changes to the Commission's proposals?",
+   "reference": [
+    "a majority",
+    "a Commission proposal"
+   ],
+   "answer": "by a majority of all MEPs (not just those present)",
+   "passage": [
+    "The essence is there are three readings, starting with a Commission proposal, where the Parliament must vote by a majority of all MEPs (not just those present) to block or suggest changes, and the Council must vote by qualified majority to approve changes, but by unanimity to block Commission amendment.",
+    "This means, legislation can be blocked by a majority in Parliament, a minority in the Council, and a majority in the Commission: it is harder to change EU law than stay the same."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3040",
+   "graded_right": false,
+   "score": 0.1574,
+   "question": "If an air mass forms over an ocean it is called what type of air mass?",
+   "reference": [
+    "maritime"
+   ],
+   "answer": "warm moist",
+   "passage": [
+    "For example, a west wind might bring warm moist air from over an ocean."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726722bdd62a815002e8529",
+   "graded_right": false,
+   "score": 0.257,
+   "question": "How many tree species are in the rainforest?",
+   "reference": [
+    "1,100",
+    "more than 1,100"
+   ],
+   "answer": "16,000",
+   "passage": [
+    "The biodiversity of plant species is the highest on Earth with one 2001 study finding a quarter square kilometer (62 acres) of Ecuadorian rainforest supports more than 1,100 tree species.",
+    "The total number of tree species in the region is estimated at 16,000."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5725d16aec44d21400f3d61c",
+   "graded_right": true,
+   "score": 0.2674,
+   "question": "What portion of bird species make up the world's total live in the rainforest?",
+   "reference": [
+    "One in five"
+   ],
+   "answer": "one in five",
+   "passage": [
+    "One in five of all the bird species in the world live in the rainforests of the Amazon, and one in five of the fish species live in Amazonian rivers and streams."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:790",
+   "graded_right": false,
+   "score": 0.1518,
+   "question": "Vertebrate animals have two major body cavities, the dorsal and what is the other?",
+   "reference": [
+    "spinal cavity"
+   ],
+   "answer": "ventral",
+   "passage": [
+    "The dorsal cavity, indicated in green, contains the cranial and the spinal cavity.",
+    "The ventral cavity, indicated in yellow, contains the thoracic cavity and the abdominopelvic cavity."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56dfb0c8231d4119001abc87",
+   "graded_right": false,
+   "score": 0.1553,
+   "question": "Where did Tesla begin working in 1884?",
+   "reference": [
+    "Edison Machine Works"
+   ],
+   "answer": "New York City",
+   "passage": [
+    "In June 1884, he relocated to New York City:57–60 where he was hired by Thomas Edison to work at his Edison Machine Works on Manhattan's lower east side."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3037",
+   "graded_right": false,
+   "score": 0.0724,
+   "question": "Which state of matter lacks a fixed volume, fixed shape, and consists of charged particles?",
+   "reference": [
+    "ions"
+   ],
+   "answer": "Plasma",
+   "passage": [
+    "Plasma is a state of matter that lacks a fixed volume and a fixed shape and consists of charged particles called ions."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56bf42f53aeaaa14008c95a3",
+   "graded_right": true,
+   "score": 0.0763,
+   "question": "Who was the commissioner of the NFL in 2012? ",
+   "reference": [
+    "Roger Goodell",
+    "Goodell"
+   ],
+   "answer": "Roger Goodell",
+   "passage": [
+    "In early 2012, NFL Commissioner Roger Goodell stated that the league planned to make the 50th Super Bowl \"spectacular\" and that it would be \"an important game for us as a league\"."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1693",
+   "graded_right": false,
+   "score": 0.0795,
+   "question": "How many people die from air pollution each year?",
+   "reference": [
+    "22 million"
+   ],
+   "answer": "Almost 5 million",
+   "passage": [
+    "Almost 5 million people die each year because of air pollution."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2819",
+   "graded_right": true,
+   "score": 0.1973,
+   "question": "Aging is associated with the death of what?",
+   "reference": [
+    "cells"
+   ],
+   "answer": "cells",
+   "passage": [
+    "Aging is associated with the death of cells.",
+    "Give two reasons why cells die."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4479",
+   "graded_right": true,
+   "score": 0.0746,
+   "question": "Production of abnormal white blood cells occurs in what cancer, which is the most common form in children?",
+   "reference": [
+    "leukemia"
+   ],
+   "answer": "Leukemia",
+   "passage": [
+    "Leukemia is a type of cancer in which bone marrow produces abnormal white blood cells.",
+    "Like most cancers, leukemia is thought to be caused by a combination of genetic and environmental factors."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5725c071271a42140099d127",
+   "graded_right": false,
+   "score": 0.1059,
+   "question": "In which point did the drainage basin of the Amazon split?",
+   "reference": [
+    "During the mid-Eocene, it is believed that the drainage basin of the Amazon was split along the middle of the continent by the Purus Arch.",
+    "During the mid-Eocene",
+    "mid-Eocene"
+   ],
+   "answer": "the middle of the continent",
+   "passage": [
+    "During the mid-Eocene, it is believed that the drainage basin of the Amazon was split along the middle of the continent by the Purus Arch."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2892",
+   "graded_right": false,
+   "score": 0.2291,
+   "question": "Molecules with a carboxyl group are called what?",
+   "reference": [
+    "carboxylic acids"
+   ],
+   "answer": "organic acids",
+   "passage": [
+    "Organic acids such as acetic acid all contain a functional group called a carboxyl group ."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:179",
+   "graded_right": false,
+   "score": 0.1137,
+   "question": "When equal amounts of a strong acid such as hydrochloric acid are mixed with a strong base such as sodium hydroxide, the result is what kind of solution?",
+   "reference": [
+    "a neutral one"
+   ],
+   "answer": "neutral solution",
+   "passage": [
+    "When equal amounts of a strong acid such as hydrochloric acid are mixed with a strong base such as sodium hydroxide, the result is a neutral solution."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3395",
+   "graded_right": true,
+   "score": 0.1571,
+   "question": "What is the major cause of disease in agricultural crops?",
+   "reference": [
+    "fungi"
+   ],
+   "answer": "fungi",
+   "passage": [
+    "Some fungi have a different kind of relationship with plants.",
+    "Fungi are the major causes of disease in agricultural crops."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2042",
+   "graded_right": false,
+   "score": 0.3156,
+   "question": "Light waves differ based on their frequency and what else?",
+   "reference": [
+    "amplitude"
+   ],
+   "answer": "wavelength",
+   "passage": [
+    "The speed of an electromagnetic wave is the product of its wavelength and frequency, so a wave with a shorter wavelength has a higher frequency, and vice versa."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56f84a60aef2371900625f9f",
+   "graded_right": true,
+   "score": 0.1486,
+   "question": "At what point in Luther's sermons did Schurf write to the elector?",
+   "reference": [
+    "After the sixth sermon",
+    "sixth"
+   ],
+   "answer": "after the sixth sermon",
+   "passage": [
+    "After the sixth sermon, the Wittenberg jurist Jerome Schurf wrote to the elector: \"Oh, what joy has Dr."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56bec8243aeaaa14008c942d",
+   "graded_right": true,
+   "score": 0.2355,
+   "question": "Who stripped the ball from Cam Newton while sacking him on this drive?",
+   "reference": [
+    "Von Miller",
+    "Miller"
+   ],
+   "answer": "Von Miller",
+   "passage": [
+    "A few plays later, on 3rd-and-10 from the 15-yard line, linebacker Von Miller knocked the ball out of Newton's hands while sacking him, and Malik Jackson recovered it in the end zone for a Broncos touchdown, giving the team a 10–0 lead."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4205",
+   "graded_right": false,
+   "score": 0.1162,
+   "question": "Which gas do people exhale during each breath?",
+   "reference": [
+    "carbon dioxide"
+   ],
+   "answer": "hydrogen",
+   "passage": [
+    "The hydrogen breath test is used to help diagnose lactose intolerance."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3212",
+   "graded_right": false,
+   "score": 0.0749,
+   "question": "All living organisms must have what ability, in order to make more organisms like themselves?",
+   "reference": [
+    "reproduction"
+   ],
+   "answer": "the ability to reproduce",
+   "passage": [
+    "All living organisms must have the ability to reproduce.",
+    "Reproduction is the process of making the next generation and may be a sexual or an asexual process.",
+    "Sexual reproduction involves two parents and the fusion of gametes , haploid sex cells from each parent."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:428",
+   "graded_right": false,
+   "score": 0.0932,
+   "question": "What do astronomers term the stretching of space that causes the distance between galaxies to increase?",
+   "reference": [
+    "expanding universe"
+   ],
+   "answer": "the expansion of the Universe",
+   "passage": [
+    "An inflating balloon is not exactly like the expanding Universe.",
+    "This stretching of space, which causes the distance between galaxies to increase, is what astronomers mean by the expansion of the Universe."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2797",
+   "graded_right": false,
+   "score": 0.3452,
+   "question": "Recognition of pathogens is a function of what type of response?",
+   "reference": [
+    "immune"
+   ],
+   "answer": "innate",
+   "passage": [
+    "Recognition of Pathogens Cells of the innate immune response, the phagocytic cells, and the cytotoxic NK cells recognize patterns of pathogenspecific molecules, such as bacterial cell wall components or bacterial flagellar proteins, using pattern recognition receptors.",
+    "These receptors, which are thought to have evolved prior to the adaptive immune response, are present on the cell surface whether they are needed or not.",
+    "Thus, the innate immune system must “get by” using only a limited number of receptors that are active against as wide a variety of pathogens as possible."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56de49564396321400ee277a",
+   "graded_right": false,
+   "score": 0.3149,
+   "question": "What continent are the Canarian Islands off the coast of?",
+   "reference": [
+    "Africa"
+   ],
+   "answer": "the Atlantic",
+   "passage": [
+    "Between 1402 and 1405, the expedition led by the Norman noble Jean de Bethencourt and the Poitevine Gadifer de la Salle conquered the Canarian islands of Lanzarote, Fuerteventura and El Hierro off the Atlantic coast of Africa."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1771",
+   "graded_right": false,
+   "score": 0.2823,
+   "question": "What happens when liquid water evaporates?",
+   "reference": [
+    "humidity happens"
+   ],
+   "answer": "it causes humidity",
+   "passage": [
+    "When liquid water evaporates, it causes humidity."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3633",
+   "graded_right": true,
+   "score": 0.3205,
+   "question": "In what form of lipids cells store energy for long-term use?",
+   "reference": [
+    "fat"
+   ],
+   "answer": "fats",
+   "passage": [
+    "Cells store energy for long-term use in the form of lipids called fats.",
+    "Lipids include fats, oils, waxes, phospholipids, and steroids."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2186",
+   "graded_right": false,
+   "score": 0.3063,
+   "question": "What do omnivores eat?",
+   "reference": [
+    "plants & animals"
+   ],
+   "answer": "both producers and consumers",
+   "passage": [
+    "Omnivores eat both producers and consumers."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2914",
+   "graded_right": false,
+   "score": 0.0815,
+   "question": "What is a thin layer of bacteria that sticks to a surface?",
+   "reference": [
+    "a biolfilm"
+   ],
+   "answer": "biofilm",
+   "passage": [
+    "A biofilm is a thin layer of bacteria that sticks to a surface."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5725d42a89a1e219009abf59",
+   "graded_right": true,
+   "score": 0.0866,
+   "question": "Who recorded \"Walking in Fresno?\"",
+   "reference": [
+    "Bob Gallion"
+   ],
+   "answer": "Bob Gallion",
+   "passage": [
+    "In the 1970s, the city was the subject of a song, \"Walking Into Fresno\", written by Hall Of Fame guitarist Bill Aken and recorded by Bob Gallion of the world-famous \"WWVA Jamboree\" radio and television show in Wheeling, West Virginia."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3689",
+   "graded_right": true,
+   "score": 0.2683,
+   "question": "Most lipid hormones are derived from what?",
+   "reference": [
+    "cholesterol"
+   ],
+   "answer": "cholesterol",
+   "passage": [
+    "Lipid-derived hormones are structurally similar to cholesterol and include steroid hormones such as estradiol and testosterone."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2123",
+   "graded_right": false,
+   "score": 0.1275,
+   "question": "Skeletal and muscular are examples of what type of system?",
+   "reference": [
+    "organ system"
+   ],
+   "answer": "musculoskeletal",
+   "passage": [
+    "Together, the muscular system and skeletal system are known as the musculoskeletal system."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:386",
+   "graded_right": true,
+   "score": 0.1557,
+   "question": "Downhill skiiers gain little advantage from a running start because the initial kinetic energy is small compared with the gain in what other energy form?",
+   "reference": [
+    "gravitational potential energy"
+   ],
+   "answer": "gravitational potential energy",
+   "passage": [
+    "(This is because the initial kinetic energy is small compared with the gain in gravitational potential energy on even small hills."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4105",
+   "graded_right": false,
+   "score": 0.1104,
+   "question": "Parasitism, mutualism, and commensalism are instances of what type of interaction?",
+   "reference": [
+    "symbiotic"
+   ],
+   "answer": "symbiosis",
+   "passage": [
+    "Symbiosis is a close relationship between two species in which at least one species benefits."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4164",
+   "graded_right": false,
+   "score": 0.0842,
+   "question": "How many millions of years ago did pangaea begin breaking apart?",
+   "reference": [
+    "250"
+   ],
+   "answer": "250 million years ago",
+   "passage": [
+    "Pangaea has been breaking apart since about 250 million years ago."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:573792ee1c456719005744ba",
+   "graded_right": true,
+   "score": 0.2503,
+   "question": "What was used to create a new electromagnetic theory to reconcile the troubles with electromagnetic theory as it used to stand?",
+   "reference": [
+    "quantum mechanics",
+    "the work of leading theoretical physicists"
+   ],
+   "answer": "quantum mechanics",
+   "passage": [
+    "Through the work of leading theoretical physicists, a new theory of electromagnetism was developed using quantum mechanics."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2989",
+   "graded_right": false,
+   "score": 0.2414,
+   "question": "What does increasing a solute's temperature do?",
+   "reference": [
+    "increases its solubility"
+   ],
+   "answer": "decreases its solubility",
+   "passage": [
+    "If a solute is a gas, increasing the temperature decreases its solubility."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:862",
+   "graded_right": true,
+   "score": 0.067,
+   "question": "What are chromosomes made of?",
+   "reference": [
+    "dna and proteins"
+   ],
+   "answer": "DNA and proteins",
+   "passage": [
+    "Chromosomes are coiled structures made of DNA and proteins."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4262",
+   "graded_right": false,
+   "score": 0.1413,
+   "question": "Exemplified by rusty iron, what process is defined as the disintegration of a material due to chemical reactions with other substances in the environment?",
+   "reference": [
+    "corrosion"
+   ],
+   "answer": "rusting",
+   "passage": [
+    "Although we usually attribute rusting exclusively to iron, this process occurs with many materials.",
+    "The more formal term for rusting is corrosion.",
+    "Corrosion is defined as the disintegration of a material due to chemical reactions with other substances in the environment."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572ffabf04bcaa1900d76fa3",
+   "graded_right": true,
+   "score": 0.3297,
+   "question": "What, rather than Islamism, requires explanation?",
+   "reference": [
+    "non-political Islam",
+    "quietist/non-political Islam"
+   ],
+   "answer": "quietist/non-political Islam",
+   "passage": [
+    "Islamists have asked the question, \"If Islam is a way of life, how can we say that those who want to live by its principles in legal, social, political, economic, and political spheres of life are not Muslims, but Islamists and believe in Islamism, not [just] Islam?\" Similarly, a writer for the International Crisis Group maintains that \"the conception of 'political Islam'\" is a creation of Americans to explain the"
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57332f81d058e614000b5779",
+   "graded_right": true,
+   "score": 0.0974,
+   "question": "What building was a gift from the Soviet Union?",
+   "reference": [
+    "Palace of Culture and Science"
+   ],
+   "answer": "Palace of Culture and Science",
+   "passage": [
+    "After World War II, under a Communist regime set up by the conquering Soviets, the \"Bricks for Warsaw\" campaign was initiated, and large prefabricated housing projects were erected in Warsaw to address the housing shortage, along with other typical buildings of an Eastern Bloc city, such as the Palace of Culture and Science, a gift from the Soviet Union."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5729e6313f37b319004785aa",
+   "graded_right": false,
+   "score": 0.1587,
+   "question": "Near where in the continent is it believed that the Amazon basin split?",
+   "reference": [
+    "Purus Arch",
+    "along the middle"
+   ],
+   "answer": "the middle of the continent",
+   "passage": [
+    "During the mid-Eocene, it is believed that the drainage basin of the Amazon was split along the middle of the continent by the Purus Arch.",
+    "Within the last 5–10 million years, this accumulating water broke through the Purus Arch, joining the easterly flow toward the Atlantic."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:571163172419e314009555ea",
+   "graded_right": true,
+   "score": 0.0637,
+   "question": "Who confirmed Watt's discovery of latent heat?",
+   "reference": [
+    "Joseph Black"
+   ],
+   "answer": "Joseph Black",
+   "passage": [
+    "Watt independently discovered latent heat, which was confirmed by the original discoverer Joseph Black, who also advised Watt on experimental procedures."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1535",
+   "graded_right": true,
+   "score": 0.071,
+   "question": "What glands produce the salty fluid that helps cool the body of many mammals?",
+   "reference": [
+    "sweat gland"
+   ],
+   "answer": "sweat glands",
+   "passage": [
+    "The skin of many mammals is covered with sweat glands."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1645",
+   "graded_right": false,
+   "score": 0.1799,
+   "question": "The phase transition of a substance changing from a liquid state to a gaseous state is an example of what?",
+   "reference": [
+    "entropoy"
+   ],
+   "answer": "an increase in entropy",
+   "passage": [
+    "Vaporization represents an increase in entropy."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56bebc383aeaaa14008c9321",
+   "graded_right": true,
+   "score": 0.0992,
+   "question": "What yard marker on the field was painted gold?",
+   "reference": [
+    "50",
+    "50-yard line"
+   ],
+   "answer": "50-yard line",
+   "passage": [
+    "Various gold-themed promotions and initiatives were held throughout the 2015 NFL season to tie into the \"Golden Super Bowl\"; gold-tinted logos were implemented across the NFL's properties and painted on fields, the numbering of the 50-yard line on fields was colored gold, and beginning on week 7, all sideline jackets and hats featured gold-trimmed logos."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:326",
+   "graded_right": false,
+   "score": 0.0667,
+   "question": "The chains in cellulose stack in parallel rows held together by hydrogen bonds between which groups?",
+   "reference": [
+    "hydroxl groups"
+   ],
+   "answer": "hydroxyl groups",
+   "passage": [
+    "The chains in cellulose stack in parallel rows held together by hydrogen bonds between hydroxyl groups."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2201",
+   "graded_right": false,
+   "score": 0.1639,
+   "question": "What type of cells are gametes?",
+   "reference": [
+    "reproductive"
+   ],
+   "answer": "haploid",
+   "passage": [
+    "During sexual reproduction, two haploid gametes join in the process of fertilization to produce a diploid zygote."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2388",
+   "graded_right": false,
+   "score": 0.1518,
+   "question": "Most waves strike the shore at an angle. this causes what?",
+   "reference": [
+    "longshore drift"
+   ],
+   "answer": "longshore currents",
+   "passage": [
+    "This creates longshore currents, which are described in the concept \"Surface Ocean Currents."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3830",
+   "graded_right": true,
+   "score": 0.1242,
+   "question": "What process produces four haploid daughter cells, each genetically unique?",
+   "reference": [
+    "meiosis"
+   ],
+   "answer": "Meiosis",
+   "passage": [
+    "Meiosis Comparison.",
+    "Meiosis produces four haploid daughter cells, each genetically unique.",
+    "Meiosis at http://www."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2223",
+   "graded_right": false,
+   "score": 0.2021,
+   "question": "What do you require to test a hypothesis?",
+   "reference": [
+    "data"
+   ],
+   "answer": "conduct experiments or make observations",
+   "passage": [
+    "Conduct experiments or make observations to test the hypothesis."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5729f1283f37b319004785d9",
+   "graded_right": false,
+   "score": 0.3309,
+   "question": "What does Paul Krugmen think has had an observable effect on inequality in the U.S.?",
+   "reference": [
+    "trade liberalisation"
+   ],
+   "answer": "trade liberalization",
+   "passage": [
+    "Trade liberalization may shift economic inequality from a global to a domestic scale.",
+    "Trade economist Paul Krugman estimates that trade liberalisation has had a measurable effect on the rising inequality in the United States."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5725dc1638643c19005ace01",
+   "graded_right": true,
+   "score": 0.2349,
+   "question": "What was the first problem astronauts encountered during the plugs-out test?",
+   "reference": [
+    "strange odor in their spacesuits",
+    "odor",
+    "strange odor"
+   ],
+   "answer": "a strange odor in their spacesuits",
+   "passage": [
+    "First the crew noticed a strange odor in their spacesuits, which delayed the sealing of the hatch."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:571cde695efbb31900334e19",
+   "graded_right": false,
+   "score": 0.2577,
+   "question": "Besides fats, fatty acids, and amino acids,what other organic compounds contain oxygen?",
+   "reference": [
+    "proteins"
+   ],
+   "answer": "carbohydrates",
+   "passage": [
+    "Of the organic compounds with biological relevance, carbohydrates contain the largest proportion by mass of oxygen.",
+    "All fats, fatty acids, amino acids, and proteins contain oxygen (due to the presence of carbonyl groups in these acids and their ester residues)."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2338",
+   "graded_right": false,
+   "score": 0.1131,
+   "question": "The overall purpose of the light-dependent reactions is to convert light energy into this?",
+   "reference": [
+    "chemical reactions"
+   ],
+   "answer": "chemical energy",
+   "passage": [
+    "How Light-Dependent Reactions Work The overall purpose of the light-dependent reactions is to convert light energy into chemical energy."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5727fc7f4b864d1900164164",
+   "graded_right": false,
+   "score": 0.3209,
+   "question": "What other event made the BBC concerned that viewers had not seen the premier of Doctor Who?",
+   "reference": [
+    "a series of power blackouts across the country",
+    "power blackouts"
+   ],
+   "answer": "the assassination of US President John F. Kennedy",
+   "passage": [
+    "It has been claimed that the transmission of the first episode was delayed by ten minutes due to extended news coverage of the assassination of US President John F.",
+    "The BBC believed that many viewers had missed this introduction to a new series due to the coverage of the assassination, as well as a series of power blackouts across the country, and they broadcast it again on 30 November 1963, just before episode two."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2128",
+   "graded_right": false,
+   "score": 0.2,
+   "question": "Amniocentesis and chorionic villus sampling can indicate whether a suspected genetic disorder is present at what stage?",
+   "reference": [
+    "fetal"
+   ],
+   "answer": "before it is born",
+   "passage": [
+    "Prenatal screening (also known as prenatal diagnosis or prenatal testing) is the testing for diseases or conditions in a fetus or embryo before it is born.",
+    "Methods may involve amniocentesis or chorionic villus sampling to remove fetal cells."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726472bdd62a815002e8043",
+   "graded_right": false,
+   "score": 0.1045,
+   "question": "Who did internet2 partner with",
+   "reference": [
+    "The Internet2 community, in partnership with Qwest",
+    "Qwest"
+   ],
+   "answer": "Level 3 Communications",
+   "passage": [
+    "The Internet2 community, in partnership with Qwest, built the first Internet2 Network, called Abilene, in 1998 and was a prime investor in the National LambdaRail (NLR) project.",
+    "In 2006, Internet2 announced a partnership with Level 3 Communications to launch a brand new nationwide network, boosting its capacity from 10 Gbit/s to 100 Gbit/s."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1552",
+   "graded_right": false,
+   "score": 0.218,
+   "question": "What is the term for the process in which an area that has never before been colonized changes through time?",
+   "reference": [
+    "ecological succession"
+   ],
+   "answer": "primary succession",
+   "passage": [
+    "Ecological succession is the process in which a community changes through time.",
+    "Primary succession occurs in an area that has never before been colonized."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57060f3e75f01819005e7923",
+   "graded_right": true,
+   "score": 0.3161,
+   "question": "Other than its main central  business district, where are the majority of San Diego's business districts located?",
+   "reference": [
+    "Northern San Diego"
+   ],
+   "answer": "Northern San Diego",
+   "passage": [
+    "Most of these districts are located in Northern San Diego and some within North County regions."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:928",
+   "graded_right": true,
+   "score": 0.2387,
+   "question": "What term is used to describe a cancer that has spread?",
+   "reference": [
+    "metastasized"
+   ],
+   "answer": "metastasized",
+   "passage": [
+    "This patient has multiple tumors that have spread (metastasized) from the main tumor."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57097c8fed30961900e841f2",
+   "graded_right": true,
+   "score": 0.1212,
+   "question": "What did Alec Shelbrooke propose payments of benefits to be made on?",
+   "reference": [
+    "Welfare Cash Card"
+   ],
+   "answer": "Welfare Cash Card",
+   "passage": [
+    "Conservative MP Alec Shelbrooke was proposing the payments of benefits and tax credits on a \"Welfare Cash Card\", in the style of the Supplemental Nutrition Assistance Program, that could be used to buy only \"essentials\"."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3812",
+   "graded_right": false,
+   "score": 0.3327,
+   "question": "How are layers of the atmosphere divided?",
+   "reference": [
+    "temperature gradients"
+   ],
+   "answer": "by how temperature changes with altitude",
+   "passage": [
+    "The layers correspond with how temperature changes with altitude."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4087",
+   "graded_right": false,
+   "score": 0.3405,
+   "question": "What kind of process is boiling?",
+   "reference": [
+    "isothermal"
+   ],
+   "answer": "vaporization",
+   "passage": [
+    "The process in which a liquid boils and changes to a gas is called vaporization ."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4083",
+   "graded_right": false,
+   "score": 0.2623,
+   "question": "What type of barrier physically blocks pathogens from entering the body?",
+   "reference": [
+    "mechanical"
+   ],
+   "answer": "the skin",
+   "passage": [
+    "Mechanical barriers physically block pathogens from entering the body.",
+    "The skin is the most important mechanical barrier."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:571097baa58dae1900cd6a98",
+   "graded_right": false,
+   "score": 0.2488,
+   "question": "What Revolutionary War midnight rider was a Huguenot descendant?",
+   "reference": [
+    "Paul Revere"
+   ],
+   "answer": "Jack Jouett",
+   "passage": [
+    "Paul Revere was descended from Huguenot refugees, as was Henry Laurens, who signed the Articles of Confederation for South Carolina; Jack Jouett, who made the ride from Cuckoo Tavern to warn Thomas Jefferson and others that Tarleton and his men were on their way to arrest him for crimes against the king; Francis Marion, and a number of other leaders of the American Revolution and later statesmen."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2970",
+   "graded_right": false,
+   "score": 0.1804,
+   "question": "The attractive force between water molecules is what kind of reaction?",
+   "reference": [
+    "dipole reaction"
+   ],
+   "answer": "a dipole interaction",
+   "passage": [
+    "The attractive force between water molecules is a dipole interaction."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1581",
+   "graded_right": true,
+   "score": 0.1571,
+   "question": "What are physical properties that do not depend on the substance present called?",
+   "reference": [
+    "intensive properties"
+   ],
+   "answer": "intensive properties",
+   "passage": [
+    "Physical properties that do not depend on the amount of substance present are called intensive properties .",
+    "Intensive properties do not change with changes of size, shape, or scale.",
+    "Examples of intensive properties are as follows in the Table below ."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2306",
+   "graded_right": false,
+   "score": 0.2406,
+   "question": "The volume of blood each ventricle pumps per minute is called what?",
+   "reference": [
+    "cardiac output"
+   ],
+   "answer": "stroke volume",
+   "passage": [
+    "Blood Pressure Regulation Cardiac output is the volume of blood pumped by the heart in one minute.",
+    "It is calculated by multiplying the number of heart contractions that occur per minute (heart rate) times the stroke volume (the volume of blood pumped into the aorta per contraction of the left ventricle).",
+    "Therefore, cardiac output can be increased by increasing heart rate, as when exercising."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:620",
+   "graded_right": true,
+   "score": 0.0727,
+   "question": "Anaerobic cellular respiration does not require the presence of what (by the very fact it is anaerobic, specifically)?",
+   "reference": [
+    "oxygen"
+   ],
+   "answer": "oxygen",
+   "passage": [
+    "In aerobic respiration, the final electron acceptor is an oxygen molecule, O2.",
+    "Both methods are called anaerobic cellular respiration in which organisms convert energy for their use in the absence of oxygen."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:379",
+   "graded_right": true,
+   "score": 0.1035,
+   "question": "A fuel cell is a galvanic cell that requires a constant external supply of what?",
+   "reference": [
+    "reactants"
+   ],
+   "answer": "reactants",
+   "passage": [
+    "Fuel Cells A fuel cell is a galvanic cell that requires a constant external supply of reactants because the products of the reaction are continuously removed."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1925",
+   "graded_right": false,
+   "score": 0.3115,
+   "question": "How many amino acids generally consist in protien?",
+   "reference": [
+    "100 or more"
+   ],
+   "answer": "one hundred or more",
+   "passage": [
+    "Since proteins generally consist of one hundred or more amino acids, the number of amino acid sequences that are possible is virtually limitless."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3103",
+   "graded_right": false,
+   "score": 0.3443,
+   "question": "What tissue blocks entry of pathogens in mammals?",
+   "reference": [
+    "epithelial"
+   ],
+   "answer": "the skin",
+   "passage": [
+    "The skin has multiple roles in the body."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572746d3dd62a815002e9a68",
+   "graded_right": true,
+   "score": 0.0588,
+   "question": "Who was ABC Great States sold to in 1974?",
+   "reference": [
+    "Henry Plitt"
+   ],
+   "answer": "Henry Plitt",
+   "passage": [
+    "Citing limited profitability of its cinemas, ABC Great States, the Central West division of ABC Theatres, was sold to Henry Plitt in 1974."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3029",
+   "graded_right": false,
+   "score": 0.1585,
+   "question": "Alkaline earth metals are what color?",
+   "reference": [
+    "silvery grey"
+   ],
+   "answer": "silver grey",
+   "passage": [
+    "Alkaline Earth metals are silvery grey in color."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56beb7fd3aeaaa14008c92b6",
+   "graded_right": true,
+   "score": 0.1011,
+   "question": "What injury did Thomas Davis suffer in the NFC Championship?",
+   "reference": [
+    "a broken arm",
+    "broken arm"
+   ],
+   "answer": "broken arm",
+   "passage": [
+    "Carolina suffered a major setback when Thomas Davis, an 11-year veteran who had already overcome three ACL tears in his career, went down with a broken arm in the NFC Championship Game."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5710f4b8b654c5140001fa45",
+   "graded_right": false,
+   "score": 0.1621,
+   "question": "Which noble helped establish the Huguenot settlement in Saarland?",
+   "reference": [
+    "Prince Louis de Condé",
+    "Louis de Condé"
+   ],
+   "answer": "Count Ludwig von Nassau-Saarbrücken",
+   "passage": [
+    "Prince Louis de Condé, along with his sons Daniel and Osias,[citation needed] arranged with Count Ludwig von Nassau-Saarbrücken to establish a Huguenot community in present-day Saarland in 1604."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5726acc1f1498d1400e8e6ce",
+   "graded_right": true,
+   "score": 0.0716,
+   "question": "Where was Temüjin's patron Toghrul exiled?",
+   "reference": [
+    "Qara Khitai",
+    "Qara Khitai."
+   ],
+   "answer": "Qara Khitai",
+   "passage": [
+    "Toghrul, as Temüjin's patron, was exiled to the Qara Khitai."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57309564069b5314008321a5",
+   "graded_right": true,
+   "score": 0.099,
+   "question": "When was John Gallagher born?",
+   "reference": [
+    "1919"
+   ],
+   "answer": "1919",
+   "passage": [
+    "During the 20th century, historians John Gallagher (1919–1980) and Ronald Robinson (1920–1999) constructed a framework for understanding European imperialism."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572fbea404bcaa1900d76c5c",
+   "graded_right": false,
+   "score": 0.2988,
+   "question": "Why is the seating of the debating chamber arranged as it is?",
+   "reference": [
+    "encourage consensus amongst elected members",
+    "reflects the desire to encourage consensus amongst elected members"
+   ],
+   "answer": "to encourage consensus",
+   "passage": [
+    "The debating chamber of the Scottish Parliament has seating arranged in a hemicycle, which reflects the desire to encourage consensus amongst elected members."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1921",
+   "graded_right": true,
+   "score": 0.0906,
+   "question": "A single amino acid substitution in hemoglobin leads to what disease?",
+   "reference": [
+    "sickle cell anemia"
+   ],
+   "answer": "sickle cell anemia",
+   "passage": [
+    "Figure 3.26 The beta chain of hemoglobin is 147 residues in length, yet a single amino acid substitution leads to sickle cell anemia."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3767",
+   "graded_right": false,
+   "score": 0.1367,
+   "question": "Why do people build dams and levees?",
+   "reference": [
+    "prevent flooding"
+   ],
+   "answer": "to protect from flooding",
+   "passage": [
+    "People build dams and levees to protect from flooding."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:56e111e5e3433e1400422b90",
+   "graded_right": false,
+   "score": 0.0966,
+   "question": "Who gave Tesla's eulogy? ",
+   "reference": [
+    "New York City mayor Fiorello La Guardia",
+    "Fiorello La Guardia"
+   ],
+   "answer": "Louis Adamic",
+   "passage": [
+    "On 10 January 1943, New York City mayor Fiorello La Guardia read a eulogy written by Slovene-American author Louis Adamic live over the WNYC radio while violin pieces \"Ave Maria\" and \"Tamo daleko\" were played in the background."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3641",
+   "graded_right": false,
+   "score": 0.19,
+   "question": "What must people with type 1 and type 2 diabetes frequently check?",
+   "reference": [
+    "blood glucose levels"
+   ],
+   "answer": "their blood sugar",
+   "passage": [
+    "However, most people with the disease need to take medicine to control their blood sugar."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57296de03f37b3190047839b",
+   "graded_right": false,
+   "score": 0.1748,
+   "question": "What are more common in other plastids than chloroplasts?",
+   "reference": [
+    "Stromules"
+   ],
+   "answer": "chromoplasts and amyloplasts",
+   "passage": [
+    "Stromules are very rare in chloroplasts, and are much more common in other plastids like chromoplasts and amyloplasts in petals and roots, respectively.",
+    "When they were first observed in 1962, some plant biologists dismissed the structures as artifactual, claiming that stromules were just oddly shaped chloroplasts with constricted regions or dividing chloroplasts.",
+    "However, there is a growing body of evidence that stromules are functional, integral features of plant cell plastids, not merely artifacts."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4353",
+   "graded_right": false,
+   "score": 0.149,
+   "question": "What happens to cells in a hypertonic solution as water leaves the cell via osmosis?",
+   "reference": [
+    "shrinkage"
+   ],
+   "answer": "shrivel",
+   "passage": [
+    "Cells in a hypertonic solution will shrivel as water leaves the cell via osmosis."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57273455f1498d1400e8f48c",
+   "graded_right": false,
+   "score": 0.1228,
+   "question": "What is the Mongolian name for the original place of the Genghis Khan mausoleum?",
+   "reference": [
+    "Edsen Khoroo"
+   ],
+   "answer": "Lord's Enclosure",
+   "passage": [
+    "In 1939 Chinese Nationalist soldiers took the mausoleum from its position at the 'Lord's Enclosure' (Mongolian: Edsen Khoroo) in Mongolia to protect it from Japanese troops."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572867212ca10214002da2f5",
+   "graded_right": true,
+   "score": 0.104,
+   "question": "Who challenged Kublai Khan's right to succeed Mongke Khan?",
+   "reference": [
+    "Ariq Böke"
+   ],
+   "answer": "Ariq Böke",
+   "passage": [
+    "Kublai returned from fighting the Song in 1260 when he learned that his brother, Ariq Böke, was challenging his claim to the throne.",
+    "A rival kurultai in Mongolia proclaimed Ariq Böke Great Khan, beginning a civil war.",
+    "Ariq Böke was hampered by inadequate supplies and surrendered in 1264."
+   ]
+  },
+  {
+   "qid": "sciq_open:test:146",
+   "graded_right": false,
+   "score": 0.2742,
+   "question": "Monosaccharides, disaccharides, and polysaccharides are types of what kind of macromolecule?",
+   "reference": [
+    "carbohydrate"
+   ],
+   "answer": "macromolecules",
+   "passage": [
+    "3.2 Carbohydrates Carbohydrates are a group of macromolecules that are a vital energy source for the cell and provide structural support to plant cells, fungi, and all of the arthropods that include lobsters, crabs, shrimp, insects, and spiders.",
+    "Carbohydrates are classified as monosaccharides, disaccharides, and polysaccharides depending on the number of monomers in the molecule."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:3113",
+   "graded_right": false,
+   "score": 0.0882,
+   "question": "The energy of a wave depends on time as well as what other property of the wave?",
+   "reference": [
+    "amplitude"
+   ],
+   "answer": "frequency",
+   "passage": [
+    "Instead, the amount of energy in a photon depends on the frequency of the electromagnetic wave."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:1638",
+   "graded_right": false,
+   "score": 0.2203,
+   "question": "Silicon and germanium react with nitrogen at high temperature to form what?",
+   "reference": [
+    "nitrides"
+   ],
+   "answer": "nitrides(M3N4)",
+   "passage": [
+    "Silicon and germanium react with nitrogen at high temperature to form nitrides(M3N4): Equation 22.26."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57302efe04bcaa1900d772f7",
+   "graded_right": false,
+   "score": 0.2233,
+   "question": "Who specifically does HT target to change the opinion of?",
+   "reference": [
+    "elites",
+    "government"
+   ],
+   "answer": "Muslim public opinion",
+   "passage": [
+    "HT does not engage in armed jihad or work for a democratic system, but works to take power through \"ideological struggle\" to change Muslim public opinion, and in particular through elites who will \"facilitate\" a \"change of the government,\" i.e., launch a \"bloodless\" coup."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:57268f05dd62a815002e8992",
+   "graded_right": false,
+   "score": 0.2198,
+   "question": "Which genus is considered the \"aunt\" of ctenophores?",
+   "reference": [
+    "Stromatoveris"
+   ],
+   "answer": "Stomatoveris",
+   "passage": [
+    "The early Cambrian sessile frond-like fossil Stromatoveris, from China's Chengjiang lagerstätte and dated to about 515 million years ago, is very similar to Vendobionta of the preceding Ediacaran period.",
+    "They suggested that Stromatoveris was an evolutionary \"aunt\" of ctenophores, and that ctenophores originated from sessile animals whose descendants became swimmers and changed the cilia from a feeding mechanism to a propulsion system."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2409",
+   "graded_right": false,
+   "score": 0.307,
+   "question": "What is the difference between the daily high and the daily low?",
+   "reference": [
+    "tidal change"
+   ],
+   "answer": "the tidal range",
+   "passage": [
+    "The difference between the daily high and the daily low is the tidal range."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5727aec03acd2414000de995",
+   "graded_right": false,
+   "score": 0.2575,
+   "question": "What is the name of the area that the main campus is centered in Cambridge?",
+   "reference": [
+    "Harvard Yard"
+   ],
+   "answer": "Cambridge",
+   "passage": [
+    "The University is organized into eleven separate academic units—ten faculties and the Radcliffe Institute for Advanced Study—with campuses throughout the Boston metropolitan area: its 209-acre (85 ha) main campus is centered on Harvard Yard in Cambridge, approximately 3 miles (5 km) northwest of Boston; the business school and athletics facilities, including Harvard Stadium, are located across the Charles River in the Allston neighborhood of Boston and the medical, dental, and"
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5729feaf6aef05140015518a",
+   "graded_right": false,
+   "score": 0.3312,
+   "question": "What is most of the cleared land in the Amazon region used for?",
+   "reference": [
+    "pasture for cattle"
+   ],
+   "answer": "pastoral fields",
+   "passage": [
+    "Between 1991 and 2000, the total area of forest lost in the Amazon rose from 415,000 to 587,000 square kilometres (160,000 to 227,000 sq mi), with most of the lost forest becoming pasture for cattle.",
+    "So despite the popular perception, there has been no economical advantage for Brazil from logging rainforest zones and converting these to pastoral fields."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:2294",
+   "graded_right": true,
+   "score": 0.0711,
+   "question": "What is the body system that digests food mechanically and chemically and absorbs nutrients?",
+   "reference": [
+    "digestive system"
+   ],
+   "answer": "The digestive system",
+   "passage": [
+    "The digestive system is the body system that digests food mechanically and chemically and absorbs nutrients.",
+    "The digestive system also eliminates solid food waste.",
+    "The major organs of the digestive system include the mouth, esophagus, stomach, and small and large intestines."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:572756265951b619008f8871",
+   "graded_right": false,
+   "score": 0.1504,
+   "question": "What is the upper range of annual fees for non-boarding students in British public schools?",
+   "reference": [
+    "£21,000"
+   ],
+   "answer": "£27,000+",
+   "passage": [
+    "Fees range from under £3,000 to £21,000 and above per year for day pupils, rising to £27,000+ per year for boarders."
+   ]
+  },
+  {
+   "qid": "squad_open_fresh:5727d4922ca10214002d977c",
+   "graded_right": true,
+   "score": 0.3107,
+   "question": "What is the duration of Harvard Academic year?",
+   "reference": [
+    "beginning in early September and ending in mid-May"
+   ],
+   "answer": "early September and ending in mid-May",
+   "passage": [
+    "Harvard's academic programs operate on a semester calendar beginning in early September and ending in mid-May."
+   ]
+  },
+  {
+   "qid": "sciq_lookup:train:4249",
+   "graded_right": false,
+   "score": 0.3066,
+   "question": "What process creates sperm?",
+   "reference": [
+    "spermatogensis"
+   ],
+   "answer": "spermatogenesis",
+   "passage": [
+    "Sperm are produced in the testes in the process of spermatogenesis."
+   ]
+  }
+ ]
+}
